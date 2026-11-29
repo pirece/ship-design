@@ -1,0 +1,153 @@
+{
+  "review_date": "2026-11-29",
+  "reviewed_commit": "ac8f558d9d1decb0c11ded0b0d63dd1be0ba168e",
+  "status": "review_supplement_only_not_stage2_design_acceptance",
+  "source_cad": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_概念初稿.dxf",
+  "units": "m, t",
+  "coordinate_notes": "旧图顶视图标明AP x=0，向艏为正；顶视图y=0为中线，左右舷正号未明确；侧视图为排版平移坐标，不可直接作BL高度。设备重心未知值必须保持null。",
+  "required_main_dimensions": {
+    "Lpp_m": 169.721,
+    "B_m": 28.418,
+    "D_m": 14.407
+  },
+  "old_drawing_dimensions": {
+    "Lpp_m": 169.50714845588828,
+    "B_m": 28.382592299590595,
+    "D_schematic_m": 14.39
+  },
+  "holds_from_old_drawing": [
+    {
+      "id": "CH5",
+      "handle": "9F",
+      "x_aft_AP_m": 25.96954241385,
+      "x_fore_AP_m": 53.232143158155,
+      "drawing_y_min_m": -9.1,
+      "drawing_y_max_m": 9.1
+    },
+    {
+      "id": "CH4",
+      "handle": "A1",
+      "x_aft_AP_m": 53.232143158155,
+      "x_fore_AP_m": 81.18604005126,
+      "drawing_y_min_m": -9.1,
+      "drawing_y_max_m": 9.1
+    },
+    {
+      "id": "CH3",
+      "handle": "A4",
+      "x_aft_AP_m": 81.18604005126,
+      "x_fore_AP_m": 109.563704815475,
+      "drawing_y_min_m": -9.1,
+      "drawing_y_max_m": 9.1
+    },
+    {
+      "id": "CH2",
+      "handle": "A7",
+      "x_aft_AP_m": 109.563704815475,
+      "x_fore_AP_m": 136.369486429875,
+      "drawing_y_min_m": -9.1,
+      "drawing_y_max_m": 9.1
+    },
+    {
+      "id": "CH1",
+      "handle": "AA",
+      "x_aft_AP_m": 136.369486429875,
+      "x_fore_AP_m": 161.68889942886,
+      "drawing_y_min_m": -9.1,
+      "drawing_y_max_m": 9.1
+    }
+  ],
+  "cranes_from_old_drawing": [
+    {
+      "id": "CRANE1",
+      "handle": "B2",
+      "x_AP_m": 53.232143158155,
+      "drawing_y_m": 0.0,
+      "rated_lifting_capacity_t": 30,
+      "depicted_reach_radius_m": 15,
+      "equipment_mass_t": null,
+      "overall_dimensions_m": null,
+      "LCG_AP_m": null,
+      "TCG_port_m": null,
+      "KG_BL_m": null,
+      "status": "旧图概念位置；30t为图示起重量；图示回转中心不等于设备重心；待当前方案确认"
+    },
+    {
+      "id": "CRANE2",
+      "handle": "B7",
+      "x_AP_m": 81.18604005126,
+      "drawing_y_m": 0.0,
+      "rated_lifting_capacity_t": 30,
+      "depicted_reach_radius_m": 15,
+      "equipment_mass_t": null,
+      "overall_dimensions_m": null,
+      "LCG_AP_m": null,
+      "TCG_port_m": null,
+      "KG_BL_m": null,
+      "status": "旧图概念位置；30t为图示起重量；图示回转中心不等于设备重心；待当前方案确认"
+    },
+    {
+      "id": "CRANE3",
+      "handle": "BC",
+      "x_AP_m": 109.563704815475,
+      "drawing_y_m": 0.0,
+      "rated_lifting_capacity_t": 30,
+      "depicted_reach_radius_m": 15,
+      "equipment_mass_t": null,
+      "overall_dimensions_m": null,
+      "LCG_AP_m": null,
+      "TCG_port_m": null,
+      "KG_BL_m": null,
+      "status": "旧图概念位置；30t为图示起重量；图示回转中心不等于设备重心；待当前方案确认"
+    },
+    {
+      "id": "CRANE4",
+      "handle": "C1",
+      "x_AP_m": 136.369486429875,
+      "drawing_y_m": 0.0,
+      "rated_lifting_capacity_t": 30,
+      "depicted_reach_radius_m": 15,
+      "equipment_mass_t": null,
+      "overall_dimensions_m": null,
+      "LCG_AP_m": null,
+      "TCG_port_m": null,
+      "KG_BL_m": null,
+      "status": "旧图概念位置；30t为图示起重量；图示回转中心不等于设备重心；待当前方案确认"
+    }
+  ],
+  "structures_from_old_drawing": [
+    {
+      "handle": "AD",
+      "x_aft_AP_m": 4.0,
+      "x_fore_AP_m": 25.0,
+      "drawing_y_min_m": -8.2,
+      "drawing_y_max_m": 8.2
+    },
+    {
+      "handle": "AF",
+      "x_aft_AP_m": 17.0,
+      "x_fore_AP_m": 29.0,
+      "drawing_y_min_m": -7.0,
+      "drawing_y_max_m": 7.0
+    }
+  ],
+  "main_engine": {
+    "model": null,
+    "equipment_mass_t": null,
+    "overall_dimensions_m": null,
+    "LCG_AP_m": null,
+    "TCG_port_m": null,
+    "KG_BL_m": null,
+    "status": "旧图只标ER，未绘出独立主机；机舱包络不能代替主机参数"
+  },
+  "hatch_covers": {
+    "count": null,
+    "equipment_mass_t": null,
+    "overall_dimensions_m": null,
+    "LCG_AP_m": null,
+    "TCG_port_m": null,
+    "KG_BL_m": null,
+    "status": "侧视图货舱全长薄矩形为概念示意，不能据此认定真实舱盖尺寸；可参考B3开口表后复核",
+    "reference": "B组_33500DWT_B3舱容与完整稳性_组员交接包_V002(1)/03_复算数据/R05_开口标绘坐标.csv"
+  }
+}
