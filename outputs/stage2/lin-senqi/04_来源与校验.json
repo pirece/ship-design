@@ -38,5 +38,11 @@
     "five_hold_rectangles": true,
     "four_crane_centres": true,
     "unknown_main_engine_mass_is_null": true
+  },
+  "presentation_scope_update": {
+    "date": "2026-11-29",
+    "basis": "林森崎本人明确原总布置图仅作PPT示例，直接沿用无需修改",
+    "primary_handoff": "05_PPT整合交接.md",
+    "original_source_hashes_unchanged": true
   }
 }

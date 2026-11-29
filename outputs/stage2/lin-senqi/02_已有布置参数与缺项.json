@@ -1,7 +1,7 @@
 {
   "review_date": "2026-11-29",
   "reviewed_commit": "ac8f558d9d1decb0c11ded0b0d63dd1be0ba168e",
-  "status": "review_supplement_only_not_stage2_design_acceptance",
+  "status": "ppt_concept_example_handoff_existing_drawing_unchanged",
   "source_cad": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_概念初稿.dxf",
   "units": "m, t",
   "coordinate_notes": "旧图顶视图标明AP x=0，向艏为正；顶视图y=0为中线，左右舷正号未明确；侧视图为排版平移坐标，不可直接作BL高度。设备重心未知值必须保持null。",
@@ -149,5 +149,30 @@
     "KG_BL_m": null,
     "status": "侧视图货舱全长薄矩形为概念示意，不能据此认定真实舱盖尺寸；可参考B3开口表后复核",
     "reference": "B组_33500DWT_B3舱容与完整稳性_组员交接包_V002(1)/03_复算数据/R05_开口标绘坐标.csv"
+  },
+  "presentation_scope": {
+    "confirmed_by": "林森崎本人于2026-11-29确认",
+    "purpose": "课堂PPT：总布置概念方案说明与已有设备布置资料整理",
+    "reuse_existing_general_arrangement": true,
+    "modify_original_drawing_for_this_presentation": false,
+    "primary_handoff": "outputs/stage2/lin-senqi/05_PPT整合交接.md",
+    "example_image": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_预览.png",
+    "required_caption": "总布置概念示意，供方案说明，局部尺寸及设备配置待深化。",
+    "completed_this_submission": [
+      "已有示例图选用与引用",
+      "主要舱室及甲板设备布置说明",
+      "已有位置参数、未知项和后续事项整理"
+    ],
+    "not_completed": [
+      "本次原图改绘",
+      "当前模型精确同步",
+      "最终设备选型",
+      "设备自重重心确认",
+      "正式设计校核"
+    ],
+    "old_drawing_numbers_are_current_calculation_inputs": false,
+    "unknown_equipment_values_are_zero": false,
+    "technical_review_items_are_presentation_blockers": false,
+    "formal_design_acceptance_claimed": false
   }
 }
