@@ -1,0 +1,3 @@
+# 保留课程程序定宽输入与原始编码输出的字节及换行。
+DMAU.IPT -text
+DMAU.OUT binary

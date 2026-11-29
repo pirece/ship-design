@@ -1,0 +1,42 @@
+{
+  "drawing": "outputs/stage2/wang-hongyi/Lines_1109.dwg",
+  "drawing_sha256": "34e34f5b88f85ceb31f46f36c993a0421ec1d407825ed239cf005728f4246e7d",
+  "draft_m": 9.699753253068533,
+  "wl_AP_aft_m": -3.157600402832032,
+  "wl_AP_fore_m": 169.7421389009016,
+  "parallel_aft_station": 9,
+  "parallel_aft_AP_m": 76.37445068359375,
+  "sections": {
+    "transom": {
+      "area_m2": 4.820220467195922,
+      "centroid_BL_m": 9.355888239846037,
+      "waterline_halfbreadth_m": 4.091678001023806,
+      "bottom_BL_m": 8.88075065612793
+    },
+    "bulb_FP": {
+      "area_m2": 39.92210259422761,
+      "centroid_BL_m": 4.633034791004874,
+      "waterline_halfbreadth_m": 0.1303232139956784,
+      "bottom_BL_m": 0.0
+    },
+    "station8": {
+      "area_m2": 274.39361081998794,
+      "centroid_BL_m": 4.870366573965986,
+      "waterline_halfbreadth_m": 14.209201812744197,
+      "bottom_BL_m": 0.0
+    },
+    "station9": {
+      "area_m2": 274.51764782882606,
+      "centroid_BL_m": 4.868329718693944,
+      "waterline_halfbreadth_m": 14.209201812744197,
+      "bottom_BL_m": 0.0
+    },
+    "station10": {
+      "area_m2": 274.51764782882475,
+      "centroid_BL_m": 4.868329718693939,
+      "waterline_halfbreadth_m": 14.209201812744112,
+      "bottom_BL_m": 0.0
+    }
+  },
+  "extraction": "AutoCAD Core Console 2026 从原 DWG 的副本以 SAVEAS DXF、ASCII 精度16转换。F7 为性能水线。62、E5 为艉封板及 FP 全半剖，E5 与 E6、E7 共边仅计一次。9B、A0、A6 分别对应8、9、10站。横剖裁至参考水线后按线性分段积分面积和一阶矩，半宽同型值表误差小于0.5 mm。"
+}
