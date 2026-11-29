@@ -1,0 +1,2467 @@
+{
+  "cases": [
+    {
+      "case_id": "TGT_BALLAST_DEP",
+      "items": [
+        {
+          "name": "lightship",
+          "mass_t": 8310.700160893894,
+          "centres_AP_port_BL_m": [
+            78.24928107511033,
+            0.0,
+            10.06485078141394
+          ],
+          "reference_FSM_tm": 0.0
+        },
+        {
+          "name": "ballast",
+          "mass_t": 12437.034848871592,
+          "centres_AP_port_BL_m": [
+            101.39346236174728,
+            -2.2852480334557155e-18,
+            5.057595975261884
+          ],
+          "reference_FSM_tm": 2925.3707777951768
+        },
+        {
+          "name": "miscellaneous",
+          "mass_t": 6.72542209552107,
+          "centres_AP_port_BL_m": [
+            18.993388367464046,
+            -1.8078671046447308,
+            1.9568663662127215
+          ],
+          "reference_FSM_tm": 40.62370234402056
+        },
+        {
+          "name": "crew_and_effect",
+          "mass_t": 2.5,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            24.668751915230246
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 107,
+          "parent_source_line": "CREW & EFFECT 5.6 0.0 15.00 0.00 25.00 0.0",
+          "parent_mass_t": 5.6,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "provision",
+          "mass_t": 18,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            19.537651516862354
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 107,
+          "parent_source_line": "PROVISION 100% 18.0 0.0 15.00 0.00 19.80 0.0",
+          "parent_mass_t": 18.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "spare",
+          "mass_t": 20,
+          "centres_AP_port_BL_m": [
+            96.8988575230244,
+            0.0,
+            18.945601470896825
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 107,
+          "parent_source_line": "SPARE 20.0 0.0 98.20 0.00 19.20 0.0",
+          "parent_mass_t": 20.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "FOT1P",
+          "group": "heavy_fuel",
+          "mass_t": 246.34956463737666,
+          "volume_m3": 251.37710677283334,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            67.29635522474813,
+            11.575388795152898,
+            12.905034587169368
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT1S",
+          "group": "heavy_fuel",
+          "mass_t": 246.34956463737666,
+          "volume_m3": 251.37710677283334,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            67.29635522474813,
+            -11.575388795152898,
+            12.905034587169368
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2P",
+          "group": "heavy_fuel",
+          "mass_t": 238.47663169095733,
+          "volume_m3": 243.34350172546667,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            39.33218755552765,
+            11.555653793620717,
+            12.914902087935461
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2S",
+          "group": "heavy_fuel",
+          "mass_t": 238.47663169095733,
+          "volume_m3": 243.34350172546667,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            39.33218755552765,
+            -11.555653793620717,
+            12.914902087935461
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKP",
+          "group": "heavy_fuel",
+          "mass_t": 236.46262558838495,
+          "volume_m3": 241.28839345753568,
+          "reference_capacity_m3": 248.16807532472748,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            20.32926013132185,
+            11.001800270463049,
+            10.890176474142665
+          ],
+          "reference_FSM_tm": 42.737841345821394,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKS",
+          "group": "heavy_fuel",
+          "mass_t": 168.07796383285898,
+          "volume_m3": 171.5081263600602,
+          "reference_capacity_m3": 176.39821381966692,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            21.65063249925695,
+            -10.99188824241526,
+            10.180126069975639
+          ],
+          "reference_FSM_tm": 32.51792276312497,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 23.161070179582417,
+          "volume_m3": 23.63374508120655,
+          "reference_capacity_m3": 24.307597002383297,
+          "fill_fraction": 0.9722781350575016,
+          "centres_AP_port_BL_m": [
+            15.255182900747402,
+            -10.854090544487203,
+            12.21479933364158
+          ],
+          "reference_FSM_tm": 7.432668060142851,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 27.64681104440273,
+          "volume_m3": 28.211031677961973,
+          "reference_capacity_m3": 29.015392469248045,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            18.38317173814226,
+            -11.120557592453384,
+            12.195073237565733
+          ],
+          "reference_FSM_tm": 11.149002090214276,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 18.217600655086564,
+          "volume_m3": 18.58938842355772,
+          "reference_capacity_m3": 19.119414242981325,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            12.472529873796748,
+            -10.923145238937165,
+            12.224657928951332
+          ],
+          "reference_FSM_tm": 6.503584552624995,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 20.506243953464278,
+          "volume_m3": 20.924738728024774,
+          "reference_capacity_m3": 21.521350705667423,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            9.492606980631313,
+            -10.49882489508253,
+            12.273968716412773
+          ],
+          "reference_FSM_tm": 4.6454175375892826,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSERVTK",
+          "group": "diesel",
+          "mass_t": 19.1904791976393,
+          "volume_m3": 22.57703435016388,
+          "reference_capacity_m3": 23.346822417308857,
+          "fill_fraction": 0.9670281439852701,
+          "centres_AP_port_BL_m": [
+            8.121028337362457,
+            -6.984325412050435,
+            9.213613475126914
+          ],
+          "reference_FSM_tm": 21.757618875035515,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSETTLTK",
+          "group": "diesel",
+          "mass_t": 22.981191137913733,
+          "volume_m3": 27.0366954563691,
+          "reference_capacity_m3": 27.958540425666165,
+          "fill_fraction": 0.9670281439852703,
+          "centres_AP_port_BL_m": [
+            9.689976000544833,
+            -7.220949892578129,
+            9.085140427309204
+          ],
+          "reference_FSM_tm": 28.204320763934927,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKP",
+          "group": "diesel",
+          "mass_t": 32.14207832691027,
+          "volume_m3": 37.81420979636503,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.9670281439852701,
+          "centres_AP_port_BL_m": [
+            12.492481590478576,
+            7.161774970729038,
+            9.164140598932867
+          ],
+          "reference_FSM_tm": 41.90356227784617,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKS",
+          "group": "diesel",
+          "mass_t": 40.98707285421727,
+          "volume_m3": 48.22008571084385,
+          "reference_capacity_m3": 49.86420096536336,
+          "fill_fraction": 0.96702814398527,
+          "centres_AP_port_BL_m": [
+            12.137447100757779,
+            -7.1223651331596,
+            9.19380326672607
+          ],
+          "reference_FSM_tm": 53.18529058342015,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTP",
+          "group": "freshwater",
+          "mass_t": 90.0245786214749,
+          "volume_m3": 90.0245786214749,
+          "reference_capacity_m3": 90.0245786214749,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            0.9275450720126571,
+            6.512550505620784,
+            12.857353498218004
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTS",
+          "group": "freshwater",
+          "mass_t": 129.12810423400455,
+          "volume_m3": 129.12810423400455,
+          "reference_capacity_m3": 129.12810423400455,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            2.141247666241985,
+            -6.7592380247730866,
+            12.837618496685819
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CWT",
+          "group": "freshwater",
+          "mass_t": 23.731132251338632,
+          "volume_m3": 23.731132251338632,
+          "reference_capacity_m3": 23.731132251338632,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            6.384272995661587,
+            0.0,
+            5.03242539070697
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "DWT",
+          "group": "freshwater",
+          "mass_t": 39.10352561252965,
+          "volume_m3": 39.10352561252965,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            4.9041478807477725,
+            7.331553069206429,
+            12.78828099285536
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 6.525004517074542,
+          "volume_m3": 7.250005018971714,
+          "reference_capacity_m3": 7.397964305073177,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            9.87736826685819,
+            5.5159329282454825,
+            8.70313567569323
+          ],
+          "reference_FSM_tm": 0.0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 12.372086486920558,
+          "volume_m3": 13.746762763245064,
+          "reference_capacity_m3": 14.027308942086803,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            9.887235767624281,
+            8.170290634324255,
+            9.265583219360478
+          ],
+          "reference_FSM_tm": 10.23887947060495,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 16.52436208869527,
+          "volume_m3": 18.360402320772522,
+          "reference_capacity_m3": 18.735104408951553,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            8.69326817492714,
+            7.074998049288033,
+            9.166908211699559
+          ],
+          "reference_FSM_tm": 18.771279029442404,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 25.337355202666075,
+          "volume_m3": 28.152616891851192,
+          "reference_capacity_m3": 28.72716009372571,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            7.025660545457573,
+            6.808575528603547,
+            9.295185721658752
+          ],
+          "reference_FSM_tm": 25.59719867651237,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSUMPTK",
+          "group": "lube_oil",
+          "mass_t": 14.066892854991872,
+          "volume_m3": 15.62988094999097,
+          "reference_capacity_m3": 15.948858112235682,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            17.248391339128986,
+            0.0,
+            1.2827750995919727
+          ],
+          "reference_FSM_tm": 4.266199779418728,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 8.643512477163679,
+          "volume_m3": 9.603902752404087,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            3.552300275793155,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 8.643512477163679,
+          "volume_m3": 9.603902752404087,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            1.1841000919310516,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "STLOSUTK",
+          "group": "lube_oil",
+          "mass_t": 5.1691594226174935,
+          "volume_m3": 5.743510469574993,
+          "reference_capacity_m3": 5.860724968954075,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            8.762340680289784,
+            -0.0,
+            1.3814501072528935
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        }
+      ],
+      "prior_upright": {
+        "case_id": "TGT_BALLAST_DEP",
+        "mid_draft_m": 5.902371458473987,
+        "stern_trim_m": 2.429373808067143,
+        "draft_AP_m": 7.117058362507558,
+        "draft_FP_m": 4.687684554440416,
+        "calculated_displacement_t": 22767.859722799225,
+        "calculated_LCB_AP_m": 86.8585681893909,
+        "calculated_VCB_BL_m": 3.0822268736845504,
+        "calculated_TCB_heel_rotated_port_m": 0.0,
+        "residual_mass_t": 7.045622623991221e-05,
+        "residual_horizontal_BG_m": -2.248748260380573e-07,
+        "iterations": 2,
+        "heel_deg": 0.0,
+        "GZ_m": -0.0,
+        "deck_min_clearance_m": 7.507231766443156
+      },
+      "actual_target_input_confirmed": false,
+      "args": {
+        "displacement_t": 22753.255187534774,
+        "LCG_AP_m": 86.95718960649131,
+        "TCG_port_m": -0.005509796932881012,
+        "KG_BL_m": 7.492961172269726,
+        "reference_FSM_tm": 3542.0262548002684
+      },
+      "total_mass_t": 22753.255187534774,
+      "FSM_tm": 3542.0262548002684,
+      "centres_AP_port_BL_m": [
+        86.95718960649131,
+        -0.005509796932881012,
+        7.492961172269726
+      ],
+      "upright": {
+        "heel_signed_deg": 0,
+        "mid_draft_m": 5.898790092457862,
+        "stern_trim_m": 2.412512749361573,
+        "draft_AP_m": 7.105046467138648,
+        "draft_FP_m": 4.692533717777075,
+        "GZ_signed_m": -0.005509796932881012,
+        "displacement_t": 22753.264997608432,
+        "residual_mass_t": 0.009810073657718021,
+        "residual_horizontal_BG_m": -7.964659527390228e-06,
+        "iterations": 2
+      },
+      "DWT_t": 14442.55502664088
+    },
+    {
+      "case_id": "TGT_BALLAST_ARR",
+      "items": [
+        {
+          "name": "lightship",
+          "mass_t": 8310.700160893894,
+          "centres_AP_port_BL_m": [
+            78.24928107511033,
+            0.0,
+            10.06485078141394
+          ],
+          "reference_FSM_tm": 0.0
+        },
+        {
+          "name": "ballast",
+          "mass_t": 11693.203165106963,
+          "centres_AP_port_BL_m": [
+            97.25925471423163,
+            3.0382724294075008e-19,
+            5.005321693266954
+          ],
+          "reference_FSM_tm": 1935.0230022099413
+        },
+        {
+          "name": "miscellaneous",
+          "mass_t": 53.61122184715367,
+          "centres_AP_port_BL_m": [
+            18.9039740572707,
+            -1.7772111594843296,
+            2.6300426280261284
+          ],
+          "reference_FSM_tm": 40.62370234402056
+        },
+        {
+          "name": "crew_and_effect",
+          "mass_t": 2.5,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            24.668751915230246
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 125,
+          "parent_source_line": "CREW & EFFECT 5.6 0.0 15.00 0.00 25.00 0.0",
+          "parent_mass_t": 5.6,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "provision",
+          "mass_t": 2,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            19.537651516862354
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 125,
+          "parent_source_line": "PROVISION 10% 2.0 0.0 15.00 0.00 19.80 0.0",
+          "parent_mass_t": 2.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "spare",
+          "mass_t": 20,
+          "centres_AP_port_BL_m": [
+            97.68825758431177,
+            0.0,
+            18.945601470896825
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 125,
+          "parent_source_line": "SPARE 20.0 0.0 99.00 0.00 19.20 0.0",
+          "parent_mass_t": 20.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "FOT1P",
+          "group": "heavy_fuel",
+          "mass_t": 22.395414967034245,
+          "volume_m3": 22.852464252075762,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            67.29635522474811,
+            12.472520968340412,
+            11.071335859555335
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT1S",
+          "group": "heavy_fuel",
+          "mass_t": 22.395414967034245,
+          "volume_m3": 22.852464252075762,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            67.29635522474811,
+            -12.472520968340412,
+            11.071335859555335
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2P",
+          "group": "heavy_fuel",
+          "mass_t": 21.679693790087033,
+          "volume_m3": 22.122136520496973,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            39.696955581988504,
+            12.452785966808227,
+            11.081203360321426
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2S",
+          "group": "heavy_fuel",
+          "mass_t": 21.679693790087033,
+          "volume_m3": 22.122136520496973,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            39.696955581988504,
+            -12.452785966808227,
+            11.081203360321426
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKP",
+          "group": "heavy_fuel",
+          "mass_t": 21.496602326216816,
+          "volume_m3": 21.93530849613961,
+          "reference_capacity_m3": 248.16807532472748,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            22.77419176814056,
+            10.489153314355901,
+            6.966455540861021
+          ],
+          "reference_FSM_tm": 42.737841345821394,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKS",
+          "group": "heavy_fuel",
+          "mass_t": 15.279814893896273,
+          "volume_m3": 15.591647850914564,
+          "reference_capacity_m3": 176.39821381966692,
+          "fill_fraction": 0.0883889213688638,
+          "centres_AP_port_BL_m": [
+            23.129421795719878,
+            -10.429948309759348,
+            6.709900520942626
+          ],
+          "reference_FSM_tm": 32.51792276312497,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 2.105551834507493,
+          "volume_m3": 2.148522280109687,
+          "reference_capacity_m3": 24.307597002383297,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            15.284758686676659,
+            -10.67663582891165,
+            10.923323348063953
+          ],
+          "reference_FSM_tm": 7.432668060142851,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 2.5133464585820664,
+          "volume_m3": 2.5646392434510883,
+          "reference_capacity_m3": 29.015392469248045,
+          "fill_fraction": 0.0883889213688638,
+          "centres_AP_port_BL_m": [
+            18.40288892876176,
+            -10.992395853426597,
+            10.913455847297861
+          ],
+          "reference_FSM_tm": 11.149002090214276,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 1.6561455140987789,
+          "volume_m3": 1.689944402141611,
+          "reference_capacity_m3": 19.119414242981325,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            12.482388469106503,
+            -10.72597333274211,
+            10.923323348063953
+          ],
+          "reference_FSM_tm": 6.503584552624995,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 1.8642039957694798,
+          "volume_m3": 1.9022489752749794,
+          "reference_capacity_m3": 21.521350705667423,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            9.571475743109334,
+            -10.281935798267966,
+            10.943058349596136
+          ],
+          "reference_FSM_tm": 4.6454175375892826,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSERVTK",
+          "group": "diesel",
+          "mass_t": 3.916935457788361,
+          "volume_m3": 4.6081593621039545,
+          "reference_capacity_m3": 23.346822417308857,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            8.143183495814249,
+            -6.434877482445984,
+            8.438182929314184
+          ],
+          "reference_FSM_tm": 21.757618875035515,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSETTLTK",
+          "group": "diesel",
+          "mass_t": 4.6906511037712475,
+          "volume_m3": 5.518413063260291,
+          "reference_capacity_m3": 27.958540425666165,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            9.716562190686984,
+            -6.613898550999019,
+            8.252106469521811
+          ],
+          "reference_FSM_tm": 28.204320763934927,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKP",
+          "group": "diesel",
+          "mass_t": 6.560463914896556,
+          "volume_m3": 7.718192841054773,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            12.558947065833955,
+            6.563585692530647,
+            8.348830767906907
+          ],
+          "reference_FSM_tm": 41.90356227784617,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKS",
+          "group": "diesel",
+          "mass_t": 8.365800422189958,
+          "volume_m3": 9.842118143752892,
+          "reference_capacity_m3": 49.86420096536336,
+          "fill_fraction": 0.1973784389042836,
+          "centres_AP_port_BL_m": [
+            12.261515988087815,
+            -6.541899981722641,
+            8.396217562461546
+          ],
+          "reference_FSM_tm": 53.18529058342015,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTP",
+          "group": "freshwater",
+          "mass_t": 16.670160133343117,
+          "volume_m3": 16.670160133343117,
+          "reference_capacity_m3": 90.0245786214749,
+          "fill_fraction": 0.18517343139628464,
+          "centres_AP_port_BL_m": [
+            1.024034817740362,
+            6.3774648616019975,
+            11.950349888377577
+          ],
+          "reference_FSM_tm": 43.610042189613665,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTS",
+          "group": "freshwater",
+          "mass_t": 23.911094150707726,
+          "volume_m3": 23.911094150707726,
+          "reference_capacity_m3": 129.12810423400455,
+          "fill_fraction": 0.18517343139628456,
+          "centres_AP_port_BL_m": [
+            2.2522108738288455,
+            -6.633801355327071,
+            11.935439374131777
+          ],
+          "reference_FSM_tm": 79.63572921581627,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CWT",
+          "group": "freshwater",
+          "mass_t": 23.731132251338632,
+          "volume_m3": 23.731132251338632,
+          "reference_capacity_m3": 23.731132251338632,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            6.384272995661587,
+            0.0,
+            5.03242539070697
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "DWT",
+          "group": "freshwater",
+          "mass_t": 34.34162085062489,
+          "volume_m3": 34.34162085062489,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.878223134939553,
+          "centres_AP_port_BL_m": [
+            4.904299909095501,
+            7.3272962754700295,
+            12.760459805221041
+          ],
+          "reference_FSM_tm": 31.285465049070673,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 5.688956742916019,
+          "volume_m3": 6.321063047684465,
+          "reference_capacity_m3": 7.397964305073177,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            9.878111921033833,
+            5.513701965718553,
+            8.643643341641782
+          ],
+          "reference_FSM_tm": 0.0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 10.786853045009591,
+          "volume_m3": 11.985392272232879,
+          "reference_capacity_m3": 14.027308942086803,
+          "fill_fraction": 0.8544327583940592,
+          "centres_AP_port_BL_m": [
+            9.887979421799926,
+            8.140544467298533,
+            9.212411945801996
+          ],
+          "reference_FSM_tm": 10.23887947060495,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 14.407098245047061,
+          "volume_m3": 16.00788693894118,
+          "reference_capacity_m3": 18.735104408951553,
+          "fill_fraction": 0.8544327583940594,
+          "centres_AP_port_BL_m": [
+            8.694011829102783,
+            7.0393026488571655,
+            9.111505975614149
+          ],
+          "reference_FSM_tm": 18.771279029442404,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 22.090883975738823,
+          "volume_m3": 24.545426639709802,
+          "reference_capacity_m3": 28.72716009372571,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            7.028263335072324,
+            6.776970226138715,
+            9.244245410627201
+          ],
+          "reference_FSM_tm": 25.59719867651237,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSUMPTK",
+          "group": "lube_oil",
+          "mass_t": 14.066892854991872,
+          "volume_m3": 15.62988094999097,
+          "reference_capacity_m3": 15.948858112235682,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            17.248391339128986,
+            0.0,
+            1.2827750995919727
+          ],
+          "reference_FSM_tm": 4.266199779418728,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 7.536020620486154,
+          "volume_m3": 8.373356244984615,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            3.552300275793155,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 7.536020620486154,
+          "volume_m3": 8.373356244984615,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            1.1841000919310516,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "STLOSUTK",
+          "group": "lube_oil",
+          "mass_t": 5.1691594226174935,
+          "volume_m3": 5.743510469574993,
+          "reference_capacity_m3": 5.860724968954075,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            8.762340680289784,
+            -0.0,
+            1.3814501072528935
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        }
+      ],
+      "prior_upright": {
+        "case_id": "TGT_BALLAST_ARR",
+        "mid_draft_m": 5.325223223826257,
+        "stern_trim_m": 1.7472245726008957,
+        "draft_AP_m": 6.198835510126705,
+        "draft_FP_m": 4.4516109375258095,
+        "calculated_displacement_t": 20344.884147546098,
+        "calculated_LCB_AP_m": 88.34000381452167,
+        "calculated_VCB_BL_m": 2.765163248193943,
+        "calculated_TCB_heel_rotated_port_m": 0.0,
+        "residual_mass_t": 0.0019213023224438075,
+        "residual_horizontal_BG_m": -0.00013488224192487186,
+        "iterations": 1,
+        "heel_deg": 0.0,
+        "GZ_m": -0.0,
+        "deck_min_clearance_m": 8.391521131784671
+      },
+      "actual_target_input_confirmed": false,
+      "args": {
+        "displacement_t": 20424.550174197277,
+        "LCG_AP_m": 88.03445788801037,
+        "TCG_port_m": 0.020623179546872764,
+        "KG_BL_m": 7.148370196352343,
+        "reference_FSM_tm": 2706.2097156695336
+      },
+      "total_mass_t": 20424.550174197277,
+      "FSM_tm": 2706.2097156695336,
+      "centres_AP_port_BL_m": [
+        88.03445788801037,
+        0.020623179546872764,
+        7.148370196352343
+      ],
+      "upright": {
+        "heel_signed_deg": 0,
+        "mid_draft_m": 5.347212613308453,
+        "stern_trim_m": 1.9054137036096936,
+        "draft_AP_m": 6.2999194651133,
+        "draft_FP_m": 4.394505761503606,
+        "GZ_signed_m": 0.020623179546872764,
+        "displacement_t": 20424.550209195873,
+        "residual_mass_t": 3.49985966749955e-05,
+        "residual_horizontal_BG_m": -9.755345119905057e-08,
+        "iterations": 3
+      },
+      "DWT_t": 12113.850013303383
+    },
+    {
+      "case_id": "TGT_FULL_DEP",
+      "items": [
+        {
+          "name": "lightship",
+          "mass_t": 8310.700160893894,
+          "centres_AP_port_BL_m": [
+            78.24928107511033,
+            0.0,
+            10.06485078141394
+          ],
+          "reference_FSM_tm": 0.0
+        },
+        {
+          "name": "miscellaneous",
+          "mass_t": 6.72542209552107,
+          "centres_AP_port_BL_m": [
+            18.993388367464046,
+            -1.8078671046447308,
+            1.9568663662127215
+          ],
+          "reference_FSM_tm": 40.62370234402056
+        },
+        {
+          "name": "crew_and_effect",
+          "mass_t": 2.5,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            24.668751915230246
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 203,
+          "parent_source_line": "CREW & EFFECT 5.6 0.0 15.00 0.00 25.00 0.0",
+          "parent_mass_t": 5.6,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "provision",
+          "mass_t": 18,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            19.537651516862354
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 203,
+          "parent_source_line": "PROVISION 100% 18.0 0.0 15.00 0.00 19.80 0.0",
+          "parent_mass_t": 18.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "spare",
+          "mass_t": 20,
+          "centres_AP_port_BL_m": [
+            96.8988575230244,
+            0.0,
+            18.945601470896825
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 203,
+          "parent_source_line": "SPARE 20.0 0.0 98.20 0.00 19.20 0.0",
+          "parent_mass_t": 20.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "FOT1P",
+          "group": "heavy_fuel",
+          "mass_t": 246.34956463737666,
+          "volume_m3": 251.37710677283334,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            67.29635522474813,
+            11.575388795152898,
+            12.905034587169368
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT1S",
+          "group": "heavy_fuel",
+          "mass_t": 246.34956463737666,
+          "volume_m3": 251.37710677283334,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            67.29635522474813,
+            -11.575388795152898,
+            12.905034587169368
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2P",
+          "group": "heavy_fuel",
+          "mass_t": 238.47663169095733,
+          "volume_m3": 243.34350172546667,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            39.33218755552765,
+            11.555653793620717,
+            12.914902087935461
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2S",
+          "group": "heavy_fuel",
+          "mass_t": 238.47663169095733,
+          "volume_m3": 243.34350172546667,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            39.33218755552765,
+            -11.555653793620717,
+            12.914902087935461
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKP",
+          "group": "heavy_fuel",
+          "mass_t": 236.46262558838495,
+          "volume_m3": 241.28839345753568,
+          "reference_capacity_m3": 248.16807532472748,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            20.32926013132185,
+            11.001800270463049,
+            10.890176474142665
+          ],
+          "reference_FSM_tm": 42.737841345821394,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKS",
+          "group": "heavy_fuel",
+          "mass_t": 168.07796383285898,
+          "volume_m3": 171.5081263600602,
+          "reference_capacity_m3": 176.39821381966692,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            21.65063249925695,
+            -10.99188824241526,
+            10.180126069975639
+          ],
+          "reference_FSM_tm": 32.51792276312497,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 23.161070179582417,
+          "volume_m3": 23.63374508120655,
+          "reference_capacity_m3": 24.307597002383297,
+          "fill_fraction": 0.9722781350575016,
+          "centres_AP_port_BL_m": [
+            15.255182900747402,
+            -10.854090544487203,
+            12.21479933364158
+          ],
+          "reference_FSM_tm": 7.432668060142851,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 27.64681104440273,
+          "volume_m3": 28.211031677961973,
+          "reference_capacity_m3": 29.015392469248045,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            18.38317173814226,
+            -11.120557592453384,
+            12.195073237565733
+          ],
+          "reference_FSM_tm": 11.149002090214276,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 18.217600655086564,
+          "volume_m3": 18.58938842355772,
+          "reference_capacity_m3": 19.119414242981325,
+          "fill_fraction": 0.9722781350575017,
+          "centres_AP_port_BL_m": [
+            12.472529873796748,
+            -10.923145238937165,
+            12.224657928951332
+          ],
+          "reference_FSM_tm": 6.503584552624995,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 20.506243953464278,
+          "volume_m3": 20.924738728024774,
+          "reference_capacity_m3": 21.521350705667423,
+          "fill_fraction": 0.9722781350575018,
+          "centres_AP_port_BL_m": [
+            9.492606980631313,
+            -10.49882489508253,
+            12.273968716412773
+          ],
+          "reference_FSM_tm": 4.6454175375892826,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSERVTK",
+          "group": "diesel",
+          "mass_t": 19.1904791976393,
+          "volume_m3": 22.57703435016388,
+          "reference_capacity_m3": 23.346822417308857,
+          "fill_fraction": 0.9670281439852701,
+          "centres_AP_port_BL_m": [
+            8.121028337362457,
+            -6.984325412050435,
+            9.213613475126914
+          ],
+          "reference_FSM_tm": 21.757618875035515,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSETTLTK",
+          "group": "diesel",
+          "mass_t": 22.981191137913733,
+          "volume_m3": 27.0366954563691,
+          "reference_capacity_m3": 27.958540425666165,
+          "fill_fraction": 0.9670281439852703,
+          "centres_AP_port_BL_m": [
+            9.689976000544833,
+            -7.220949892578129,
+            9.085140427309204
+          ],
+          "reference_FSM_tm": 28.204320763934927,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKP",
+          "group": "diesel",
+          "mass_t": 32.14207832691027,
+          "volume_m3": 37.81420979636503,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.9670281439852701,
+          "centres_AP_port_BL_m": [
+            12.492481590478576,
+            7.161774970729038,
+            9.164140598932867
+          ],
+          "reference_FSM_tm": 41.90356227784617,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKS",
+          "group": "diesel",
+          "mass_t": 40.98707285421727,
+          "volume_m3": 48.22008571084385,
+          "reference_capacity_m3": 49.86420096536336,
+          "fill_fraction": 0.96702814398527,
+          "centres_AP_port_BL_m": [
+            12.137447100757779,
+            -7.1223651331596,
+            9.19380326672607
+          ],
+          "reference_FSM_tm": 53.18529058342015,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTP",
+          "group": "freshwater",
+          "mass_t": 90.0245786214749,
+          "volume_m3": 90.0245786214749,
+          "reference_capacity_m3": 90.0245786214749,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            0.9275450720126571,
+            6.512550505620784,
+            12.857353498218004
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTS",
+          "group": "freshwater",
+          "mass_t": 129.12810423400455,
+          "volume_m3": 129.12810423400455,
+          "reference_capacity_m3": 129.12810423400455,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            2.141247666241985,
+            -6.7592380247730866,
+            12.837618496685819
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CWT",
+          "group": "freshwater",
+          "mass_t": 23.731132251338632,
+          "volume_m3": 23.731132251338632,
+          "reference_capacity_m3": 23.731132251338632,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            6.384272995661587,
+            0.0,
+            5.03242539070697
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "DWT",
+          "group": "freshwater",
+          "mass_t": 39.10352561252965,
+          "volume_m3": 39.10352561252965,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            4.9041478807477725,
+            7.331553069206429,
+            12.78828099285536
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 6.525004517074542,
+          "volume_m3": 7.250005018971714,
+          "reference_capacity_m3": 7.397964305073177,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            9.87736826685819,
+            5.5159329282454825,
+            8.70313567569323
+          ],
+          "reference_FSM_tm": 0.0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 12.372086486920558,
+          "volume_m3": 13.746762763245064,
+          "reference_capacity_m3": 14.027308942086803,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            9.887235767624281,
+            8.170290634324255,
+            9.265583219360478
+          ],
+          "reference_FSM_tm": 10.23887947060495,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 16.52436208869527,
+          "volume_m3": 18.360402320772522,
+          "reference_capacity_m3": 18.735104408951553,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            8.69326817492714,
+            7.074998049288033,
+            9.166908211699559
+          ],
+          "reference_FSM_tm": 18.771279029442404,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 25.337355202666075,
+          "volume_m3": 28.152616891851192,
+          "reference_capacity_m3": 28.72716009372571,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            7.025660545457573,
+            6.808575528603547,
+            9.295185721658752
+          ],
+          "reference_FSM_tm": 25.59719867651237,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSUMPTK",
+          "group": "lube_oil",
+          "mass_t": 14.066892854991872,
+          "volume_m3": 15.62988094999097,
+          "reference_capacity_m3": 15.948858112235682,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            17.248391339128986,
+            0.0,
+            1.2827750995919727
+          ],
+          "reference_FSM_tm": 4.266199779418728,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 8.643512477163679,
+          "volume_m3": 9.603902752404087,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            3.552300275793155,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 8.643512477163679,
+          "volume_m3": 9.603902752404087,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.98,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            1.1841000919310516,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "STLOSUTK",
+          "group": "lube_oil",
+          "mass_t": 5.1691594226174935,
+          "volume_m3": 5.743510469574993,
+          "reference_capacity_m3": 5.860724968954075,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            8.762340680289784,
+            -0.0,
+            1.3814501072528935
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CH1",
+          "mass_t": 4899.968767770863,
+          "level_BL_m": 14.406551118494463,
+          "centres_AP_port_BL_m": [
+            149.21238426927658,
+            9.234306202086144e-18,
+            7.9637373735367225
+          ],
+          "cargo_required_m3": 5830.962833647327,
+          "geometric_fill_volume_m3": 5889.861448128613,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH2",
+          "mass_t": 7202.159640385075,
+          "level_BL_m": 14.406551118494463,
+          "centres_AP_port_BL_m": [
+            123.90053853513245,
+            9.850542315050154e-18,
+            7.813749267264727
+          ],
+          "cargo_required_m3": 8570.56997205824,
+          "geometric_fill_volume_m3": 8657.141385917414,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH3",
+          "mass_t": 7144.757168401727,
+          "level_BL_m": 14.260277731978574,
+          "centres_AP_port_BL_m": [
+            95.4991428765398,
+            1.1131811625974736e-16,
+            7.758735496691531
+          ],
+          "cargo_required_m3": 8502.261030398055,
+          "geometric_fill_volume_m3": 8588.142464911705,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH4",
+          "mass_t": 6894.538942780078,
+          "level_BL_m": 13.709261150154816,
+          "centres_AP_port_BL_m": [
+            67.08775261555608,
+            8.821462027424982e-18,
+            7.533247980732653
+          ],
+          "cargo_required_m3": 8204.501341908293,
+          "geometric_fill_volume_m3": 8287.375106538087,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH5",
+          "mass_t": 5353.055302892968,
+          "level_BL_m": 11.97594618335896,
+          "centres_AP_port_BL_m": [
+            39.75452022321447,
+            2.3270323418554976e-17,
+            7.1918988074327395
+          ],
+          "cargo_required_m3": 6370.135810442632,
+          "geometric_fill_volume_m3": 6434.4806251372975,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        }
+      ],
+      "prior_upright": {
+        "case_id": "TGT_FULL_DEP",
+        "mid_draft_m": 10.128552542084261,
+        "stern_trim_m": 1.4440695078481276,
+        "draft_AP_m": 10.850587296008325,
+        "draft_FP_m": 9.406517788160198,
+        "calculated_displacement_t": 41810.70002661256,
+        "calculated_LCB_AP_m": 86.9056803647297,
+        "calculated_VCB_BL_m": 5.326290433527103,
+        "calculated_TCB_heel_rotated_port_m": 0.0,
+        "residual_mass_t": -0.00013428133388515562,
+        "residual_horizontal_BG_m": 1.2340728135974699e-05,
+        "iterations": 1,
+        "heel_deg": 0.0,
+        "GZ_m": -0.0,
+        "deck_min_clearance_m": 3.718540025867906
+      },
+      "actual_target_input_confirmed": false,
+      "args": {
+        "displacement_t": 41810.700160893895,
+        "LCG_AP_m": 88.4624754215315,
+        "TCG_port_m": -0.002998414644167889,
+        "KG_BL_m": 8.34133075070182,
+        "reference_FSM_tm": 616.6554770050915
+      },
+      "total_mass_t": 41810.700160893895,
+      "FSM_tm": 616.6554770050915,
+      "centres_AP_port_BL_m": [
+        88.4624754215315,
+        -0.002998414644167889,
+        8.34133075070182
+      ],
+      "upright": {
+        "heel_signed_deg": 0,
+        "mid_draft_m": 10.14275400669263,
+        "stern_trim_m": 0.328408388057366,
+        "draft_AP_m": 10.306958200721313,
+        "draft_FP_m": 9.978549812663948,
+        "GZ_signed_m": -0.002998414644167889,
+        "displacement_t": 41810.70047710393,
+        "residual_mass_t": 0.0003162100329063833,
+        "residual_horizontal_BG_m": 6.924792803758573e-07,
+        "iterations": 3
+      },
+      "DWT_t": 33500.0
+    },
+    {
+      "case_id": "TGT_FULL_ARR",
+      "items": [
+        {
+          "name": "lightship",
+          "mass_t": 8310.700160893894,
+          "centres_AP_port_BL_m": [
+            78.24928107511033,
+            0.0,
+            10.06485078141394
+          ],
+          "reference_FSM_tm": 0.0
+        },
+        {
+          "name": "miscellaneous",
+          "mass_t": 53.61122184715367,
+          "centres_AP_port_BL_m": [
+            18.9039740572707,
+            -1.7772111594843296,
+            2.6300426280261284
+          ],
+          "reference_FSM_tm": 40.62370234402056
+        },
+        {
+          "name": "crew_and_effect",
+          "mass_t": 2.5,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            24.668751915230246
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 215,
+          "parent_source_line": "CREW & EFFECT 5.6 0.0 15.00 0.00 25.00 0.0",
+          "parent_mass_t": 5.6,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "provision",
+          "mass_t": 2,
+          "centres_AP_port_BL_m": [
+            14.801251149138146,
+            0.0,
+            19.537651516862354
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 215,
+          "parent_source_line": "PROVISION 100% 2.0 0.0 15.00 0.00 19.80 0.0",
+          "parent_mass_t": 2.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "spare",
+          "mass_t": 20,
+          "centres_AP_port_BL_m": [
+            96.8988575230244,
+            0.0,
+            18.945601470896825
+          ],
+          "reference_FSM_tm": 0.0,
+          "source_page": 215,
+          "parent_source_line": "SPARE 20.0 0.0 98.20 0.00 19.20 0.0",
+          "parent_mass_t": 20.0,
+          "parent_fill_label_percent": 0.0,
+          "design_status": "Working budget mass; scaled parent location, target location unverified."
+        },
+        {
+          "name": "FOT1P",
+          "group": "heavy_fuel",
+          "mass_t": 22.395414967034245,
+          "volume_m3": 22.852464252075762,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            67.29635522474811,
+            12.472520968340412,
+            11.071335859555335
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT1S",
+          "group": "heavy_fuel",
+          "mass_t": 22.395414967034245,
+          "volume_m3": 22.852464252075762,
+          "reference_capacity_m3": 258.54444084353145,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            67.29635522474811,
+            -12.472520968340412,
+            11.071335859555335
+          ],
+          "reference_FSM_tm": 65.9649290337678,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2P",
+          "group": "heavy_fuel",
+          "mass_t": 21.679693790087033,
+          "volume_m3": 22.122136520496973,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            39.696955581988504,
+            12.452785966808227,
+            11.081203360321426
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FOT2S",
+          "group": "heavy_fuel",
+          "mass_t": 21.679693790087033,
+          "volume_m3": 22.122136520496973,
+          "reference_capacity_m3": 250.28177941189125,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            39.696955581988504,
+            -12.452785966808227,
+            11.081203360321426
+          ],
+          "reference_FSM_tm": 65.03584552624994,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKP",
+          "group": "heavy_fuel",
+          "mass_t": 21.496602326216816,
+          "volume_m3": 21.93530849613961,
+          "reference_capacity_m3": 248.16807532472748,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            22.77419176814056,
+            10.489153314355901,
+            6.966455540861021
+          ],
+          "reference_FSM_tm": 42.737841345821394,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "HFOTKS",
+          "group": "heavy_fuel",
+          "mass_t": 15.279814893896273,
+          "volume_m3": 15.591647850914564,
+          "reference_capacity_m3": 176.39821381966692,
+          "fill_fraction": 0.0883889213688638,
+          "centres_AP_port_BL_m": [
+            23.129421795719878,
+            -10.429948309759348,
+            6.709900520942626
+          ],
+          "reference_FSM_tm": 32.51792276312497,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 2.105551834507493,
+          "volume_m3": 2.148522280109687,
+          "reference_capacity_m3": 24.307597002383297,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            15.284758686676659,
+            -10.67663582891165,
+            10.923323348063953
+          ],
+          "reference_FSM_tm": 7.432668060142851,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 2.5133464585820664,
+          "volume_m3": 2.5646392434510883,
+          "reference_capacity_m3": 29.015392469248045,
+          "fill_fraction": 0.0883889213688638,
+          "centres_AP_port_BL_m": [
+            18.40288892876176,
+            -10.992395853426597,
+            10.913455847297861
+          ],
+          "reference_FSM_tm": 11.149002090214276,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SERV_TK",
+          "group": "heavy_fuel",
+          "mass_t": 1.6561455140987789,
+          "volume_m3": 1.689944402141611,
+          "reference_capacity_m3": 19.119414242981325,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            12.482388469106503,
+            -10.72597333274211,
+            10.923323348063953
+          ],
+          "reference_FSM_tm": 6.503584552624995,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2_HFO_SETTL_TK",
+          "group": "heavy_fuel",
+          "mass_t": 1.8642039957694798,
+          "volume_m3": 1.9022489752749794,
+          "reference_capacity_m3": 21.521350705667423,
+          "fill_fraction": 0.08838892136886381,
+          "centres_AP_port_BL_m": [
+            9.571475743109334,
+            -10.281935798267966,
+            10.943058349596136
+          ],
+          "reference_FSM_tm": 4.6454175375892826,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Below lowest source fill: low-fill centroid held as explicit unvalidated proxy, no silent extrapolation.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSERVTK",
+          "group": "diesel",
+          "mass_t": 3.916935457788361,
+          "volume_m3": 4.6081593621039545,
+          "reference_capacity_m3": 23.346822417308857,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            8.143183495814249,
+            -6.434877482445984,
+            8.438182929314184
+          ],
+          "reference_FSM_tm": 21.757618875035515,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSETTLTK",
+          "group": "diesel",
+          "mass_t": 4.6906511037712475,
+          "volume_m3": 5.518413063260291,
+          "reference_capacity_m3": 27.958540425666165,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            9.716562190686984,
+            -6.613898550999019,
+            8.252106469521811
+          ],
+          "reference_FSM_tm": 28.204320763934927,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKP",
+          "group": "diesel",
+          "mass_t": 6.560463914896556,
+          "volume_m3": 7.718192841054773,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.19737843890428358,
+          "centres_AP_port_BL_m": [
+            12.558947065833955,
+            6.563585692530647,
+            8.348830767906907
+          ],
+          "reference_FSM_tm": 41.90356227784617,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MDOSTORTKS",
+          "group": "diesel",
+          "mass_t": 8.365800422189958,
+          "volume_m3": 9.842118143752892,
+          "reference_capacity_m3": 49.86420096536336,
+          "fill_fraction": 0.1973784389042836,
+          "centres_AP_port_BL_m": [
+            12.261515988087815,
+            -6.541899981722641,
+            8.396217562461546
+          ],
+          "reference_FSM_tm": 53.18529058342015,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTP",
+          "group": "freshwater",
+          "mass_t": 16.670160133343117,
+          "volume_m3": 16.670160133343117,
+          "reference_capacity_m3": 90.0245786214749,
+          "fill_fraction": 0.18517343139628464,
+          "centres_AP_port_BL_m": [
+            1.024034817740362,
+            6.3774648616019975,
+            11.950349888377577
+          ],
+          "reference_FSM_tm": 43.610042189613665,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "FWTS",
+          "group": "freshwater",
+          "mass_t": 23.911094150707726,
+          "volume_m3": 23.911094150707726,
+          "reference_capacity_m3": 129.12810423400455,
+          "fill_fraction": 0.18517343139628456,
+          "centres_AP_port_BL_m": [
+            2.2522108738288455,
+            -6.633801355327071,
+            11.935439374131777
+          ],
+          "reference_FSM_tm": 79.63572921581627,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CWT",
+          "group": "freshwater",
+          "mass_t": 23.731132251338632,
+          "volume_m3": 23.731132251338632,
+          "reference_capacity_m3": 23.731132251338632,
+          "fill_fraction": 1.0,
+          "centres_AP_port_BL_m": [
+            6.384272995661587,
+            0.0,
+            5.03242539070697
+          ],
+          "reference_FSM_tm": 0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "DWT",
+          "group": "freshwater",
+          "mass_t": 34.34162085062489,
+          "volume_m3": 34.34162085062489,
+          "reference_capacity_m3": 39.10352561252965,
+          "fill_fraction": 0.878223134939553,
+          "centres_AP_port_BL_m": [
+            4.904299909095501,
+            7.3272962754700295,
+            12.760459805221041
+          ],
+          "reference_FSM_tm": 31.285465049070673,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 5.688956742916019,
+          "volume_m3": 6.321063047684465,
+          "reference_capacity_m3": 7.397964305073177,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            9.878111921033833,
+            5.513701965718553,
+            8.643643341641782
+          ],
+          "reference_FSM_tm": 0.0,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "GELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 10.786853045009591,
+          "volume_m3": 11.985392272232879,
+          "reference_capacity_m3": 14.027308942086803,
+          "fill_fraction": 0.8544327583940592,
+          "centres_AP_port_BL_m": [
+            9.887979421799926,
+            8.140544467298533,
+            9.212411945801996
+          ],
+          "reference_FSM_tm": 10.23887947060495,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSETTLTK",
+          "group": "lube_oil",
+          "mass_t": 14.407098245047061,
+          "volume_m3": 16.00788693894118,
+          "reference_capacity_m3": 18.735104408951553,
+          "fill_fraction": 0.8544327583940594,
+          "centres_AP_port_BL_m": [
+            8.694011829102783,
+            7.0393026488571655,
+            9.111505975614149
+          ],
+          "reference_FSM_tm": 18.771279029442404,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSTORTK",
+          "group": "lube_oil",
+          "mass_t": 22.090883975738823,
+          "volume_m3": 24.545426639709802,
+          "reference_capacity_m3": 28.72716009372571,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            7.028263335072324,
+            6.776970226138715,
+            9.244245410627201
+          ],
+          "reference_FSM_tm": 25.59719867651237,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Interpolate volume first moments between parent low/high fill snapshots; scaled coordinates.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "MELOSUMPTK",
+          "group": "lube_oil",
+          "mass_t": 14.066892854991872,
+          "volume_m3": 15.62988094999097,
+          "reference_capacity_m3": 15.948858112235682,
+          "fill_fraction": 0.9800000000000001,
+          "centres_AP_port_BL_m": [
+            17.248391339128986,
+            0.0,
+            1.2827750995919727
+          ],
+          "reference_FSM_tm": 4.266199779418728,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO1CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 7.536020620486154,
+          "volume_m3": 8.373356244984615,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            3.552300275793155,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "NO2CYLOTK",
+          "group": "lube_oil",
+          "mass_t": 7.536020620486154,
+          "volume_m3": 8.373356244984615,
+          "reference_capacity_m3": 9.799900767759272,
+          "fill_fraction": 0.8544327583940593,
+          "centres_AP_port_BL_m": [
+            24.668751915230246,
+            1.1841000919310516,
+            9.393860729319677
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "STLOSUTK",
+          "group": "lube_oil",
+          "mass_t": 5.1691594226174935,
+          "volume_m3": 5.743510469574993,
+          "reference_capacity_m3": 5.860724968954075,
+          "fill_fraction": 0.9799999999999999,
+          "centres_AP_port_BL_m": [
+            8.762340680289784,
+            -0.0,
+            1.3814501072528935
+          ],
+          "reference_FSM_tm": 1.7064799117674914,
+          "FSM_policy": "Scaled parent IYmax times liquid density for every slack tank; target actual free-surface geometry unverified.",
+          "centroid_policy": "Only one source fill centroid available: retained as reference proxy.",
+          "actual_target_geometry_confirmed": false
+        },
+        {
+          "name": "CH1",
+          "mass_t": 4899.968767770863,
+          "level_BL_m": 14.406551118494463,
+          "centres_AP_port_BL_m": [
+            149.21238426927658,
+            9.234306202086144e-18,
+            7.9637373735367225
+          ],
+          "cargo_required_m3": 5830.962833647327,
+          "geometric_fill_volume_m3": 5889.861448128613,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH2",
+          "mass_t": 7202.159640385075,
+          "level_BL_m": 14.406551118494463,
+          "centres_AP_port_BL_m": [
+            123.90053853513245,
+            9.850542315050154e-18,
+            7.813749267264727
+          ],
+          "cargo_required_m3": 8570.56997205824,
+          "geometric_fill_volume_m3": 8657.141385917414,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH3",
+          "mass_t": 7144.757168401727,
+          "level_BL_m": 14.260277731978574,
+          "centres_AP_port_BL_m": [
+            95.4991428765398,
+            1.1131811625974736e-16,
+            7.758735496691531
+          ],
+          "cargo_required_m3": 8502.261030398055,
+          "geometric_fill_volume_m3": 8588.142464911705,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH4",
+          "mass_t": 6894.538942780078,
+          "level_BL_m": 13.709261150154816,
+          "centres_AP_port_BL_m": [
+            67.08775261555608,
+            8.821462027424982e-18,
+            7.533247980732653
+          ],
+          "cargo_required_m3": 8204.501341908293,
+          "geometric_fill_volume_m3": 8287.375106538087,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        },
+        {
+          "name": "CH5",
+          "mass_t": 5353.055302892968,
+          "level_BL_m": 11.97594618335896,
+          "centres_AP_port_BL_m": [
+            39.75452022321447,
+            2.3270323418554976e-17,
+            7.1918988074327395
+          ],
+          "cargo_required_m3": 6370.135810442632,
+          "geometric_fill_volume_m3": 6434.4806251372975,
+          "assumed_uniform_deduction_fraction": 0.01,
+          "reference_FSM_tm": 0
+        }
+      ],
+      "prior_upright": {
+        "case_id": "TGT_FULL_ARR",
+        "mid_draft_m": 9.780997987476145,
+        "stern_trim_m": 0.009541137743275445,
+        "draft_AP_m": 9.785768556347783,
+        "draft_FP_m": 9.776227418604506,
+        "calculated_displacement_t": 40131.554260329,
+        "calculated_LCB_AP_m": 89.14517949224054,
+        "calculated_VCB_BL_m": 5.123347355439995,
+        "calculated_TCB_heel_rotated_port_m": 0.0,
+        "residual_mass_t": -0.00015823030116735026,
+        "residual_horizontal_BG_m": -6.570031481166136e-05,
+        "iterations": 1,
+        "heel_deg": 0.0,
+        "GZ_m": -0.0,
+        "deck_min_clearance_m": 4.6224515501833245
+      },
+      "actual_target_input_confirmed": false,
+      "args": {
+        "displacement_t": 40225.82683132103,
+        "LCG_AP_m": 90.53708551661501,
+        "TCG_port_m": 0.010471361276745942,
+        "KG_BL_m": 8.169953158315089,
+        "reference_FSM_tm": 771.1867134595922
+      },
+      "total_mass_t": 40225.82683132103,
+      "FSM_tm": 771.1867134595922,
+      "centres_AP_port_BL_m": [
+        90.53708551661501,
+        0.010471361276745942,
+        8.169953158315089
+      ],
+      "upright": {
+        "heel_signed_deg": 0,
+        "mid_draft_m": 9.810973154710332,
+        "stern_trim_m": -0.9919686411258708,
+        "draft_AP_m": 9.314988834147396,
+        "draft_FP_m": 10.306957475273268,
+        "GZ_signed_m": 0.010471361276745942,
+        "displacement_t": 40225.82783468101,
+        "residual_mass_t": 0.0010033599828602746,
+        "residual_horizontal_BG_m": 6.361404043773999e-07,
+        "iterations": 3
+      },
+      "DWT_t": 31915.126670427133
+    }
+  ],
+  "cargo": [
+    {
+      "name": "CH1",
+      "mass_t": 4899.968767770863,
+      "level_BL_m": 14.406551118494463,
+      "centres_AP_port_BL_m": [
+        149.21238426927658,
+        9.234306202086144e-18,
+        7.9637373735367225
+      ],
+      "cargo_required_m3": 5830.962833647327,
+      "geometric_fill_volume_m3": 5889.861448128613,
+      "assumed_uniform_deduction_fraction": 0.01,
+      "reference_FSM_tm": 0
+    },
+    {
+      "name": "CH2",
+      "mass_t": 7202.159640385075,
+      "level_BL_m": 14.406551118494463,
+      "centres_AP_port_BL_m": [
+        123.90053853513245,
+        9.850542315050154e-18,
+        7.813749267264727
+      ],
+      "cargo_required_m3": 8570.56997205824,
+      "geometric_fill_volume_m3": 8657.141385917414,
+      "assumed_uniform_deduction_fraction": 0.01,
+      "reference_FSM_tm": 0
+    },
+    {
+      "name": "CH3",
+      "mass_t": 7144.757168401727,
+      "level_BL_m": 14.260277731978574,
+      "centres_AP_port_BL_m": [
+        95.4991428765398,
+        1.1131811625974736e-16,
+        7.758735496691531
+      ],
+      "cargo_required_m3": 8502.261030398055,
+      "geometric_fill_volume_m3": 8588.142464911705,
+      "assumed_uniform_deduction_fraction": 0.01,
+      "reference_FSM_tm": 0
+    },
+    {
+      "name": "CH4",
+      "mass_t": 6894.538942780078,
+      "level_BL_m": 13.709261150154816,
+      "centres_AP_port_BL_m": [
+        67.08775261555608,
+        8.821462027424982e-18,
+        7.533247980732653
+      ],
+      "cargo_required_m3": 8204.501341908293,
+      "geometric_fill_volume_m3": 8287.375106538087,
+      "assumed_uniform_deduction_fraction": 0.01,
+      "reference_FSM_tm": 0
+    },
+    {
+      "name": "CH5",
+      "mass_t": 5353.055302892968,
+      "level_BL_m": 11.97594618335896,
+      "centres_AP_port_BL_m": [
+        39.75452022321447,
+        2.3270323418554976e-17,
+        7.1918988074327395
+      ],
+      "cargo_required_m3": 6370.135810442632,
+      "geometric_fill_volume_m3": 6434.4806251372975,
+      "assumed_uniform_deduction_fraction": 0.01,
+      "reference_FSM_tm": 0
+    }
+  ],
+  "transfer_from_CH5_t": 766.433801978916,
+  "scope": "Conditional working budget and 1% uniformly reduced independent candidate geometry. Not certified actual loading or net capacity.",
+  "formal_cases_ready": 0
+}

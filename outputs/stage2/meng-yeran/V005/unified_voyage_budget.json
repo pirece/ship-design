@@ -1,0 +1,102 @@
+{
+  "status": "Working engineering budget, not confirmed actual voyage or machinery data",
+  "engine": {
+    "model": "5G45ME-C9.7",
+    "MCR_kW": 6950,
+    "rpm": 111,
+    "CSR_fraction": 0.9,
+    "CSR_kW": 6255,
+    "selection": "Working baseline A; B retained as alternative. Current hull propulsion match and old-engine mass delta unconfirmed.",
+    "SFOC_90pct_g_kWh_LCV42700": 166.9,
+    "HFO_LCV_kJ_kg": 40200,
+    "SFOC_tolerance_fraction": 0.05
+  },
+  "voyage": {
+    "distance_nm": 16000,
+    "speed_kn": 14,
+    "sea_days": 47.61904761904762,
+    "destination_port_days_reserved": 3,
+    "arrival_boundary": "Before destination port consumption and before cargo discharge; port allowance remains aboard at arrival."
+  },
+  "HFO": {
+    "main_use_t": 1330.6588253731345,
+    "arrival_reserve_t": 133.06588253731346,
+    "departure_t": 1463.724707910448,
+    "reserve_policy": "10% of main-engine voyage allowance, additional to 5% SFOC tolerance",
+    "reference_98pct_capacity_t": 1475.3496577061294,
+    "margin_t": 11.62494979568146
+  },
+  "MDO": {
+    "sea_average_electric_kW_assumed": 300,
+    "port_average_electric_kW_assumed": 600,
+    "generator_efficiency_assumed": 0.94,
+    "SFOC_budget_g_kWh_assumed": 220,
+    "sea_generator_t": 80.24316109422493,
+    "port_generator_t": 10.11063829787234,
+    "boiler_sea_t_day_assumed": 0.2,
+    "boiler_port_t_day_assumed": 0.5,
+    "boiler_t": 11.023809523809524,
+    "manoeuvre_t_assumed": 2,
+    "sea_and_port_total_allowance_t": 103.37760891590679,
+    "sea_through_arrival_consumption_t": 91.76697061803445,
+    "destination_port_allowance_t": 11.61063829787234,
+    "protected_arrival_reserve_t": 11.923212600773784,
+    "arrival_inventory_t": 23.533850898646122,
+    "departure_t": 115.30082151668057,
+    "reserve_policy": "max(10% consumption, 10% scaled full MDO capacity)",
+    "reference_98pct_capacity_t": 116.84748348758308,
+    "margin_t": 1.5466619709025053,
+    "manufacturer_or_target_load_analysis_confirmed": false
+  },
+  "freshwater": {
+    "persons": 25,
+    "potable_m3_person_day_assumed": 0.15,
+    "no_freshwater_maker_credit": true,
+    "potable_use_t": 178.57142857142858,
+    "distilled_makeup_t_day_sea_assumed": 0.1,
+    "distilled_makeup_t_day_port_assumed": 0.15,
+    "cooling_inventory_unchanged": true
+  },
+  "LO": {
+    "voyage_use_t_assumed": 10,
+    "policy": "Draw only storage/settling/cylinder stocks proportionally; leave sump inventories unchanged."
+  },
+  "solid_stores": {
+    "crew_and_effect_t_assumed": 2.5,
+    "provision_departure_t_assumed": 18,
+    "provision_arrival_t_assumed": 2,
+    "spare_t_assumed": 20,
+    "provision_basis": "Unscaled parent 18/2t reference retained as working allowance",
+    "spare_LW_or_DWT_classification_confirmed": false
+  },
+  "lightship": {
+    "mass_t": 8310.700160893894,
+    "status": "Group scaled-parent reference; actual target weight deltas and centres pending. Do not add complete new engine dry mass again."
+  },
+  "source_files": [
+    "05_calculations/B4_20261027/arrangement_inputs_v001.json",
+    "07_report/B3_舱容与完整稳性_v002/复算资料/R07_逐舱参考装载与容量补录.json",
+    "06_results/voyage_weight_interface_20261103/target_lightship_delta_ledger_v001.json"
+  ],
+  "actual_target_supply_confirmed": false,
+  "noncargo_DWT_departure_t": 2005.5201777692905,
+  "cargo_t": 31494.47982223071,
+  "cargo_change_from_previous_t": 14.604464808220655,
+  "transfer_from_CH5_t": 766.433801978916,
+  "equal_worst_end_root_exists": true,
+  "cargo_distribution_base_t": {
+    "CH1": 4696.734505078241,
+    "CH2": 6888.908505151347,
+    "CH3": 6894.808764349162,
+    "CH4": 6894.538942780078,
+    "CH5": 6119.489104871884
+  },
+  "below_D_assumed_net_maxmass_t": {
+    "CH1": 4899.968767770863,
+    "CH2": 7202.159640385075,
+    "CH3": 7211.1094663709555,
+    "CH4": 7210.8424668823145,
+    "CH5": 6431.927450787999
+  },
+  "actual_net_capacity_confirmed": false
+}

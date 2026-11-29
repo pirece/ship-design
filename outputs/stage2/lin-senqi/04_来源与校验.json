@@ -1,0 +1,48 @@
+{
+  "reviewed_commit": "ac8f558d9d1decb0c11ded0b0d63dd1be0ba168e",
+  "date": "2026-11-29",
+  "validation_scope": "读取DXF ENTITIES与PNG目视检查；DWG仅记录校验和，未在CAD中验证；本次不新增设计计算/改图",
+  "source_files": [
+    {
+      "path": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_概念初稿.dxf",
+      "sha256": "173c51b6b28ed29239aa51151549094437ba85498933eebaa3f1b2a81fc6889a"
+    },
+    {
+      "path": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_概念初稿.dwg",
+      "sha256": "019b435ef31ae97b40614d0780729c921664ac733ac4cbcdd57582851f8c8a6b"
+    },
+    {
+      "path": "outputs/33500DWT_图纸模型表格_20261101/04图纸_旧方案概念稿/目标船_总布置图_预览.png",
+      "sha256": "19a839ae27917730a3f1249f911e367bc09ad41e81a4c9fbf99e5908372bae91"
+    },
+    {
+      "path": "B组_33500DWT_B3舱容与完整稳性_组员交接包_V002(1)/03_复算数据/B3_capacity_and_four_provisional_cases.json",
+      "sha256": "d66bb0abd948e366b50384fc9df920ec540a08e4c976d1cc1a28e34504104088"
+    },
+    {
+      "path": "B组_33500DWT_B3舱容与完整稳性_组员交接包_V002(1)/03_复算数据/R05_开口标绘坐标.csv",
+      "sha256": "2dcb4f2ec575eca2c0bce1a9aad03494a5088bc5febfcb1ef8d82553514a9137"
+    },
+    {
+      "path": "B组_33500DWT_B3舱容与完整稳性_组员交接包_V002(1)/03_复算数据/R07_逐舱参考载况与舱位.csv",
+      "sha256": "4122e4b6e6e8d7696970ce5642e8b7a3f59f57b80452add2b122bf4cb4c04059"
+    }
+  ],
+  "dxf_entity_counts": {
+    "TEXT": 25,
+    "LWPOLYLINE": 20,
+    "LINE": 24,
+    "CIRCLE": 8
+  },
+  "checks": {
+    "five_hold_rectangles": true,
+    "four_crane_centres": true,
+    "unknown_main_engine_mass_is_null": true
+  },
+  "presentation_scope_update": {
+    "date": "2026-11-29",
+    "basis": "林森崎本人明确原总布置图仅作PPT示例，直接沿用无需修改",
+    "primary_handoff": "05_PPT整合交接.md",
+    "original_source_hashes_unchanged": true
+  }
+}
