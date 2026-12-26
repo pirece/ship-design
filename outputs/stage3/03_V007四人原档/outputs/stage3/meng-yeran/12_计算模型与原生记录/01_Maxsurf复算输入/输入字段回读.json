@@ -1,0 +1,94 @@
+{
+  "source": "a224081f6bf50c7189e6e170551b86c7d06b9b40e681aa01633b53c572b6132a",
+  "status": "本轮没有可操作的分析窗口。四个 HML 仅按工程内已验证单行合量模板生成和字段回读，尚未在软件中导入和计算。",
+  "files": {
+    "B3_V007.msd": {
+      "sha": "0ecfe1e2f0e34ded32bb0d7cc9fa9911da2b56d44b7c45896fdf82d430bab578",
+      "source_name": "B3_ALT5.msd"
+    },
+    "B3_V007.hmd": {
+      "sha": "ee4eaea16057dd40692bbeea9919ae9cf1c4debb70eb0ee1b9ed08a699a60405",
+      "source_name": "B3_ALT5.hmd"
+    },
+    "V007_TGT_FULL_DEP.hml": {
+      "sha": "c866938c5f39b90fcd8ea0fd7dc8094f2874e72d473d332c603d8c40fe325da6",
+      "fields": [
+        1.0,
+        42143168.0,
+        88.40006256103516,
+        8.599627494812012,
+        -0.00105417356826365,
+        993863.8125
+      ],
+      "data_order": [
+        "qty",
+        "kg",
+        "LCG",
+        "KG",
+        "TCG_starboard",
+        "FSM_kg_m"
+      ],
+      "id": "08242542-18f8-5a05-a0da-6a908da77d0a"
+    },
+    "V007_TGT_FULL_ARR.hml": {
+      "sha": "010bca24f006ca5a24afaf8908489bcdfe722680849be42972228aeeeead5ff3",
+      "fields": [
+        1.0,
+        42078364.0,
+        88.66422271728516,
+        8.232544898986816,
+        -0.000726390047930181,
+        775542.8125
+      ],
+      "data_order": [
+        "qty",
+        "kg",
+        "LCG",
+        "KG",
+        "TCG_starboard",
+        "FSM_kg_m"
+      ],
+      "id": "9669ee9a-f1a3-594e-a3ae-a241580f2726"
+    },
+    "V007_TGT_BALLAST_DEP.hml": {
+      "sha": "f59da04f6164bed817464801bd5c55821ab62dd1b5a26a40f72ff0932e6dd2d8",
+      "fields": [
+        1.0,
+        22063908.0,
+        86.84774017333984,
+        7.540289402008057,
+        -0.0020135242957621813,
+        3835983.5
+      ],
+      "data_order": [
+        "qty",
+        "kg",
+        "LCG",
+        "KG",
+        "TCG_starboard",
+        "FSM_kg_m"
+      ],
+      "id": "fc52eb76-84e2-5901-81ad-cbb93642e430"
+    },
+    "V007_TGT_BALLAST_ARR.hml": {
+      "sha": "d13ff0807c0d0716ea50e7ff12538ebc61e7d938380a3d6a303316bdb76c30b5",
+      "fields": [
+        1.0,
+        20050110.0,
+        87.06962585449219,
+        7.2416253089904785,
+        -0.0015244458336383104,
+        5526338.0
+      ],
+      "data_order": [
+        "qty",
+        "kg",
+        "LCG",
+        "KG",
+        "TCG_starboard",
+        "FSM_kg_m"
+      ],
+      "id": "21ffdecc-5656-518f-8746-5ff35805397b"
+    }
+  }
+}

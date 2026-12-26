@@ -1,0 +1,598 @@
+{
+  "model": {
+    "file": "02C_五舱折叠与起重机分层_V007.3dm",
+    "sha256": "1cd03e03ce3aec67a6a150d3c1fc3d3f536b19e8174c7e59f3da5cfe17f2dd2a",
+    "objects": 1517,
+    "closed": 618,
+    "layers": {
+      "01_Hull_B3": 14,
+      "02_Deck_coamings": 44,
+      "04_Stations": 16,
+      "03_Vents_access": 30,
+      "08_Pad_positions": 412,
+      "06_Crossjoint_guides": 258,
+      "05_Clearance_bands": 5,
+      "09_Drainage_reserve": 10,
+      "07_Axis_traces": 20,
+      "10_Closed_plates": 80,
+      "11_Closed_axes": 30,
+      "12_Closed_jib": 8,
+      "20_Sync_CH1_conflict_plates": 80,
+      "21_Sync_CH1_conflict_axes": 30,
+      "22_Sync_CH1_conflict_jib": 8,
+      "30_Aft_45_plates": 80,
+      "31_Aft_45_axes": 30,
+      "32_Aft_45_jib": 8,
+      "40_Open_89_plates": 80,
+      "41_Open_89_axes": 30,
+      "42_Open_89_jib": 8,
+      "50_Stowed_contact_plates": 80,
+      "51_Stowed_contact_axes": 30,
+      "52_Stowed_contact_jib": 8,
+      "60_Lift_CH2_CH4_plates": 80,
+      "61_Lift_CH2_CH4_axes": 30,
+      "62_Lift_CH2_CH4_jib": 8
+    },
+    "panel_count": 120,
+    "bbox_error": 2.842170943040401e-14,
+    "volume_error": 7.73425767874869e-12,
+    "visible": [
+      "01_Hull_B3",
+      "02_Deck_coamings",
+      "03_Vents_access",
+      "04_Stations",
+      "40_Open_89_plates",
+      "41_Open_89_axes",
+      "42_Open_89_jib"
+    ],
+    "src": "56617ca2df683f86692bdd0415a25407c21e849e76fed8ebf53f0285cf468613"
+  },
+  "angles": {
+    "hits": 71384,
+    "tests": 569824,
+    "pair_checks": 71220,
+    "same_end": 71220,
+    "sets": 160,
+    "gaps": [
+      {
+        "hold": "CH1",
+        "timing": "simultaneous",
+        "profile": "body",
+        "n": 3561,
+        "touch": 104,
+        "sampled_first": 3.875,
+        "sampled_last": 6.45,
+        "root1": 3.8723889445969792,
+        "root2": 6.457393934937189,
+        "gap_min": -0.0034763539496651674
+      },
+      {
+        "hold": "CH1",
+        "timing": "sequential",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.024261823025167415
+      },
+      {
+        "hold": "CH1",
+        "timing": "simultaneous",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 154,
+        "sampled_first": 3.45,
+        "sampled_last": 7.275,
+        "root1": 3.4343228188784565,
+        "root2": 7.279569878699601,
+        "gap_min": -0.007694163730640469
+      },
+      {
+        "hold": "CH1",
+        "timing": "sequential",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.022152918134679764
+      },
+      {
+        "hold": "CH2",
+        "timing": "simultaneous",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.014067434516977784
+      },
+      {
+        "hold": "CH2",
+        "timing": "sequential",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.03303371725848889
+      },
+      {
+        "hold": "CH2",
+        "timing": "simultaneous",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.0111801031237313
+      },
+      {
+        "hold": "CH2",
+        "timing": "sequential",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.031590051561865645
+      },
+      {
+        "hold": "CH3",
+        "timing": "simultaneous",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.014067434516977784
+      },
+      {
+        "hold": "CH3",
+        "timing": "sequential",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.03303371725848889
+      },
+      {
+        "hold": "CH3",
+        "timing": "simultaneous",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.0111801031237313
+      },
+      {
+        "hold": "CH3",
+        "timing": "sequential",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.031590051561865645
+      },
+      {
+        "hold": "CH4",
+        "timing": "simultaneous",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.014067434516977784
+      },
+      {
+        "hold": "CH4",
+        "timing": "sequential",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.03303371725848889
+      },
+      {
+        "hold": "CH4",
+        "timing": "simultaneous",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.0111801031237313
+      },
+      {
+        "hold": "CH4",
+        "timing": "sequential",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.031590051561865645
+      },
+      {
+        "hold": "CH5",
+        "timing": "simultaneous",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.014067434516977784
+      },
+      {
+        "hold": "CH5",
+        "timing": "sequential",
+        "profile": "body",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.03303371725848889
+      },
+      {
+        "hold": "CH5",
+        "timing": "simultaneous",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.0111801031237313
+      },
+      {
+        "hold": "CH5",
+        "timing": "sequential",
+        "profile": "envelope",
+        "n": 3561,
+        "touch": 0,
+        "sampled_first": null,
+        "sampled_last": null,
+        "root1": null,
+        "root2": null,
+        "gap_min": 0.031590051561865645
+      }
+    ]
+  },
+  "browser": {
+    "sha256": "dc71a2e87d676dc5d66487984d040fab4612afa0d2a9f2efb018a8810021b695",
+    "browser": "159.0.4402.72",
+    "cases": [
+      [
+        "CH1　13.420 × 15.196 m",
+        "-3.48 mm",
+        "2.101 m",
+        "钢体相交",
+        4
+      ],
+      [
+        "CH1　13.420 × 15.196 m",
+        "22.15 mm",
+        "2.101 m",
+        "当前纵剖分离",
+        4
+      ],
+      [
+        "CH2　19.735 × 19.735 m",
+        "2.923 m",
+        "CR4",
+        "当前纵剖分离",
+        4
+      ],
+      [
+        "CH3　19.735 × 19.735 m",
+        "18.351 m",
+        "CR2、CR3",
+        "当前纵剖分离",
+        4
+      ],
+      [
+        "CH4　19.735 × 19.735 m",
+        "18.351 m",
+        "0.687 m",
+        "当前纵剖分离",
+        4
+      ],
+      [
+        "CH5　19.735 × 19.735 m",
+        "52.00 mm",
+        "未见相交",
+        "当前纵剖分离",
+        4
+      ]
+    ],
+    "scenarios": 375,
+    "charts": [],
+    "modes": [],
+    "overflow": [
+      [
+        1440,
+        1440
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        820,
+        820
+      ],
+      [
+        390,
+        390
+      ],
+      [
+        320,
+        320
+      ]
+    ],
+    "errors": [],
+    "calls": [],
+    "check": {
+      "tests": 322410,
+      "max_abs_delta": 7.389644451905042e-13
+    }
+  },
+  "replay": {
+    "kitsource": "B组_V007_联合工况独立复算源数据.zip",
+    "archive_sha": "233cb8c7d43a50bccc2e6039ec84c527e1e495c9028f0b221cb48cfb8acf50cd",
+    "solver": {
+      "CoverTest.cs": "cbb7a78a1dcec62dc559d01341d6f4df59da11afeb5002f927bb186f617fb2f9",
+      "HF.cs": "a8193bb8a366fe4b4bd0fc7684b73316654aee1a6e36c2f584fd948986ae3a8b",
+      "publicwet.cs": "e1f50f89c6d82c84bfce14e31800fc314acbaf46ce4b9474b37566156706612c",
+      "replay_cover.py": "8b4939d0e5d612c5c43f9a8e21183eb5c680678057a95bd7aee6812735c3f38a",
+      "seed_planes.csv": "7f497e4a77444ffe4a6711bf1e128ae1caa6400b2699c66b5e1fc5425eebc9e8"
+    },
+    "result": {
+      "hull_sha256": "94132d0a1afbf2bf82b7f2ffe6d182f17170fb8f8cbf401ff57a217b69d0c16a",
+      "scope": "all",
+      "cover": {
+        "n": 2768,
+        "max_abs_error": {
+          "gm": 0.0,
+          "AP": 0.0,
+          "FP": 0.0,
+          "trim": 0.0,
+          "heel": 0.0
+        }
+      },
+      "dead": {
+        "n": 1964,
+        "max_abs_error": {
+          "gm": 0.0,
+          "AP": 0.0,
+          "FP": 0.0,
+          "trim": 0.0,
+          "heel": 0.0
+        }
+      },
+      "loads": {
+        "n": 30534,
+        "max_abs_error": {
+          "GZ": 0.0,
+          "mid": 0.0,
+          "trim": 0.0
+        }
+      }
+    }
+  },
+  "grid": {
+    "gm_88_192": 0.000934549777549698,
+    "gm_128_192": 0.0003542116632502257,
+    "heel_88_192": 0.0002535263473379956,
+    "heel_128_192": 9.285272288050983e-05,
+    "AP_88_192": 0.0002229409208407418,
+    "AP_128_192": 6.052765050945652e-05,
+    "FP_88_192": 0.0004679045446085439,
+    "FP_128_192": 0.0001670481192075357,
+    "trim_88_192": 0.00038638521348510757,
+    "trim_128_192": 0.00017693410482033656,
+    "mid_88_192": 0.00033934117315936874,
+    "mid_128_192": 0.00011189499085162424
+  },
+  "thicker": {
+    "n": 1964,
+    "mass": 919.5862186241673,
+    "deltaZ": 67.51197080254501,
+    "new": [
+      {
+        "hold": "CH1",
+        "wave_net": 17.0,
+        "dead0": 4.506147624202041,
+        "U0": 1.027097608064005,
+        "U1": 0.9683799353044384,
+        "net": 18.0,
+        "gross": 19.999999999999996,
+        "dead": 4.677528092995077,
+        "delta_m": 3.5723085382152675,
+        "m": 97.49987067970389,
+        "dx_one": 5.993174799793879,
+        "dz_both": 5.351538350405207,
+        "remainder": 594.7667619899879,
+        "rem_x": 150.96627977272192,
+        "rem_z": 7.296476205812314
+      },
+      {
+        "hold": "CH2",
+        "wave_net": 21.0,
+        "dead0": 5.123846503431431,
+        "U0": 1.0316722537291234,
+        "U1": 0.9902786224669444,
+        "net": 22.0,
+        "gross": 24.0,
+        "dead": 5.294637805222868,
+        "delta_m": 6.793960750785743,
+        "m": 210.61705754920519,
+        "dx_one": 16.66761515151838,
+        "dz_both": 15.540108113034881,
+        "remainder": 775.1629033374829,
+        "rem_x": 124.24040233276213,
+        "rem_z": 6.406587651967117
+      },
+      {
+        "hold": "CH3",
+        "wave_net": 20.0,
+        "dead0": 4.9530552016399945,
+        "U0": 1.0352836860715475,
+        "U1": 0.9914301923079338,
+        "net": 21.0,
+        "gross": 23.0,
+        "dead": 5.123846503431431,
+        "delta_m": 6.7939607507858,
+        "m": 203.82309679841944,
+        "dx_one": 16.667615151518486,
+        "dz_both": 15.54010811303501,
+        "remainder": 786.7843859339429,
+        "rem_x": 95.51883755459635,
+        "rem_z": 6.511022536927928
+      },
+      {
+        "hold": "CH4",
+        "wave_net": 20.0,
+        "dead0": 4.9530552016399945,
+        "U0": 1.0352836860715475,
+        "U1": 0.9914301923079338,
+        "net": 21.0,
+        "gross": 23.0,
+        "dead": 5.123846503431431,
+        "delta_m": 6.7939607507857716,
+        "m": 203.82309679841936,
+        "dx_one": 16.66761515151848,
+        "dz_both": 15.540108113034922,
+        "remainder": 795.4739252561567,
+        "rem_x": 67.76936369746628,
+        "rem_z": 6.534388140984288
+      },
+      {
+        "hold": "CH5",
+        "wave_net": 20.0,
+        "dead0": 4.9530552016399945,
+        "U0": 1.0352836860715475,
+        "U1": 0.9914301923079338,
+        "net": 21.0,
+        "gross": 23.0,
+        "dead": 5.123846503431432,
+        "delta_m": 6.7939607507858,
+        "m": 203.8230967984194,
+        "dx_one": 16.66761515151859,
+        "dz_both": 15.540108113034988,
+        "remainder": 650.6482698859281,
+        "rem_x": 40.16787222556822,
+        "rem_z": 6.063481065423026
+      }
+    ],
+    "gm": {
+      "id": 620,
+      "group": "四机同舷",
+      "case": "A",
+      "phase": 0,
+      "step": "47",
+      "side": 1,
+      "gm": 3.280639324985236,
+      "heel": -2.0177246604190016,
+      "AP": 10.340323957397622,
+      "FP": 9.952299799646909,
+      "trim": 0.38802415775071386,
+      "delta_gm": -0.0016125748269972817,
+      "delta_heel": -0.0009870721868252552,
+      "delta_AP": -6.070360763388294e-06,
+      "delta_FP": -7.194393768727991e-06,
+      "delta_trim": 1.124033004062941e-06,
+      "GZ": 1.2864279086421959e-11,
+      "res_mass": -3.637978807091713e-11,
+      "res_bg": 1.1921589149893608e-10
+    },
+    "trim": {
+      "id": 1981,
+      "group": "静浮",
+      "case": "SCH2F",
+      "phase": 1,
+      "step": "0",
+      "side": 0,
+      "gm": 3.82854460296638,
+      "heel": -0.010870855202112315,
+      "AP": 10.27525684887857,
+      "FP": 10.129517677035278,
+      "trim": 0.14573917184329252,
+      "delta_gm": -0.00019018799491554716,
+      "delta_heel": -5.400292026266906e-07,
+      "delta_AP": -0.00014190239214606493,
+      "delta_FP": 0.00014863524775243775,
+      "delta_trim": -0.00029053763989933534,
+      "GZ": 7.302817205123713e-14,
+      "res_mass": 3.106833901256323e-08,
+      "res_bg": 1.3502639544665795e-10
+    },
+    "heel": {
+      "id": 492,
+      "group": "四机同舷",
+      "case": "A",
+      "phase": 0,
+      "step": "39",
+      "side": 1,
+      "gm": 3.5263996484675606,
+      "heel": -2.0193178693514735,
+      "AP": 9.837379504938642,
+      "FP": 9.166921987908651,
+      "trim": 0.6704575170299906,
+      "delta_gm": -0.001734557459106778,
+      "delta_heel": -0.0009886928126117134,
+      "delta_AP": -5.103258731153915e-06,
+      "delta_FP": -7.583169304936632e-06,
+      "delta_trim": 2.479910574670896e-06,
+      "GZ": 1.181757469659317e-11,
+      "res_mass": -3.637978807091713e-11,
+      "res_bg": 1.589097273907436e-10
+    },
+    "grid": {
+      "gm_128_192": 0.0003542174257269437,
+      "heel_128_192": 9.292789095494136e-05,
+      "AP_128_192": 6.053305635056461e-05,
+      "FP_128_192": 0.00016705339432654398,
+      "trim_128_192": 0.0001769436748118025
+    }
+  },
+  "note": "两个重量情景均从空船分区反扣。仅对照几何、梁条和独立静浮态，未据此确认开口受保护、设备型号或批准装卸。"
+}

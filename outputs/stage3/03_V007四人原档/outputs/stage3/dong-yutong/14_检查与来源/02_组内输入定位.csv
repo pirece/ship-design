@@ -1,0 +1,15 @@
+﻿文件,Git blob 标识,仓库位置
+02_组长第二阶段结果说明.md,baab42e26d71a826d91e2859839638649c8b507d,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/02_%E7%BB%84%E9%95%BF%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E7%BB%93%E6%9E%9C%E8%AF%B4%E6%98%8E.md
+DMAU.IPT,2faa4c72a414c23fc91aea7fa76737a66c1977a8,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/DMAU_%E5%8F%82%E8%80%83%E5%B7%A5%E5%86%B5/DMAU.IPT
+DMAU.OUT,afba8e3cc0ec1e378d0df398ededc110408a276f,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/DMAU_%E5%8F%82%E8%80%83%E5%B7%A5%E5%86%B5/DMAU.OUT
+engine_selection_record.json,bca113b7b452d418395149d8f4cd6a1f4a18f542,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/engine_selection_record.json
+resistance_inputs.json,7cfd3e22db3bafd3f8f3cda0f7483848aa17a06a,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/resistance_inputs.json
+resistance_power_curve.csv,95159c5431823e15661731bcd05e631e9690ae60,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/resistance_power_curve.csv
+stage2_summary.json,812ed8cdf5b68e3d928e0b73ca23556fe66e53da,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/data/stage2_summary.json
+主机工作点.py,a816055761091e289e6eb901ad1c6b457aad18a9,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/scripts/%E4%B8%BB%E6%9C%BA%E5%B7%A5%E4%BD%9C%E7%82%B9.py
+参考工况快速性.py,dd8416625ecb2b95cd58a0f2bc7c00113eb48146,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/scripts/%E5%8F%82%E8%80%83%E5%B7%A5%E5%86%B5%E5%BF%AB%E9%80%9F%E6%80%A7.py
+02_已有布置参数与缺项.json,103c6d6e6db27c3c0124f889ce17c9085a712018,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/lin-senqi/02_%E5%B7%B2%E6%9C%89%E5%B8%83%E7%BD%AE%E5%8F%82%E6%95%B0%E4%B8%8E%E7%BC%BA%E9%A1%B9.json
+03_设备与布置参数表.md,6f5075e82c3a4707dc06cdb3030def843ba04184,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/lin-senqi/03_%E8%AE%BE%E5%A4%87%E4%B8%8E%E5%B8%83%E7%BD%AE%E5%8F%82%E6%95%B0%E8%A1%A8.md
+Hull_1109.msd,263ead7b3f112cfe09c2255ed242e98db3904e35,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/wang-hongyi/Hull_1109.msd
+Hydrostatics_12_drafts.csv,9755300faac8345de8d9e35eee1aa42d17d5711d,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/wang-hongyi/Hydrostatics_12_drafts.csv
+5G45ME-C9-7-LL-EGB-LS-111-0-rpm-6950-kW-data.xlsx,00a1829a8b3489a3a3969984107bf9fbf7829c50,https://github.com/pirece/ship-design/blob/work/dong-yutong-stage2/outputs/stage2/dong-yutong/official_engine/5G45ME-C9-7-LL-EGB-LS-111-0-rpm-6950-kW-data.xlsx

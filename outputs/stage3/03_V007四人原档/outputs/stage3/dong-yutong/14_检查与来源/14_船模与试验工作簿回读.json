@@ -1,0 +1,63 @@
+{
+  "models": [
+    {
+      "scale": 22,
+      "file": "09E_B3_1比22_试验几何参考.3dm",
+      "objects": 67,
+      "nurbs": 14,
+      "meshes": 14,
+      "openings": 0,
+      "lines": 39,
+      "max_mm": 2.7284841053187847e-12,
+      "max_hull_mm": 2.7284841053187847e-12,
+      "layers": {
+        "01_Hull": 14,
+        "03_P1_Main": 6,
+        "02_Rudder": 2,
+        "04_P2_Alternative": 6,
+        "10_References": 4,
+        "11_WL_eq": 7,
+        "12_WL_dep": 7,
+        "13_WL_arr": 7,
+        "14_WL_bdep": 7,
+        "15_WL_barr": 7
+      },
+      "sha256": "638b4cca922bbc34607a98c7bc824c1279e9a40ac1ab8684d620373beb407273"
+    },
+    {
+      "scale": 40,
+      "file": "08F_B3_1比40_试验几何参考.3dm",
+      "objects": 227,
+      "nurbs": 14,
+      "meshes": 115,
+      "openings": 66,
+      "lines": 32,
+      "max_mm": 9.094947017729282e-12,
+      "max_hull_mm": 1.8189894035458565e-12,
+      "layers": {
+        "01_Hull": 14,
+        "03_Upper_Deck": 24,
+        "04_Superstructures": 10,
+        "05_Bridge": 35,
+        "06_Hatches": 40,
+        "08_Windows": 4,
+        "02_Rudder": 2,
+        "07_Openings": 66,
+        "10_References": 4,
+        "11_WL_dep": 7,
+        "12_WL_arr": 7,
+        "13_WL_bdep": 7,
+        "14_WL_barr": 7
+      },
+      "sha256": "698cc9d5cd8c18e3d993d24898bdd6b4152833e87d3e3668b8e41af1fc40c9da"
+    }
+  ],
+  "original09_matching_points": 125,
+  "rpm_and_brake_kW_max_diff": [
+    7.725020623183809e-10,
+    2.2785752662457526e-07
+  ],
+  "excel": 1233,
+  "import_logic_cases": 1420,
+  "note": "只检查传递、公式和试验前预报。实测、结构吃水和设备确认须另取依据。"
+}
