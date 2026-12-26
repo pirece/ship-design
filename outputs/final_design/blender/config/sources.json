@@ -1,0 +1,64 @@
+{
+  "目录": "outputs/stage3",
+  "坐标": "米，AP/CL/BL 原点，+X 艏，+Y 左舷，+Z 上",
+  "矩阵": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "python": "3.13.0",
+  "解释器": "C:\\Users\\董昱彤\\Desktop\\船舶设计\\outputs\\final_design\\blender\\.cache\\venv\\Scripts\\python.exe",
+  "rhino3dm": "9.2.0",
+  "基准": "47a83a518949a981dd189240b7d00ced73bec76b",
+  "HEAD": "47a83a518949a981dd189240b7d00ced73bec76b",
+  "模型": {
+    "B3": {
+      "路径": "03_V007四人原档/outputs/stage3/wang-hongyi/12_计算模型与原生记录/02_Rhino设计模型/B3_V007_船体舱室及总布置.3dm",
+      "SHA256": "56617ca2df683f86692bdd0415a25407c21e849e76fed8ebf53f0285cf468613",
+      "字节": 46264882,
+      "对象": 931,
+      "图层": 28,
+      "单位": "m"
+    },
+    "02B": {
+      "路径": "03_V007四人原档/outputs/stage3/lin-senqi/12_计算模型与原生记录/07_锚链舱比较/02B_艏尖舱与锚链舱方案比较_V007.3dm",
+      "SHA256": "36819b56f891c912411154b00dcd7554a17f811aad5ee4ac34746721c0d73122",
+      "字节": 8605906,
+      "对象": 16,
+      "图层": 9,
+      "单位": "m"
+    },
+    "02C": {
+      "路径": "03_V007四人原档/outputs/stage3/lin-senqi/12_计算模型与原生记录/12_舱盖与吊臂收放/02C_五舱折叠与起重机分层_V007.3dm",
+      "SHA256": "1cd03e03ce3aec67a6a150d3c1fc3d3f536b19e8174c7e59f3da5cfe17f2dd2a",
+      "字节": 2835178,
+      "对象": 1517,
+      "图层": 27,
+      "单位": "m"
+    }
+  },
+  "Blender": "4.5.3 LTS",
+  "Blender路径": "C:\\Users\\董昱彤\\Desktop\\船舶设计\\outputs\\final_design\\blender\\.cache\\blender-4.5.3-windows-x64\\blender.exe",
+  "内置Python": "3.11.11 (main, May 31 2025, 09:35:27) [MSC v.1929 64 bit (AMD64)]"
+}

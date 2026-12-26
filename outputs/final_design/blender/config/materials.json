@@ -1,0 +1,254 @@
+{
+  "干舷": {
+    "sRGB": "#183C58",
+    "roughness": 0.36,
+    "metallic": 0.14,
+    "emission": 0
+  },
+  "水下": {
+    "sRGB": "#A74134",
+    "roughness": 0.45,
+    "metallic": 0.12,
+    "emission": 0
+  },
+  "甲板": {
+    "sRGB": "#547F7B",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "楼甲板": {
+    "sRGB": "#365A6A",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "围板": {
+    "sRGB": "#345D60",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "舱盖": {
+    "sRGB": "#488F8B",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "加强材": {
+    "sRGB": "#275B61",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "上建": {
+    "sRGB": "#F1EEE1",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "玻璃": {
+    "sRGB": "#134462",
+    "roughness": 0.18,
+    "metallic": 0.32,
+    "emission": 0
+  },
+  "甲板边": {
+    "sRGB": "#9BBDB9",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "吊机": {
+    "sRGB": "#E8AD49",
+    "roughness": 0.39,
+    "metallic": 0.12,
+    "emission": 0
+  },
+  "主臂": {
+    "sRGB": "#F4BC50",
+    "roughness": 0.37,
+    "metallic": 0.15,
+    "emission": 0
+  },
+  "桅杆": {
+    "sRGB": "#364E5B",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "缆索": {
+    "sRGB": "#283740",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "桨": {
+    "sRGB": "#D09441",
+    "roughness": 0.29,
+    "metallic": 0.68,
+    "emission": 0
+  },
+  "轴": {
+    "sRGB": "#919FA4",
+    "roughness": 0.3,
+    "metallic": 0.67,
+    "emission": 0
+  },
+  "舵": {
+    "sRGB": "#A64431",
+    "roughness": 0.45,
+    "metallic": 0.13,
+    "emission": 0
+  },
+  "救生艇": {
+    "sRGB": "#F07128",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "烟囱": {
+    "sRGB": "#233A50",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "色带": {
+    "sRGB": "#EF7937",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "系泊": {
+    "sRGB": "#536574",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "链舱": {
+    "sRGB": "#BA8C52",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "机组": {
+    "sRGB": "#45879A",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "锅炉": {
+    "sRGB": "#C88254",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "主机": {
+    "sRGB": "#E6AC4E",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "应急": {
+    "sRGB": "#DB6948",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "舱界": {
+    "sRGB": "#BCC7CD",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "压载": {
+    "sRGB": "#0C9EDB",
+    "roughness": 0.29,
+    "metallic": 0.09,
+    "emission": 0
+  },
+  "燃油": {
+    "sRGB": "#9B7455",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "滑油": {
+    "sRGB": "#9B926A",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "淡水": {
+    "sRGB": "#4BB4A2",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "服务": {
+    "sRGB": "#A88394",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "散货": {
+    "sRGB": "#DAA14F",
+    "roughness": 0.88,
+    "metallic": 0,
+    "emission": 0
+  },
+  "扣除": {
+    "sRGB": "#E04436",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "空舱": {
+    "sRGB": "#BED4DE",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "水线": {
+    "sRGB": "#45DEEB",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0.7
+  },
+  "液面": {
+    "sRGB": "#5CF4FF",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0.5
+  },
+  "剖壳": {
+    "sRGB": "#9BAEB8",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "剖缘": {
+    "sRGB": "#1C3F55",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0
+  },
+  "型线": {
+    "sRGB": "#F1CB69",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0.38
+  },
+  "接缝": {
+    "sRGB": "#F7D28B",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0.3
+  },
+  "型深": {
+    "sRGB": "#226885",
+    "roughness": 0.47,
+    "metallic": 0.08,
+    "emission": 0.12
+  }
+}
