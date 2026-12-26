@@ -1,0 +1,45 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+进速系数 J,J=0.0,原表,0.0,0.00,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第2行,J=0.0,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.0,原表,0.476,0.47600,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第2行,J=0.0,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.0,原表,0.06934,0.06934,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第2行,J=0.0,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.0,原表,0.0,0.00000,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第2行,J=0.0,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.1,原表,0.1,0.10,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第3行,J=0.1,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.1,原表,0.4413,0.44130,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第3行,J=0.1,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.1,原表,0.06472,0.06472,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第3行,J=0.1,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.1,原表,0.1085,0.10850,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第3行,J=0.1,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.2,原表,0.2,0.20,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第4行,J=0.2,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.2,原表,0.4034,0.40340,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第4行,J=0.2,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.2,原表,0.05983,0.05983,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第4行,J=0.2,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.2,原表,0.2146,0.21460,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第4行,J=0.2,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.3,原表,0.3,0.30,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第5行,J=0.3,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.3,原表,0.3626,0.36260,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第5行,J=0.3,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.3,原表,0.05466,0.05466,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第5行,J=0.3,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.3,原表,0.3167,0.31670,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第5行,J=0.3,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.4,原表,0.4,0.40,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第6行,J=0.4,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.4,原表,0.3193,0.31930,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第6行,J=0.4,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.4,原表,0.0492,0.04920,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第6行,J=0.4,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.4,原表,0.4131,0.41310,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第6行,J=0.4,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.5,原表,0.5,0.50,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第7行,J=0.5,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.5,原表,0.2739,0.27390,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第7行,J=0.5,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.5,原表,0.04346,0.04346,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第7行,J=0.5,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.5,原表,0.5015,0.50150,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第7行,J=0.5,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.6,原表,0.6,0.60,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第8行,J=0.6,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.6,原表,0.2268,0.22680,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第8行,J=0.6,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.6,原表,0.03743,0.03743,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第8行,J=0.6,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.6,原表,0.5786,0.57860,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第8行,J=0.6,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.7,原表,0.7,0.70,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第9行,J=0.7,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.7,原表,0.1783,0.17830,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第9行,J=0.7,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.7,原表,0.03111,0.03111,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第9行,J=0.7,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.7,原表,0.6386,0.63860,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第9行,J=0.7,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.8,原表,0.8,0.80,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第10行,J=0.8,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.8,原表,0.1289,0.12890,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第10行,J=0.8,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.8,原表,0.0245,0.02450,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第10行,J=0.8,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.8,原表,0.6702,0.67020,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第10行,J=0.8,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=0.9,原表,0.9,0.90,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第11行,J=0.9,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=0.9,原表,0.079,0.07900,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第11行,J=0.9,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=0.9,原表,0.01758,0.01758,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第11行,J=0.9,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=0.9,原表,0.6431,0.64310,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第11行,J=0.9,原值,V007,主案,η0,原桨敞水
+进速系数 J,J=1.0,原表,1.0,1.00,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第12行,J=1.0,原值,V007,主案,J,原桨敞水
+推力系数 KT,J=1.0,原表,0.0288,0.02880,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第12行,J=1.0,原值,V007,主案,KT,原桨敞水
+转矩系数 KQ,J=1.0,原表,0.01037,0.01037,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第12行,J=1.0,原值,V007,主案,KQ,原桨敞水
+敞水效率,J=1.0,原表,0.4415,0.44150,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_四叶桨敞水特性.csv,CSV 第12行,J=1.0,原值,V007,主案,η0,原桨敞水

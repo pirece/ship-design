@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="352.8pt" viewBox="0 0 820.8 352.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 352.8 
+L 820.8 352.8 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 178.9344 254.016 
+L 776.4768 254.016 
+L 776.4768 63.504 
+L 178.9344 63.504 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 178.9344 254.016 
+L 178.9344 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="178.9344" y="273.20725" transform="rotate(-0 178.9344 273.20725)">0.00</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 287.578473 254.016 
+L 287.578473 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="287.578473" y="273.20725" transform="rotate(-0 287.578473 273.20725)">0.05</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 396.222545 254.016 
+L 396.222545 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="396.222545" y="273.20725" transform="rotate(-0 396.222545 273.20725)">0.10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 504.866618 254.016 
+L 504.866618 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="504.866618" y="273.20725" transform="rotate(-0 504.866618 273.20725)">0.15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 613.510691 254.016 
+L 613.510691 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="613.510691" y="273.20725" transform="rotate(-0 613.510691 273.20725)">0.20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 722.154764 254.016 
+L 722.154764 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="722.154764" y="273.20725" transform="rotate(-0 722.154764 273.20725)">0.25</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="477.7056" y="298.678188" transform="rotate(-0 477.7056 298.678188)">30° 后可用面积（m·rad）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="fill: #142f48; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="170.9344" y="117.924308" transform="rotate(-0 170.9344 117.924308)">设计关闭</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="fill: #142f48; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="170.9344" y="213.658982" transform="rotate(-0 170.9344 213.658982)">CH2 失效</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 178.9344 135.305005 
+L 659.753536 135.305005 
+L 659.753536 89.352362 
+L 178.9344 89.352362 
+z
+" clip-path="url(#pc644e70045)" style="fill: #123d63"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 178.9344 231.039678 
+L 230.272928 231.039678 
+L 230.272928 185.087035 
+L 178.9344 185.087035 
+z
+" clip-path="url(#pc644e70045)" style="fill: #ae1732"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 244.120844 254.016 
+L 244.120844 63.504 
+" clip-path="url(#pc644e70045)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ae1732; stroke-width: 1.8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 178.9344 254.016 
+L 178.9344 63.504 
+" style="fill: none; stroke: #cfdbe4; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 178.9344 254.016 
+L 776.4768 254.016 
+" style="fill: none; stroke: #cfdbe4; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ae1732; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="244.120844" y="52.041921" transform="rotate(-0 244.120844 52.041921)">比较值 0.0300</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #123d63; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="679.309469" y="116.734933" transform="rotate(-0 679.309469 116.734933)">0.2213</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ae1732; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="249.828861" y="212.469607" transform="rotate(-0 249.828861 212.469607)">0.0236</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="339.888756" transform="rotate(-0 410.4 339.888756)">满载出港，按两舷取较小值。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc644e70045">
+   <rect x="178.9344" y="63.504" width="597.5424" height="190.512"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,645 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+舱号,FOT1P,原表,FOT1P,FOT1P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,name,液舱分配
+名称,FOT1P,原表,顶边重油储舱1左,顶边重油储舱1左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,cn,液舱分配
+介质,FOT1P,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,group,液舱分配
+毛容,FOT1P,原表,250.06799999999993,250.068,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,gross,液舱分配
+净容,FOT1P,原表,240.06527999999992,240.065,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,net,液舱分配
+满载出港,FOT1P,原表,223.8884740546677,223.8885,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,满载出港,液舱分配
+满载抵港,FOT1P,原表,14.781044286622754,14.7810,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,满载抵港,液舱分配
+压载出港,FOT1P,原表,223.8884740546677,223.8885,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,压载出港,液舱分配
+压载抵港,FOT1P,原表,14.781044286622754,14.7810,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,压载抵港,液舱分配
+密度,FOT1P,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,rho,液舱分配
+最大 FSM,FOT1P,原表,79.22379845333343,79.224,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,fsm_max,液舱分配
+x AP,FOT1P,原表,67.3,67.3000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,x,液舱分配
+y 左正,FOT1P,原表,11.874478408539554,11.8745,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,y,液舱分配
+z BL,FOT1P,原表,12.86458216698392,12.8646,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第2行,FOT1P,原值,V007,主案,z,液舱分配
+舱号,FOT1S,原表,FOT1S,FOT1S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,name,液舱分配
+名称,FOT1S,原表,顶边重油储舱1右,顶边重油储舱1右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,cn,液舱分配
+介质,FOT1S,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,group,液舱分配
+毛容,FOT1S,原表,250.06799999999993,250.068,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,gross,液舱分配
+净容,FOT1S,原表,240.06527999999992,240.065,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,net,液舱分配
+满载出港,FOT1S,原表,223.8884740546677,223.8885,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,满载出港,液舱分配
+满载抵港,FOT1S,原表,14.781044286622754,14.7810,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,满载抵港,液舱分配
+压载出港,FOT1S,原表,223.8884740546677,223.8885,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,压载出港,液舱分配
+压载抵港,FOT1S,原表,14.781044286622754,14.7810,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,压载抵港,液舱分配
+密度,FOT1S,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,rho,液舱分配
+最大 FSM,FOT1S,原表,79.22379845333343,79.224,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,fsm_max,液舱分配
+x AP,FOT1S,原表,67.3,67.3000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,x,液舱分配
+y 左正,FOT1S,原表,-11.874478408539554,-11.8745,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,y,液舱分配
+z BL,FOT1S,原表,12.864582166983917,12.8646,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第3行,FOT1S,原值,V007,主案,z,液舱分配
+舱号,FOT2P,原表,FOT2P,FOT2P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,name,液舱分配
+名称,FOT2P,原表,顶边重油储舱2左,顶边重油储舱2左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,cn,液舱分配
+介质,FOT2P,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,group,液舱分配
+毛容,FOT2P,原表,216.57674999999995,216.577,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,gross,液舱分配
+净容,FOT2P,原表,207.91367999999994,207.914,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,net,液舱分配
+满载出港,FOT2P,原表,193.90341056520327,193.9034,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,满载出港,液舱分配
+满载抵港,FOT2P,原表,12.801440141092922,12.8014,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,满载抵港,液舱分配
+压载出港,FOT2P,原表,193.90341056520327,193.9034,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,压载出港,液舱分配
+压载抵港,FOT2P,原表,12.801440141092922,12.8014,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,压载抵港,液舱分配
+密度,FOT2P,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,rho,液舱分配
+最大 FSM,FOT2P,原表,68.61346830333342,68.613,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,fsm_max,液舱分配
+x AP,FOT2P,原表,40.775,40.7750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,x,液舱分配
+y 左正,FOT2P,原表,11.874478408539554,11.8745,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,y,液舱分配
+z BL,FOT2P,原表,12.86458216698392,12.8646,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第4行,FOT2P,原值,V007,主案,z,液舱分配
+舱号,FOT2S,原表,FOT2S,FOT2S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,name,液舱分配
+名称,FOT2S,原表,顶边重油储舱2右,顶边重油储舱2右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,cn,液舱分配
+介质,FOT2S,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,group,液舱分配
+毛容,FOT2S,原表,216.57674999999995,216.577,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,gross,液舱分配
+净容,FOT2S,原表,207.91367999999994,207.914,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,net,液舱分配
+满载出港,FOT2S,原表,193.90341056520327,193.9034,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,满载出港,液舱分配
+满载抵港,FOT2S,原表,12.801440141092922,12.8014,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,满载抵港,液舱分配
+压载出港,FOT2S,原表,193.90341056520327,193.9034,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,压载出港,液舱分配
+压载抵港,FOT2S,原表,12.801440141092922,12.8014,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,压载抵港,液舱分配
+密度,FOT2S,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,rho,液舱分配
+最大 FSM,FOT2S,原表,68.61346830333342,68.613,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,fsm_max,液舱分配
+x AP,FOT2S,原表,40.775,40.7750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,x,液舱分配
+y 左正,FOT2S,原表,-11.874478408539554,-11.8745,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,y,液舱分配
+z BL,FOT2S,原表,12.864582166983917,12.8646,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第5行,FOT2S,原值,V007,主案,z,液舱分配
+舱号,HFO3P,原表,HFO3P,HFO3P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,name,液舱分配
+名称,HFO3P,原表,机舱上层重油储舱左,机舱上层重油储舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,cn,液舱分配
+介质,HFO3P,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,group,液舱分配
+毛容,HFO3P,原表,249.9997499999999,250.000,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,gross,液舱分配
+净容,HFO3P,原表,239.9997599999999,240.000,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,net,液舱分配
+满载出港,HFO3P,原表,223.82736912179251,223.8274,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFO3P,原表,14.77701015881527,14.7770,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFO3P,原表,223.82736912179251,223.8274,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFO3P,原表,14.77701015881527,14.7770,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,压载抵港,液舱分配
+密度,HFO3P,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,rho,液舱分配
+最大 FSM,HFO3P,原表,127.04722143749996,127.047,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,fsm_max,液舱分配
+x AP,HFO3P,原表,20.65,20.6500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,x,液舱分配
+y 左正,HFO3P,原表,8.074999999999998,8.0750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,y,液舱分配
+z BL,HFO3P,原表,11.775,11.7750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第6行,HFO3P,原值,V007,主案,z,液舱分配
+舱号,HFO3S,原表,HFO3S,HFO3S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,name,液舱分配
+名称,HFO3S,原表,机舱上层重油储舱右,机舱上层重油储舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,cn,液舱分配
+介质,HFO3S,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,group,液舱分配
+毛容,HFO3S,原表,249.99974999999975,250.000,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,gross,液舱分配
+净容,HFO3S,原表,239.99975999999975,240.000,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,net,液舱分配
+满载出港,HFO3S,原表,223.82736912179237,223.8274,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFO3S,原表,14.77701015881526,14.7770,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFO3S,原表,223.82736912179237,223.8274,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFO3S,原表,14.77701015881526,14.7770,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,压载抵港,液舱分配
+密度,HFO3S,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,rho,液舱分配
+最大 FSM,HFO3S,原表,127.04722143749996,127.047,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,fsm_max,液舱分配
+x AP,HFO3S,原表,20.65,20.6500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,x,液舱分配
+y 左正,HFO3S,原表,-8.075000000000001,-8.0750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,y,液舱分配
+z BL,HFO3S,原表,11.775000000000002,11.7750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第7行,HFO3S,原值,V007,主案,z,液舱分配
+舱号,HFO4P,原表,HFO4P,HFO4P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,name,液舱分配
+名称,HFO4P,原表,机舱下层重油储舱左,机舱下层重油储舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,cn,液舱分配
+介质,HFO4P,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,group,液舱分配
+毛容,HFO4P,原表,41.91949999999997,41.919,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,gross,液舱分配
+净容,HFO4P,原表,40.24271999999997,40.243,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,net,液舱分配
+满载出港,HFO4P,原表,37.530963130567045,37.5310,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFO4P,原表,2.477781987191813,2.4778,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFO4P,原表,37.530963130567045,37.5310,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFO4P,原表,2.477781987191813,2.4778,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,压载抵港,液舱分配
+密度,HFO4P,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,rho,液舱分配
+最大 FSM,HFO4P,原表,11.751433166666667,11.751,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,fsm_max,液舱分配
+x AP,HFO4P,原表,22.2,22.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,x,液舱分配
+y 左正,HFO4P,原表,8.1,8.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,y,液舱分配
+z BL,HFO4P,原表,7.975000000000002,7.9750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第8行,HFO4P,原值,V007,主案,z,液舱分配
+舱号,HFO4S,原表,HFO4S,HFO4S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,name,液舱分配
+名称,HFO4S,原表,机舱下层重油储舱右,机舱下层重油储舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,cn,液舱分配
+介质,HFO4S,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,group,液舱分配
+毛容,HFO4S,原表,41.91949999999997,41.919,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,gross,液舱分配
+净容,HFO4S,原表,40.24271999999997,40.243,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,net,液舱分配
+满载出港,HFO4S,原表,37.530963130567045,37.5310,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFO4S,原表,2.477781987191813,2.4778,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFO4S,原表,37.530963130567045,37.5310,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFO4S,原表,2.477781987191813,2.4778,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,压载抵港,液舱分配
+密度,HFO4S,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,rho,液舱分配
+最大 FSM,HFO4S,原表,11.751433166666667,11.751,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,fsm_max,液舱分配
+x AP,HFO4S,原表,22.2,22.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,x,液舱分配
+y 左正,HFO4S,原表,-8.1,-8.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,y,液舱分配
+z BL,HFO4S,原表,7.975000000000002,7.9750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第9行,HFO4S,原值,V007,主案,z,液舱分配
+舱号,HFSP,原表,HFSP,HFSP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,name,液舱分配
+名称,HFSP,原表,重油日用舱左,重油日用舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,cn,液舱分配
+介质,HFSP,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,group,液舱分配
+毛容,HFSP,原表,40.64256,40.643,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,gross,液舱分配
+净容,HFSP,原表,39.0168576,39.017,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,net,液舱分配
+满载出港,HFSP,原表,32.302231237322516,32.3022,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFSP,原表,14.908722109533468,14.9087,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFSP,原表,32.302231237322516,32.3022,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFSP,原表,14.908722109533468,14.9087,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,压载抵港,液舱分配
+密度,HFSP,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,rho,液舱分配
+最大 FSM,HFSP,原表,26.854730410666647,26.855,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,fsm_max,液舱分配
+x AP,HFSP,原表,12.025,12.0250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,x,液舱分配
+y 左正,HFSP,原表,7.559999999999999,7.5600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,y,液舱分配
+z BL,HFSP,原表,12.619999999999994,12.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第10行,HFSP,原值,V007,主案,z,液舱分配
+舱号,HFSS,原表,HFSS,HFSS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,name,液舱分配
+名称,HFSS,原表,重油日用舱右,重油日用舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,cn,液舱分配
+介质,HFSS,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,group,液舱分配
+毛容,HFSS,原表,40.64256,40.643,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,gross,液舱分配
+净容,HFSS,原表,39.0168576,39.017,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,net,液舱分配
+满载出港,HFSS,原表,32.302231237322516,32.3022,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFSS,原表,14.908722109533468,14.9087,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFSS,原表,32.302231237322516,32.3022,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFSS,原表,14.908722109533468,14.9087,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,压载抵港,液舱分配
+密度,HFSS,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,rho,液舱分配
+最大 FSM,HFSS,原表,26.854730410666647,26.855,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,fsm_max,液舱分配
+x AP,HFSS,原表,12.025,12.0250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,x,液舱分配
+y 左正,HFSS,原表,-7.559999999999999,-7.5600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,y,液舱分配
+z BL,HFSS,原表,12.619999999999997,12.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第11行,HFSS,原值,V007,主案,z,液舱分配
+舱号,HFTP,原表,HFTP,HFTP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,name,液舱分配
+名称,HFTP,原表,重油沉淀舱左,重油沉淀舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,cn,液舱分配
+介质,HFTP,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,group,液舱分配
+毛容,HFTP,原表,41.140223999999996,41.140,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,gross,液舱分配
+净容,HFTP,原表,39.49461503999999,39.495,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,net,液舱分配
+满载出港,HFTP,原表,32.69776876267748,32.6978,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFTP,原表,15.091277890466527,15.0913,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFTP,原表,32.69776876267748,32.6978,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFTP,原表,15.091277890466527,15.0913,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,压载抵港,液舱分配
+密度,HFTP,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,rho,液舱分配
+最大 FSM,HFTP,原表,27.18356384426664,27.184,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,fsm_max,液舱分配
+x AP,HFTP,原表,14.620000000000001,14.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,x,液舱分配
+y 左正,HFTP,原表,7.559999999999999,7.5600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,y,液舱分配
+z BL,HFTP,原表,12.619999999999994,12.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第12行,HFTP,原值,V007,主案,z,液舱分配
+舱号,HFTS,原表,HFTS,HFTS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,name,液舱分配
+名称,HFTS,原表,重油沉淀舱右,重油沉淀舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,cn,液舱分配
+介质,HFTS,原表,重油,重油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,group,液舱分配
+毛容,HFTS,原表,41.140223999999996,41.140,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,gross,液舱分配
+净容,HFTS,原表,39.49461503999999,39.495,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,net,液舱分配
+满载出港,HFTS,原表,32.69776876267748,32.6978,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,满载出港,液舱分配
+满载抵港,HFTS,原表,15.091277890466527,15.0913,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,满载抵港,液舱分配
+压载出港,HFTS,原表,32.69776876267748,32.6978,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,压载出港,液舱分配
+压载抵港,HFTS,原表,15.091277890466527,15.0913,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,压载抵港,液舱分配
+密度,HFTS,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,rho,液舱分配
+最大 FSM,HFTS,原表,27.18356384426664,27.184,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,fsm_max,液舱分配
+x AP,HFTS,原表,14.620000000000001,14.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,x,液舱分配
+y 左正,HFTS,原表,-7.559999999999999,-7.5600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,y,液舱分配
+z BL,HFTS,原表,12.619999999999997,12.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第13行,HFTS,原值,V007,主案,z,液舱分配
+舱号,MDP,原表,MDP,MDP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,name,液舱分配
+名称,MDP,原表,柴油日用舱左,柴油日用舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,cn,液舱分配
+介质,MDP,原表,柴油,柴油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,group,液舱分配
+毛容,MDP,原表,21.835165000000007,21.835,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,gross,液舱分配
+净容,MDP,原表,20.961758400000004,20.962,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,net,液舱分配
+满载出港,MDP,原表,16.5,16.5000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,满载出港,液舱分配
+满载抵港,MDP,原表,5.999999999999998,6.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,满载抵港,液舱分配
+压载出港,MDP,原表,16.5,16.5000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,压载出港,液舱分配
+压载抵港,MDP,原表,5.999999999999998,6.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,压载抵港,液舱分配
+密度,MDP,原表,0.85,0.850,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,rho,液舱分配
+最大 FSM,MDP,原表,10.83522235770833,10.835,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,fsm_max,液舱分配
+x AP,MDP,原表,10.025,10.0250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,x,液舱分配
+y 左正,MDP,原表,5.035000000000001,5.0350,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,y,液舱分配
+z BL,MDP,原表,9.675,9.6750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第14行,MDP,原值,V007,主案,z,液舱分配
+舱号,MDS,原表,MDS,MDS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,name,液舱分配
+名称,MDS,原表,柴油日用舱右,柴油日用舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,cn,液舱分配
+介质,MDS,原表,柴油,柴油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,group,液舱分配
+毛容,MDS,原表,21.835165000000014,21.835,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,gross,液舱分配
+净容,MDS,原表,20.96175840000001,20.962,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,net,液舱分配
+满载出港,MDS,原表,16.5,16.5000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,满载出港,液舱分配
+满载抵港,MDS,原表,6.0,6.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,满载抵港,液舱分配
+压载出港,MDS,原表,16.5,16.5000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,压载出港,液舱分配
+压载抵港,MDS,原表,6.0,6.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,压载抵港,液舱分配
+密度,MDS,原表,0.85,0.850,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,rho,液舱分配
+最大 FSM,MDS,原表,10.83522235770833,10.835,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,fsm_max,液舱分配
+x AP,MDS,原表,10.025,10.0250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,x,液舱分配
+y 左正,MDS,原表,-5.034999999999999,-5.0350,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,y,液舱分配
+z BL,MDS,原表,9.674999999999999,9.6750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第15行,MDS,原值,V007,主案,z,液舱分配
+舱号,MTP,原表,MTP,MTP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,name,液舱分配
+名称,MTP,原表,柴油储存兼沉淀舱左,柴油储存兼沉淀舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,cn,液舱分配
+介质,MTP,原表,柴油,柴油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,group,液舱分配
+毛容,MTP,原表,60.19199999999998,60.192,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,gross,液舱分配
+净容,MTP,原表,57.78431999999998,57.784,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,net,液舱分配
+满载出港,MTP,原表,42.874465560360704,42.8745,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,满载出港,液舱分配
+满载抵港,MTP,原表,7.1680774793361675,7.1681,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,满载抵港,液舱分配
+压载出港,MTP,原表,42.874465560360704,42.8745,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,压载出港,液舱分配
+压载抵港,MTP,原表,7.1680774793361675,7.1681,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,压载抵港,液舱分配
+密度,MTP,原表,0.85,0.850,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,rho,液舱分配
+最大 FSM,MTP,原表,40.808148046875,40.808,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,fsm_max,液舱分配
+x AP,MTP,原表,13.525,13.5250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,x,液舱分配
+y 左正,MTP,原表,5.175,5.1750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,y,液舱分配
+z BL,MTP,原表,9.660000000000002,9.6600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第16行,MTP,原值,V007,主案,z,液舱分配
+舱号,MTS,原表,MTS,MTS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,name,液舱分配
+名称,MTS,原表,柴油储存兼沉淀舱右,柴油储存兼沉淀舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,cn,液舱分配
+介质,MTS,原表,柴油,柴油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,group,液舱分配
+毛容,MTS,原表,60.19199999999998,60.192,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,gross,液舱分配
+净容,MTS,原表,57.78431999999998,57.784,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,net,液舱分配
+满载出港,MTS,原表,42.874465560360704,42.8745,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,满载出港,液舱分配
+满载抵港,MTS,原表,7.1680774793361675,7.1681,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,满载抵港,液舱分配
+压载出港,MTS,原表,42.874465560360704,42.8745,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,压载出港,液舱分配
+压载抵港,MTS,原表,7.1680774793361675,7.1681,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,压载抵港,液舱分配
+密度,MTS,原表,0.85,0.850,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,rho,液舱分配
+最大 FSM,MTS,原表,40.808148046875,40.808,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,fsm_max,液舱分配
+x AP,MTS,原表,13.525,13.5250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,x,液舱分配
+y 左正,MTS,原表,-5.175,-5.1750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,y,液舱分配
+z BL,MTS,原表,9.660000000000004,9.6600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第17行,MTS,原值,V007,主案,z,液舱分配
+舱号,FWP,原表,FWP,FWP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,name,液舱分配
+名称,FWP,原表,生活淡水舱左,生活淡水舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,cn,液舱分配
+介质,FWP,原表,淡水,淡水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,group,液舱分配
+毛容,FWP,原表,128.304981,128.305,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,gross,液舱分配
+净容,FWP,原表,123.17278175999999,123.173,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,net,液舱分配
+满载出港,FWP,原表,110.21868469598225,110.2187,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,满载出港,液舱分配
+满载抵港,FWP,原表,20.290627142025425,20.2906,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,满载抵港,液舱分配
+压载出港,FWP,原表,110.21868469598225,110.2187,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,压载出港,液舱分配
+压载抵港,FWP,原表,20.290627142025425,20.2906,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,压载抵港,液舱分配
+密度,FWP,原表,1.0,1.000,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,rho,液舱分配
+最大 FSM,FWP,原表,67.9832483025,67.983,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,fsm_max,液舱分配
+x AP,FWP,原表,1.7250000000000003,1.7250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,x,液舱分配
+y 左正,FWP,原表,3.5149999999999997,3.5150,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,y,液舱分配
+z BL,FWP,原表,12.614999999999998,12.6150,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第18行,FWP,原值,V007,主案,z,液舱分配
+舱号,FWS,原表,FWS,FWS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,name,液舱分配
+名称,FWS,原表,生活淡水舱右,生活淡水舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,cn,液舱分配
+介质,FWS,原表,淡水,淡水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,group,液舱分配
+毛容,FWS,原表,128.304981,128.305,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,gross,液舱分配
+净容,FWS,原表,123.17278175999999,123.173,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,net,液舱分配
+满载出港,FWS,原表,110.21868469598225,110.2187,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,满载出港,液舱分配
+满载抵港,FWS,原表,20.290627142025425,20.2906,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,满载抵港,液舱分配
+压载出港,FWS,原表,110.21868469598225,110.2187,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,压载出港,液舱分配
+压载抵港,FWS,原表,20.290627142025425,20.2906,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,压载抵港,液舱分配
+密度,FWS,原表,1.0,1.000,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,rho,液舱分配
+最大 FSM,FWS,原表,67.9832483025,67.983,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,fsm_max,液舱分配
+x AP,FWS,原表,1.7250000000000003,1.7250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,x,液舱分配
+y 左正,FWS,原表,-3.5149999999999997,-3.5150,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,y,液舱分配
+z BL,FWS,原表,12.614999999999995,12.6150,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第19行,FWS,原值,V007,主案,z,液舱分配
+舱号,CW,原表,CW,CW,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,name,液舱分配
+名称,CW,原表,冷却水舱,冷却水舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,cn,液舱分配
+介质,CW,原表,淡水,淡水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,group,液舱分配
+毛容,CW,原表,51.41309600000002,51.413,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,gross,液舱分配
+净容,CW,原表,49.35657216000001,49.357,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,net,液舱分配
+满载出港,CW,原表,23.731132251338632,23.7311,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,满载出港,液舱分配
+满载抵港,CW,原表,23.731132251338632,23.7311,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,满载抵港,液舱分配
+压载出港,CW,原表,23.731132251338632,23.7311,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,压载出港,液舱分配
+压载抵港,CW,原表,23.731132251338632,23.7311,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,压载抵港,液舱分配
+密度,CW,原表,1.0,1.000,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,rho,液舱分配
+最大 FSM,CW,原表,17.053074626666657,17.053,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,fsm_max,液舱分配
+x AP,CW,原表,8.21,8.2100,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,x,液舱分配
+y 左正,CW,原表,-2.8899999999999997,-2.8900,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,y,液舱分配
+z BL,CW,原表,12.709999999999997,12.7100,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第20行,CW,原值,V007,主案,z,液舱分配
+舱号,DW,原表,DW,DW,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,name,液舱分配
+名称,DW,原表,蒸馏水舱,蒸馏水舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,cn,液舱分配
+介质,DW,原表,淡水,淡水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,group,液舱分配
+毛容,DW,原表,51.41309600000002,51.413,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,gross,液舱分配
+净容,DW,原表,49.35657216000001,49.357,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,net,液舱分配
+满载出港,DW,原表,39.10352561252965,39.1035,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,满载出港,液舱分配
+满载抵港,DW,原表,34.30736254298529,34.3074,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,满载抵港,液舱分配
+压载出港,DW,原表,39.10352561252965,39.1035,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,压载出港,液舱分配
+压载抵港,DW,原表,34.30736254298529,34.3074,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,压载抵港,液舱分配
+密度,DW,原表,1.0,1.000,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,rho,液舱分配
+最大 FSM,DW,原表,17.053074626666657,17.053,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,fsm_max,液舱分配
+x AP,DW,原表,8.21,8.2100,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,x,液舱分配
+y 左正,DW,原表,2.8899999999999997,2.8900,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,y,液舱分配
+z BL,DW,原表,12.709999999999997,12.7100,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第21行,DW,原值,V007,主案,z,液舱分配
+舱号,GLP,原表,GLP,GLP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,name,液舱分配
+名称,GLP,原表,辅机滑油舱左,辅机滑油舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,cn,液舱分配
+介质,GLP,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,group,液舱分配
+毛容,GLP,原表,13.634399999999985,13.634,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,gross,液舱分配
+净容,GLP,原表,13.089023999999986,13.089,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,net,液舱分配
+满载出港,GLP,原表,9.44854550199755,9.4485,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,满载出港,液舱分配
+满载抵港,GLP,原表,8.237904893962805,8.2379,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,满载抵港,液舱分配
+压载出港,GLP,原表,9.44854550199755,9.4485,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,压载出港,液舱分配
+压载抵港,GLP,原表,8.237904893962805,8.2379,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,压载抵港,液舱分配
+密度,GLP,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,rho,液舱分配
+最大 FSM,GLP,原表,1.2790659374999989,1.279,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,fsm_max,液舱分配
+x AP,GLP,原表,17.25,17.2500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,x,液舱分配
+y 左正,GLP,原表,5.475,5.4750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,y,液舱分配
+z BL,GLP,原表,7.620000000000001,7.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第22行,GLP,原值,V007,主案,z,液舱分配
+舱号,GLS,原表,GLS,GLS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,name,液舱分配
+名称,GLS,原表,辅机滑油舱右,辅机滑油舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,cn,液舱分配
+介质,GLS,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,group,液舱分配
+毛容,GLS,原表,13.634399999999985,13.634,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,gross,液舱分配
+净容,GLS,原表,13.089023999999986,13.089,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,net,液舱分配
+满载出港,GLS,原表,9.44854550199755,9.4485,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,满载出港,液舱分配
+满载抵港,GLS,原表,8.237904893962805,8.2379,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,满载抵港,液舱分配
+压载出港,GLS,原表,9.44854550199755,9.4485,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,压载出港,液舱分配
+压载抵港,GLS,原表,8.237904893962805,8.2379,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,压载抵港,液舱分配
+密度,GLS,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,rho,液舱分配
+最大 FSM,GLS,原表,1.2790659374999989,1.279,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,fsm_max,液舱分配
+x AP,GLS,原表,17.25,17.2500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,x,液舱分配
+y 左正,GLS,原表,-5.474999999999999,-5.4750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,y,液舱分配
+z BL,GLS,原表,7.620000000000001,7.6200,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第23行,GLS,原值,V007,主案,z,液舱分配
+舱号,MLP,原表,MLP,MLP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,name,液舱分配
+名称,MLP,原表,主机滑油舱左,主机滑油舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,cn,液舱分配
+介质,MLP,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,group,液舱分配
+毛容,MLP,原表,38.902499999999975,38.902,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,gross,液舱分配
+净容,MLP,原表,37.346399999999974,37.346,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,net,液舱分配
+满载出港,MLP,原表,20.930858645680672,20.9309,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,满载出港,液舱分配
+满载抵港,MLP,原表,18.248991110392943,18.2490,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,满载抵港,液舱分配
+压载出港,MLP,原表,20.930858645680672,20.9309,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,压载出港,液舱分配
+压载抵港,MLP,原表,18.248991110392943,18.2490,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,压载抵港,液舱分配
+密度,MLP,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,rho,液舱分配
+最大 FSM,MLP,原表,3.6981689062500003,3.698,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,fsm_max,液舱分配
+x AP,MLP,原表,21.875,21.8750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,x,液舱分配
+y 左正,MLP,原表,5.475000000000001,5.4750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,y,液舱分配
+z BL,MLP,原表,7.640000000000002,7.6400,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第24行,MLP,原值,V007,主案,z,液舱分配
+舱号,MLS,原表,MLS,MLS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,name,液舱分配
+名称,MLS,原表,主机滑油舱右,主机滑油舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,cn,液舱分配
+介质,MLS,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,group,液舱分配
+毛容,MLS,原表,38.902499999999975,38.902,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,gross,液舱分配
+净容,MLS,原表,37.346399999999974,37.346,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,net,液舱分配
+满载出港,MLS,原表,20.930858645680672,20.9309,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,满载出港,液舱分配
+满载抵港,MLS,原表,18.248991110392943,18.2490,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,满载抵港,液舱分配
+压载出港,MLS,原表,20.930858645680672,20.9309,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,压载出港,液舱分配
+压载抵港,MLS,原表,18.248991110392943,18.2490,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,压载抵港,液舱分配
+密度,MLS,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,rho,液舱分配
+最大 FSM,MLS,原表,3.6981689062500003,3.698,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,fsm_max,液舱分配
+x AP,MLS,原表,21.875,21.8750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,x,液舱分配
+y 左正,MLS,原表,-5.475000000000001,-5.4750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,y,液舱分配
+z BL,MLS,原表,7.64,7.6400,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第25行,MLS,原值,V007,主案,z,液舱分配
+舱号,MS,原表,MS,MS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,name,液舱分配
+名称,MS,原表,主机循环油舱,主机循环油舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,cn,液舱分配
+介质,MS,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,group,液舱分配
+毛容,MS,原表,18.374400000000005,18.374,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,gross,液舱分配
+净容,MS,原表,17.639424000000005,17.639,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,net,液舱分配
+满载出港,MS,原表,14.06689285499187,14.0669,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,满载出港,液舱分配
+满载抵港,MS,原表,14.06689285499187,14.0669,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,满载抵港,液舱分配
+压载出港,MS,原表,14.06689285499187,14.0669,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,压载出港,液舱分配
+压载抵港,MS,原表,14.06689285499187,14.0669,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,压载抵港,液舱分配
+密度,MS,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,rho,液舱分配
+最大 FSM,MS,原表,6.842880000000001,6.843,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,fsm_max,液舱分配
+x AP,MS,原表,19.3,19.3000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,x,液舱分配
+y 左正,MS,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,y,液舱分配
+z BL,MS,原表,1.26,1.2600,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第26行,MS,原值,V007,主案,z,液舱分配
+舱号,SS,原表,SS,SS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,name,液舱分配
+名称,SS,原表,轴系滑油舱,轴系滑油舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,cn,液舱分配
+介质,SS,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,group,液舱分配
+毛容,SS,原表,7.59832,7.598,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,gross,液舱分配
+净容,SS,原表,7.2943872,7.294,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,net,液舱分配
+满载出港,SS,原表,5.1691594226174935,5.1692,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,满载出港,液舱分配
+满载抵港,SS,原表,5.1691594226174935,5.1692,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,满载抵港,液舱分配
+压载出港,SS,原表,5.1691594226174935,5.1692,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,压载出港,液舱分配
+压载抵港,SS,原表,5.1691594226174935,5.1692,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,压载抵港,液舱分配
+密度,SS,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,rho,液舱分配
+最大 FSM,SS,原表,0.8266569600000001,0.827,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,fsm_max,液舱分配
+x AP,SS,原表,13.100000000000001,13.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,x,液舱分配
+y 左正,SS,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,y,液舱分配
+z BL,SS,原表,1.6049999999999998,1.6050,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第27行,SS,原值,V007,主案,z,液舱分配
+舱号,CYP,原表,CYP,CYP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,name,液舱分配
+名称,CYP,原表,气缸油舱左,气缸油舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,cn,液舱分配
+介质,CYP,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,group,液舱分配
+毛容,CYP,原表,11.219999999999992,11.220,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,gross,液舱分配
+净容,CYP,原表,10.771199999999991,10.771,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,net,液舱分配
+满载出港,CYP,原表,8.64351247716368,8.6435,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,满载出港,液舱分配
+满载抵港,CYP,原表,7.5360206204861555,7.5360,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,满载抵港,液舱分配
+压载出港,CYP,原表,8.64351247716368,8.6435,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,压载出港,液舱分配
+压载抵港,CYP,原表,7.5360206204861555,7.5360,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,压载抵港,液舱分配
+密度,CYP,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,rho,液舱分配
+最大 FSM,CYP,原表,3.4424999999999986,3.442,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,fsm_max,液舱分配
+x AP,CYP,原表,24.35,24.3500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,x,液舱分配
+y 左正,CYP,原表,2.2,2.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,y,液舱分配
+z BL,CYP,原表,8.1,8.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第28行,CYP,原值,V007,主案,z,液舱分配
+舱号,CYS,原表,CYS,CYS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,name,液舱分配
+名称,CYS,原表,气缸油舱右,气缸油舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,cn,液舱分配
+介质,CYS,原表,滑油,滑油,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,group,液舱分配
+毛容,CYS,原表,11.219999999999988,11.220,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,gross,液舱分配
+净容,CYS,原表,10.771199999999988,10.771,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,net,液舱分配
+满载出港,CYS,原表,8.643512477163677,8.6435,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,满载出港,液舱分配
+满载抵港,CYS,原表,7.536020620486152,7.5360,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,满载抵港,液舱分配
+压载出港,CYS,原表,8.643512477163677,8.6435,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,压载出港,液舱分配
+压载抵港,CYS,原表,7.536020620486152,7.5360,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,压载抵港,液舱分配
+密度,CYS,原表,0.9,0.900,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,rho,液舱分配
+最大 FSM,CYS,原表,3.4424999999999986,3.442,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,fsm_max,液舱分配
+x AP,CYS,原表,24.35,24.3500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,x,液舱分配
+y 左正,CYS,原表,-2.2000000000000006,-2.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,y,液舱分配
+z BL,CYS,原表,8.100000000000001,8.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第29行,CYS,原值,V007,主案,z,液舱分配
+舱号,WASP,原表,WASP,WASP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,name,液舱分配
+名称,WASP,原表,污水收集舱左,污水收集舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,cn,液舱分配
+介质,WASP,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,group,液舱分配
+毛容,WASP,原表,18.595499999999983,18.595,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,gross,液舱分配
+净容,WASP,原表,17.851679999999984,17.852,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,net,液舱分配
+满载出港,WASP,原表,1.9381588333297217,1.9382,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,满载出港,液舱分配
+满载抵港,WASP,原表,15.449894699971212,15.4499,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,满载抵港,液舱分配
+压载出港,WASP,原表,1.9381588333297217,1.9382,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,压载出港,液舱分配
+压载抵港,WASP,原表,15.449894699971212,15.4499,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,压载抵港,液舱分配
+密度,WASP,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,rho,液舱分配
+最大 FSM,WASP,原表,3.8255075833333305,3.826,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,fsm_max,液舱分配
+x AP,WASP,原表,23.275,23.2750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,x,液舱分配
+y 左正,WASP,原表,5.199999999999998,5.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,y,液舱分配
+z BL,WASP,原表,4.95,4.9500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第30行,WASP,原值,V007,主案,z,液舱分配
+舱号,WASS,原表,WASS,WASS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,name,液舱分配
+名称,WASS,原表,污水收集舱右,污水收集舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,cn,液舱分配
+介质,WASS,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,group,液舱分配
+毛容,WASS,原表,18.595499999999983,18.595,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,gross,液舱分配
+净容,WASS,原表,17.851679999999984,17.852,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,net,液舱分配
+满载出港,WASS,原表,1.9381588333297217,1.9382,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,满载出港,液舱分配
+满载抵港,WASS,原表,15.449894699971212,15.4499,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,满载抵港,液舱分配
+压载出港,WASS,原表,1.9381588333297217,1.9382,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,压载出港,液舱分配
+压载抵港,WASS,原表,15.449894699971212,15.4499,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,压载抵港,液舱分配
+密度,WASS,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,rho,液舱分配
+最大 FSM,WASS,原表,3.8255075833333305,3.826,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,fsm_max,液舱分配
+x AP,WASS,原表,23.275,23.2750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,x,液舱分配
+y 左正,WASS,原表,-5.199999999999998,-5.2000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,y,液舱分配
+z BL,WASS,原表,4.95,4.9500,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第31行,WASS,原值,V007,主案,z,液舱分配
+舱号,SLP,原表,SLP,SLP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,name,液舱分配
+名称,SLP,原表,油泥舱左,油泥舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,cn,液舱分配
+介质,SLP,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,group,液舱分配
+毛容,SLP,原表,9.207000000000015,9.207,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,gross,液舱分配
+净容,SLP,原表,8.838720000000015,8.839,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,net,液舱分配
+满载出港,SLP,原表,0.9596207888180901,0.9596,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,满载出港,液舱分配
+满载抵港,SLP,原表,7.649548573721348,7.6495,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,满载抵港,液舱分配
+压载出港,SLP,原表,0.9596207888180901,0.9596,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,压载出港,液舱分配
+压载抵港,SLP,原表,7.649548573721348,7.6495,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,压载抵港,液舱分配
+密度,SLP,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,rho,液舱分配
+最大 FSM,SLP,原表,2.2147019999999986,2.215,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,fsm_max,液舱分配
+x AP,SLP,原表,22.875,22.8750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,x,液舱分配
+y 左正,SLP,原表,7.599999999999997,7.6000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,y,液舱分配
+z BL,SLP,原表,6.099999999999996,6.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第32行,SLP,原值,V007,主案,z,液舱分配
+舱号,SLS,原表,SLS,SLS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,name,液舱分配
+名称,SLS,原表,油泥舱右,油泥舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,cn,液舱分配
+介质,SLS,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,group,液舱分配
+毛容,SLS,原表,9.207000000000015,9.207,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,gross,液舱分配
+净容,SLS,原表,8.838720000000015,8.839,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,net,液舱分配
+满载出港,SLS,原表,0.9596207888180901,0.9596,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,满载出港,液舱分配
+满载抵港,SLS,原表,7.649548573721348,7.6495,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,满载抵港,液舱分配
+压载出港,SLS,原表,0.9596207888180901,0.9596,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,压载出港,液舱分配
+压载抵港,SLS,原表,7.649548573721348,7.6495,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,压载抵港,液舱分配
+密度,SLS,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,rho,液舱分配
+最大 FSM,SLS,原表,2.2147019999999986,2.215,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,fsm_max,液舱分配
+x AP,SLS,原表,22.875,22.8750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,x,液舱分配
+y 左正,SLS,原表,-7.599999999999995,-7.6000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,y,液舱分配
+z BL,SLS,原表,6.099999999999993,6.1000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第33行,SLS,原值,V007,主案,z,液舱分配
+舱号,DRP,原表,DRP,DRP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,name,液舱分配
+名称,DRP,原表,泄放舱左,泄放舱左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,cn,液舱分配
+介质,DRP,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,group,液舱分配
+毛容,DRP,原表,4.460744999999996,4.461,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,gross,液舱分配
+净容,DRP,原表,4.282315199999996,4.282,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,net,液舱分配
+满载出港,DRP,原表,0.46493142561272294,0.4649,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,满载出港,液舱分配
+满载抵港,DRP,原表,3.7061676498842773,3.7062,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,满载抵港,液舱分配
+压载出港,DRP,原表,0.46493142561272294,0.4649,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,压载出港,液舱分配
+压载抵港,DRP,原表,3.7061676498842773,3.7062,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,压载抵港,液舱分配
+密度,DRP,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,rho,液舱分配
+最大 FSM,DRP,原表,1.2832947814166662,1.283,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,fsm_max,液舱分配
+x AP,DRP,原表,18.575,18.5750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,x,液舱分配
+y 左正,DRP,原表,4.7550000000000034,4.7550,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,y,液舱分配
+z BL,DRP,原表,5.465000000000002,5.4650,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第34行,DRP,原值,V007,主案,z,液舱分配
+舱号,DRS,原表,DRS,DRS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,name,液舱分配
+名称,DRS,原表,泄放舱右,泄放舱右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,cn,液舱分配
+介质,DRS,原表,残液,残液,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,group,液舱分配
+毛容,DRS,原表,4.460744999999996,4.461,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,gross,液舱分配
+净容,DRS,原表,4.282315199999996,4.282,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,net,液舱分配
+满载出港,DRS,原表,0.46493142561272294,0.4649,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,满载出港,液舱分配
+满载抵港,DRS,原表,3.7061676498842773,3.7062,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,满载抵港,液舱分配
+压载出港,DRS,原表,0.46493142561272294,0.4649,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,压载出港,液舱分配
+压载抵港,DRS,原表,3.7061676498842773,3.7062,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,压载抵港,液舱分配
+密度,DRS,原表,0.98,0.980,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,rho,液舱分配
+最大 FSM,DRS,原表,1.2832947814166662,1.283,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,fsm_max,液舱分配
+x AP,DRS,原表,18.575,18.5750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,x,液舱分配
+y 左正,DRS,原表,-4.755000000000003,-4.7550,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,y,液舱分配
+z BL,DRS,原表,5.465000000000001,5.4650,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第35行,DRS,原值,V007,主案,z,液舱分配
+舱号,WBT1P,原表,WBT1P,WBT1P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,name,液舱分配
+名称,WBT1P,原表,边压载舱 1左,边压载舱 1左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,cn,液舱分配
+介质,WBT1P,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,group,液舱分配
+毛容,WBT1P,原表,1153.7493653179106,"1,153.749",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,gross,液舱分配
+净容,WBT1P,原表,1119.1368843583732,"1,119.137",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,net,液舱分配
+满载出港,WBT1P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT1P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT1P,原表,1089.7596192533954,"1,089.7596",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT1P,原表,1089.7596192533954,"1,089.7596",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,压载抵港,液舱分配
+密度,WBT1P,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT1P,原表,2293.3333035926025,"2,293.333",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT1P,原表,149.97056787106942,149.9706,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,x,液舱分配
+y 左正,WBT1P,原表,9.17554103928005,9.1755,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,y,液舱分配
+z BL,WBT1P,原表,6.794506850327261,6.7945,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第36行,WBT1P,原值,V007,主案,z,液舱分配
+舱号,WBT1S,原表,WBT1S,WBT1S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,name,液舱分配
+名称,WBT1S,原表,边压载舱 1右,边压载舱 1右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,cn,液舱分配
+介质,WBT1S,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,group,液舱分配
+毛容,WBT1S,原表,1153.7493653179106,"1,153.749",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,gross,液舱分配
+净容,WBT1S,原表,1119.1368843583732,"1,119.137",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,net,液舱分配
+满载出港,WBT1S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT1S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT1S,原表,1089.7596192533954,"1,089.7596",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT1S,原表,1089.7596192533954,"1,089.7596",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,压载抵港,液舱分配
+密度,WBT1S,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT1S,原表,2293.3333035926025,"2,293.333",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT1S,原表,149.97056787106942,149.9706,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,x,液舱分配
+y 左正,WBT1S,原表,-9.17554103928005,-9.1755,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,y,液舱分配
+z BL,WBT1S,原表,6.794506850327261,6.7945,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第37行,WBT1S,原值,V007,主案,z,液舱分配
+舱号,WBT2P,原表,WBT2P,WBT2P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,name,液舱分配
+名称,WBT2P,原表,边压载舱 2左,边压载舱 2左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,cn,液舱分配
+介质,WBT2P,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,group,液舱分配
+毛容,WBT2P,原表,1337.8951343754989,"1,337.895",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,gross,液舱分配
+净容,WBT2P,原表,1297.7582803442338,"1,297.758",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,net,液舱分配
+满载出港,WBT2P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT2P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT2P,原表,1263.691866562346,"1,263.6919",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT2P,原表,1263.691866562346,"1,263.6919",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,压载抵港,液舱分配
+密度,WBT2P,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT2P,原表,5274.312559458741,"5,274.313",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT2P,原表,124.1357707098183,124.1358,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,x,液舱分配
+y 左正,WBT2P,原表,10.35842642714214,10.3584,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,y,液舱分配
+z BL,WBT2P,原表,5.692074224312732,5.6921,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第38行,WBT2P,原值,V007,主案,z,液舱分配
+舱号,WBT2S,原表,WBT2S,WBT2S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,name,液舱分配
+名称,WBT2S,原表,边压载舱 2右,边压载舱 2右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,cn,液舱分配
+介质,WBT2S,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,group,液舱分配
+毛容,WBT2S,原表,1337.8951343754989,"1,337.895",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,gross,液舱分配
+净容,WBT2S,原表,1297.7582803442338,"1,297.758",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,net,液舱分配
+满载出港,WBT2S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT2S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT2S,原表,1263.691866562346,"1,263.6919",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT2S,原表,1263.691866562346,"1,263.6919",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,压载抵港,液舱分配
+密度,WBT2S,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT2S,原表,5274.312559458741,"5,274.313",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT2S,原表,124.1357707098183,124.1358,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,x,液舱分配
+y 左正,WBT2S,原表,-10.35842642714214,-10.3584,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,y,液舱分配
+z BL,WBT2S,原表,5.692074224312732,5.6921,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第39行,WBT2S,原值,V007,主案,z,液舱分配
+舱号,WBT3P,原表,WBT3P,WBT3P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,name,液舱分配
+名称,WBT3P,原表,边压载舱 3左,边压载舱 3左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,cn,液舱分配
+介质,WBT3P,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,group,液舱分配
+毛容,WBT3P,原表,1339.4685596299494,"1,339.469",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,gross,液舱分配
+净容,WBT3P,原表,1299.2845028410509,"1,299.285",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,net,液舱分配
+满载出港,WBT3P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT3P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT3P,原表,1265.178281158602,"1,265.1783",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT3P,原表,1265.178281158602,"1,265.1783",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,压载抵港,液舱分配
+密度,WBT3P,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT3P,原表,5363.960257690495,"5,363.960",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT3P,原表,95.71475743109335,95.7148,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,x,液舱分配
+y 左正,WBT3P,原表,10.384483049325912,10.3845,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,y,液舱分配
+z BL,WBT3P,原表,5.636004674343835,5.6360,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第40行,WBT3P,原值,V007,主案,z,液舱分配
+舱号,WBT3S,原表,WBT3S,WBT3S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,name,液舱分配
+名称,WBT3S,原表,边压载舱 3右,边压载舱 3右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,cn,液舱分配
+介质,WBT3S,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,group,液舱分配
+毛容,WBT3S,原表,1339.4685596299494,"1,339.469",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,gross,液舱分配
+净容,WBT3S,原表,1299.2845028410509,"1,299.285",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,net,液舱分配
+满载出港,WBT3S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT3S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT3S,原表,1265.178281158602,"1,265.1783",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT3S,原表,1265.178281158602,"1,265.1783",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,压载抵港,液舱分配
+密度,WBT3S,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT3S,原表,5363.960257690495,"5,363.960",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT3S,原表,95.71475743109335,95.7148,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,x,液舱分配
+y 左正,WBT3S,原表,-10.384483049325912,-10.3845,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,y,液舱分配
+z BL,WBT3S,原表,5.636004674343835,5.6360,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第41行,WBT3S,原值,V007,主案,z,液舱分配
+舱号,WBT4P,原表,WBT4P,WBT4P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,name,液舱分配
+名称,WBT4P,原表,边压载舱 4左,边压载舱 4左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,cn,液舱分配
+介质,WBT4P,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,group,液舱分配
+毛容,WBT4P,原表,931.7883133909348,931.788,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,gross,液舱分配
+净容,WBT4P,原表,903.8346639892068,903.835,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,net,液舱分配
+满载出港,WBT4P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT4P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT4P,原表,880.109040143027,880.1090,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT4P,原表,880.109040143027,880.1090,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,压载抵港,液舱分配
+密度,WBT4P,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT4P,原表,5333.771711325259,"5,333.772",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT4P,原表,67.39417446301508,67.3942,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,x,液舱分配
+y 左正,WBT4P,原表,9.538821247783309,9.5388,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,y,液舱分配
+z BL,WBT4P,原表,2.662314839087812,2.6623,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第42行,WBT4P,原值,V007,主案,z,液舱分配
+舱号,WBT4S,原表,WBT4S,WBT4S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,name,液舱分配
+名称,WBT4S,原表,边压载舱 4右,边压载舱 4右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,cn,液舱分配
+介质,WBT4S,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,group,液舱分配
+毛容,WBT4S,原表,931.7883133909348,931.788,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,gross,液舱分配
+净容,WBT4S,原表,903.8346639892068,903.835,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,net,液舱分配
+满载出港,WBT4S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT4S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT4S,原表,880.109040143027,880.1090,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT4S,原表,880.109040143027,880.1090,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,压载抵港,液舱分配
+密度,WBT4S,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT4S,原表,5333.771711325259,"5,333.772",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT4S,原表,67.39417446301508,67.3942,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,x,液舱分配
+y 左正,WBT4S,原表,-9.538821247783309,-9.5388,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,y,液舱分配
+z BL,WBT4S,原表,2.662314839087812,2.6623,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第43行,WBT4S,原值,V007,主案,z,液舱分配
+舱号,WBT5P,原表,WBT5P,WBT5P,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,name,液舱分配
+名称,WBT5P,原表,边压载舱 5左,边压载舱 5左,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,cn,液舱分配
+介质,WBT5P,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,group,液舱分配
+毛容,WBT5P,原表,894.7838413292602,894.784,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,gross,液舱分配
+净容,WBT5P,原表,867.9403260893824,867.940,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,net,液舱分配
+满载出港,WBT5P,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT5P,原表,765.0,765.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT5P,原表,845.1568188490947,845.1568,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT5P,原表,845.1568188490947,845.1568,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,压载抵港,液舱分配
+密度,WBT5P,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT5P,原表,3112.218647340699,"3,112.219",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT5P,原表,39.33944630929548,39.3394,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,x,液舱分配
+y 左正,WBT5P,原表,9.290094757961585,9.2901,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,y,液舱分配
+z BL,WBT5P,原表,3.386247147437116,3.3862,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第44行,WBT5P,原值,V007,主案,z,液舱分配
+舱号,WBT5S,原表,WBT5S,WBT5S,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,name,液舱分配
+名称,WBT5S,原表,边压载舱 5右,边压载舱 5右,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,cn,液舱分配
+介质,WBT5S,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,group,液舱分配
+毛容,WBT5S,原表,894.7838413292602,894.784,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,gross,液舱分配
+净容,WBT5S,原表,867.9403260893824,867.940,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,net,液舱分配
+满载出港,WBT5S,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,满载出港,液舱分配
+满载抵港,WBT5S,原表,765.0,765.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,满载抵港,液舱分配
+压载出港,WBT5S,原表,845.1568188490947,845.1568,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,压载出港,液舱分配
+压载抵港,WBT5S,原表,845.1568188490947,845.1568,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,压载抵港,液舱分配
+密度,WBT5S,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,rho,液舱分配
+最大 FSM,WBT5S,原表,3112.218647340699,"3,112.219",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,fsm_max,液舱分配
+x AP,WBT5S,原表,39.33944630929548,39.3394,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,x,液舱分配
+y 左正,WBT5S,原表,-9.290094757961585,-9.2901,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,y,液舱分配
+z BL,WBT5S,原表,3.386247147437116,3.3862,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第45行,WBT5S,原值,V007,主案,z,液舱分配
+舱号,APT,原表,APT,APT,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,name,液舱分配
+名称,APT,原表,艉尖舱,艉尖舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,cn,液舱分配
+介质,APT,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,group,液舱分配
+毛容,APT,原表,311.93309152489655,311.933,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,gross,液舱分配
+净容,APT,原表,302.57509877914964,302.575,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,net,液舱分配
+满载出港,APT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,满载出港,液舱分配
+满载抵港,APT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,满载抵港,液舱分配
+压载出港,APT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,压载出港,液舱分配
+压载抵港,APT,原表,279.12552909490404,279.1255,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,压载抵港,液舱分配
+密度,APT,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,rho,液舱分配
+最大 FSM,APT,原表,2993.0591433780796,"2,993.059",t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,fsm_max,液舱分配
+x AP,APT,原表,2.1562898303062794,2.1563,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,x,液舱分配
+y 左正,APT,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,y,液舱分配
+z BL,APT,原表,9.4937390983025,9.4937,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第46行,APT,原值,V007,主案,z,液舱分配
+舱号,FPT,原表,FPT,FPT,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,name,液舱分配
+名称,FPT,原表,艏尖舱,艏尖舱,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,cn,液舱分配
+介质,FPT,原表,压载水,压载水,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,group,液舱分配
+毛容,FPT,原表,739.1116373412209,739.112,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,gross,液舱分配
+净容,FPT,原表,716.9382882209843,716.938,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,net,液舱分配
+满载出港,FPT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,满载出港,液舱分配
+满载抵港,FPT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,满载抵港,液舱分配
+压载出港,FPT,原表,698.1184408646061,698.1184,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,压载出港,液舱分配
+压载抵港,FPT,原表,0,0.0000,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,压载抵港,液舱分配
+密度,FPT,原表,1.025,1.025,t/m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,rho,液舱分配
+最大 FSM,FPT,原表,985.8085317659123,985.809,t·m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,fsm_max,液舱分配
+x AP,FPT,原表,166.30263987738056,166.3026,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,x,液舱分配
+y 左正,FPT,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,y,液舱分配
+z BL,FPT,原表,5.89886906801144,5.8989,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_46个液舱汇总与四况重量.csv,CSV 第47行,FPT,原值,V007,主案,z,液舱分配

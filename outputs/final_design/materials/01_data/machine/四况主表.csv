@@ -1,0 +1,29 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+排水量 t,满载出港,独立自由纵倾,42143.16944468903,"42,143.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第4行,满载出港，分段参数=128,原值,V007,主案,排水量 t,四况主表
+艏吃水 m,满载出港,独立自由纵倾,10.042932168370042,10.043,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第4行,满载出港，分段参数=128,原值,V007,主案,艏吃水 m,四况主表
+艉吃水 m,满载出港,独立自由纵倾,10.38555920813238,10.386,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第4行,满载出港，分段参数=128,原值,V007,主案,艉吃水 m,四况主表
+纵倾 m,满载出港,独立自由纵倾,0.34262703976233705,0.343,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第4行,满载出港，分段参数=128,原值,V007,主案,纵倾 m,四况主表
+GM0,满载出港,两舷较小值,3.4786394499818547,3.479,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第2行,满载出港，normal，右,"min(左,右)",V007,主案,GM0,四况主表
+下进水角 deg,满载出港,两舷较小值,38.57970207948031,38.58,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第11行,满载出港，normal，左,"min(左,右)",V007,主案,下进水角 deg,四况主表
+area_30_limit,满载出港,两舷较小值,0.22128180748416768,0.2213,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第11行,满载出港，normal，左,"min(左,右)",V007,主案,area_30_limit,四况主表
+排水量 t,满载抵港,独立自由纵倾,42078.36430950415,"42,078.36",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第7行,满载抵港，分段参数=128,原值,V007,主案,排水量 t,四况主表
+艏吃水 m,满载抵港,独立自由纵倾,10.125082132759688,10.125,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第7行,满载抵港，分段参数=128,原值,V007,主案,艏吃水 m,四况主表
+艉吃水 m,满载抵港,独立自由纵倾,10.279707584561075,10.280,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第7行,满载抵港，分段参数=128,原值,V007,主案,艉吃水 m,四况主表
+纵倾 m,满载抵港,独立自由纵倾,0.15462545180138831,0.155,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第7行,满载抵港，分段参数=128,原值,V007,主案,纵倾 m,四况主表
+GM0,满载抵港,两舷较小值,3.8489479122036494,3.849,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第20行,满载抵港，normal，右,"min(左,右)",V007,主案,GM0,四况主表
+下进水角 deg,满载抵港,两舷较小值,38.997590529637954,39.00,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第29行,满载抵港，normal，左,"min(左,右)",V007,主案,下进水角 deg,四况主表
+area_30_limit,满载抵港,两舷较小值,0.2655131587738246,0.2655,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第29行,满载抵港，normal，左,"min(左,右)",V007,主案,area_30_limit,四况主表
+排水量 t,压载出港,独立自由纵倾,22063.9078372304,"22,063.91",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第10行,压载出港，分段参数=128,原值,V007,主案,排水量 t,四况主表
+艏吃水 m,压载出港,独立自由纵倾,4.508501065163479,4.509,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第10行,压载出港，分段参数=128,原值,V007,主案,艏吃水 m,四况主表
+艉吃水 m,压载出港,独立自由纵倾,6.970604988151399,6.971,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第10行,压载出港，分段参数=128,原值,V007,主案,艉吃水 m,四况主表
+纵倾 m,压载出港,独立自由纵倾,2.462103922987919,2.462,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第10行,压载出港，分段参数=128,原值,V007,主案,纵倾 m,四况主表
+GM0,压载出港,两舷较小值,7.156553296335298,7.157,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第38行,压载出港，normal，右,"min(左,右)",V007,主案,GM0,四况主表
+下进水角 deg,压载出港,两舷较小值,61.80141426472748,61.80,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第38行,压载出港，normal，右,"min(左,右)",V007,主案,下进水角 deg,四况主表
+area_30_limit,压载出港,两舷较小值,0.6948702033258449,0.6949,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第47行,压载出港，normal，左,"min(左,右)",V007,主案,area_30_limit,四况主表
+排水量 t,压载抵港,独立自由纵倾,20050.109790275816,"20,050.11",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第13行,压载抵港，分段参数=128,原值,V007,主案,排水量 t,四况主表
+艏吃水 m,压载抵港,独立自由纵倾,4.1016237417050325,4.102,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第13行,压载抵港，分段参数=128,原值,V007,主案,艏吃水 m,四况主表
+艉吃水 m,压载抵港,独立自由纵倾,6.432252873767392,6.432,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第13行,压载抵港，分段参数=128,原值,V007,主案,艉吃水 m,四况主表
+纵倾 m,压载抵港,独立自由纵倾,2.3306291320623593,2.331,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第13行,压载抵港，分段参数=128,原值,V007,主案,纵倾 m,四况主表
+GM0,压载抵港,两舷较小值,8.091325717632229,8.091,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第56行,压载抵港，normal，右,"min(左,右)",V007,主案,GM0,四况主表
+下进水角 deg,压载抵港,两舷较小值,65.3600303705944,65.36,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第56行,压载抵港，normal，右,"min(左,右)",V007,主案,下进水角 deg,四况主表
+area_30_limit,压载抵港,两舷较小值,0.7372892326336202,0.7373,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第65行,压载抵港，normal，左,"min(左,右)",V007,主案,area_30_limit,四况主表

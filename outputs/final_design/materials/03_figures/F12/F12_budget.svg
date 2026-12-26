@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="460.8pt" viewBox="0 0 820.8 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 820.8 460.8 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.3408 25.344 
+L 799.4592 25.344 
+L 799.4592 70.848 
+L 21.3408 70.848 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #123d63; stroke: #123d63; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.3408 70.848 
+L 799.4592 70.848 
+L 799.4592 116.352 
+L 21.3408 116.352 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 21.3408 116.352 
+L 799.4592 116.352 
+L 799.4592 161.856 
+L 21.3408 161.856 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #f5f8fb; stroke: #f5f8fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.3408 161.856 
+L 799.4592 161.856 
+L 799.4592 207.36 
+L 21.3408 207.36 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 21.3408 207.36 
+L 799.4592 207.36 
+L 799.4592 252.864 
+L 21.3408 252.864 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #f5f8fb; stroke: #f5f8fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 21.3408 252.864 
+L 799.4592 252.864 
+L 799.4592 298.368 
+L 21.3408 298.368 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 21.3408 298.368 
+L 799.4592 298.368 
+L 799.4592 343.872 
+L 21.3408 343.872 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #f5f8fb; stroke: #f5f8fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 21.3408 343.872 
+L 799.4592 343.872 
+L 799.4592 389.376 
+L 21.3408 389.376 
+z
+" clip-path="url(#pc0721698ed)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 21.3408 389.376 
+L 799.4592 389.376 
+" clip-path="url(#pc0721698ed)" style="fill: none; stroke: #123d63; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="52.116703" transform="rotate(-0 145.839744 52.116703)">预算项目</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="52.116703" transform="rotate(-0 352.04112 52.116703)">原案</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="52.116703" transform="rotate(-0 534.898944 52.116703)">增阻 10% 备选</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="52.116703" transform="rotate(-0 717.756768 52.116703)">增减量</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="97.730859" transform="rotate(-0 145.839744 97.730859)">预算航速（kn）</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="97.730859" transform="rotate(-0 352.04112 97.730859)">13.90</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="97.730859" transform="rotate(-0 534.898944 97.730859)">13.45</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="97.730859" transform="rotate(-0 717.756768 97.730859)">−0.45</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="143.234859" transform="rotate(-0 145.839744 143.234859)">航行时间（d）</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="143.234859" transform="rotate(-0 352.04112 143.234859)">47.96</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="143.234859" transform="rotate(-0 534.898944 143.234859)">49.57</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="143.234859" transform="rotate(-0 717.756768 143.234859)">+1.60</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="188.738859" transform="rotate(-0 145.839744 188.738859)">重油（t）</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="188.738859" transform="rotate(-0 352.04112 188.738859)">1,488.30</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="188.738859" transform="rotate(-0 534.898944 188.738859)">1,537.57</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="188.738859" transform="rotate(-0 717.756768 188.738859)">+49.27</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="234.242859" transform="rotate(-0 145.839744 234.242859)">柴油（t）</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="234.242859" transform="rotate(-0 352.04112 234.242859)">118.75</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="234.242859" transform="rotate(-0 534.898944 234.242859)">121.77</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="234.242859" transform="rotate(-0 717.756768 234.242859)">+3.02</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="279.746859" transform="rotate(-0 145.839744 279.746859)">生活淡水（t）</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="279.746859" transform="rotate(-0 352.04112 279.746859)">220.44</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="279.746859" transform="rotate(-0 534.898944 279.746859)">226.45</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="279.746859" transform="rotate(-0 717.756768 279.746859)">+6.02</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="325.250859" transform="rotate(-0 145.839744 325.250859)">其余航次载荷（t）</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="325.250859" transform="rotate(-0 352.04112 325.250859)">207.34</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="325.250859" transform="rotate(-0 534.898944 325.250859)">208.21</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="325.250859" transform="rotate(-0 717.756768 325.250859)">+0.87</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #142f48; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="145.839744" y="370.754859" transform="rotate(-0 145.839744 370.754859)">CH3 货量（t）</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="370.754859" transform="rotate(-0 352.04112 370.754859)">7,150.00</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="534.898944" y="370.754859" transform="rotate(-0 534.898944 370.754859)">7,090.82</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="717.756768" y="370.754859" transform="rotate(-0 717.756768 370.754859)">−59.18</text>
+   </g>
+  </g>
+  <g id="text_33">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="444.864756" transform="rotate(-0 410.4 444.864756)">备选共增加供给 59.18 t，CH3 等重减货，出港载重量仍为 33,500 t。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc0721698ed">
+   <rect x="21.3408" y="25.344" width="778.1184" height="364.032"/>
+  </clipPath>
+ </defs>
+</svg>

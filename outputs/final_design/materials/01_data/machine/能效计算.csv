@@ -1,0 +1,18 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+额定功率,主案,原表和复核公式,6950.0,"6,950.000000",kW,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第4行,mcr,主机目录,V007,主案,mcr,能效计算
+主机计算功率比例,主案,原表和复核公式,0.75,0.750000,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,推进能效 C19,C19,参考点,V007,主案,C19,能效计算
+辅机计算功率比例,主案,原表和复核公式,0.05,0.050000,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,推进能效 C21,C21,常规辅机估算,V007,主案,C21,能效计算
+主机耗油率,主案,原表和复核公式,162.9,162.900000,g/kWh,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第7行,SFCme,主机目录,V007,主案,SFCme,能效计算
+辅机耗油率,主案,原表和复核公式,220.0,220.000000,g/kWh,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第8行,SFCae,暂估柴油工况,V007,主案,SFCae,能效计算
+主机碳系数,主案,原表和复核公式,3.114,3.114000,g/g,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第9行,CFme,重油,V007,主案,CFme,能效计算
+辅机碳系数,主案,原表和复核公式,3.206,3.206000,g/g,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第10行,CFae,柴油,V007,主案,CFae,能效计算
+设计载重量,主案,原表和复核公式,33500.0,"33,500.000000",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第11行,cap,按课程任务书,V007,主案,cap,能效计算
+参考航速,主案,原表和复核公式,13.324898078339174,13.324898,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第3行,Vref,正浮，75% MCR,V007,主案,Vref,能效计算
+参考线系数,主案,原表和复核公式,961.79,961.790000,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,推进能效 C31,C31,散货船,V007,主案,C31,能效计算
+参考线指数,主案,原表和复核公式,-0.477,-0.477000,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,推进能效 C32,C32,载重吨幂次,V007,主案,C32,能效计算
+参考线削减率,主案,原表和复核公式,0.3,0.300000,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,推进能效 C33,C33,第三阶段,V007,主案,C33,能效计算
+主机每小时排放,主案,原表和复核公式,2644148.0025,"2,644,148.002500",g/h,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第14行,me_gph,C7*C8*C10*C12,V007,主案,me_gph,能效计算
+辅机每小时排放,主案,原表和复核公式,245098.7,"245,098.700000",g/h,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第15行,ae_gph,C7*C9*C11*C13,V007,主案,ae_gph,能效计算
+能效估算,主案,原表和复核公式,6.472557592322716,6.472558,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第16行,attained,SUM(C19:C20)/(C14*C15),V007,主案,attained,能效计算
+比较值,主案,原表和复核公式,4.674465128980374,4.674465,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第13行,required,C16*C14^C17*(1-C18),V007,主案,required,能效计算
+总排放所需降幅,主案,原表和复核公式,0.27780246644311224,0.277802,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第20行,needed_reduction,1-C22/C21,V007,主案,needed_reduction,能效计算

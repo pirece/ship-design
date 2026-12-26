@@ -1,0 +1,21 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+船壳,B2 艏主体—球艏上片,原表,B2,B2,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第2行,B2 艏主体—球艏上片,原值,V007,历史参考,version,艏部光顺
+接缝,B2 艏主体—球艏上片,原表,艏主体—球艏上片,艏主体—球艏上片,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第2行,B2 艏主体—球艏上片,原值,V007,历史参考,seam,艏部光顺
+有效样点,B2 艏主体—球艏上片,原表,1999,"1,999",个,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第2行,B2 艏主体—球艏上片,原值,V007,历史参考,valid_samples,艏部光顺
+最大夹角,B2 艏主体—球艏上片,原表,67.85891067960344,67.8589,°,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第2行,B2 艏主体—球艏上片,原值,V007,历史参考,max_angle_deg,艏部光顺
+最大位置差,B2 艏主体—球艏上片,原表,7.670930353143145e-07,0.0000007671,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第2行,B2 艏主体—球艏上片,原值,V007,历史参考,max_positional_difference_m,艏部光顺
+船壳,B2 艏主体—艏柱上片,原表,B2,B2,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第3行,B2 艏主体—艏柱上片,原值,V007,历史参考,version,艏部光顺
+接缝,B2 艏主体—艏柱上片,原表,艏主体—艏柱上片,艏主体—艏柱上片,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第3行,B2 艏主体—艏柱上片,原值,V007,历史参考,seam,艏部光顺
+有效样点,B2 艏主体—艏柱上片,原表,1999,"1,999",个,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第3行,B2 艏主体—艏柱上片,原值,V007,历史参考,valid_samples,艏部光顺
+最大夹角,B2 艏主体—艏柱上片,原表,61.457535278750676,61.4575,°,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第3行,B2 艏主体—艏柱上片,原值,V007,历史参考,max_angle_deg,艏部光顺
+最大位置差,B2 艏主体—艏柱上片,原表,6.983534719395846e-07,0.0000006984,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第3行,B2 艏主体—艏柱上片,原值,V007,历史参考,max_positional_difference_m,艏部光顺
+船壳,B3 v002 艏主体—球艏上片,原表,B3 v002,B3 v002,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第4行,B3 v002 艏主体—球艏上片,原值,V007,主案,version,艏部光顺
+接缝,B3 v002 艏主体—球艏上片,原表,艏主体—球艏上片,艏主体—球艏上片,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第4行,B3 v002 艏主体—球艏上片,原值,V007,主案,seam,艏部光顺
+有效样点,B3 v002 艏主体—球艏上片,原表,1999,"1,999",个,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第4行,B3 v002 艏主体—球艏上片,原值,V007,主案,valid_samples,艏部光顺
+最大夹角,B3 v002 艏主体—球艏上片,原表,0.029261592514297007,0.0293,°,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第4行,B3 v002 艏主体—球艏上片,原值,V007,主案,max_angle_deg,艏部光顺
+最大位置差,B3 v002 艏主体—球艏上片,原表,7.670930355363593e-07,0.0000007671,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第4行,B3 v002 艏主体—球艏上片,原值,V007,主案,max_positional_difference_m,艏部光顺
+船壳,B3 v002 艏主体—艏柱上片,原表,B3 v002,B3 v002,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第5行,B3 v002 艏主体—艏柱上片,原值,V007,主案,version,艏部光顺
+接缝,B3 v002 艏主体—艏柱上片,原表,艏主体—艏柱上片,艏主体—艏柱上片,—,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第5行,B3 v002 艏主体—艏柱上片,原值,V007,主案,seam,艏部光顺
+有效样点,B3 v002 艏主体—艏柱上片,原表,1999,"1,999",个,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第5行,B3 v002 艏主体—艏柱上片,原值,V007,主案,valid_samples,艏部光顺
+最大夹角,B3 v002 艏主体—艏柱上片,原表,0.06271827855547148,0.0627,°,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第5行,B3 v002 艏主体—艏柱上片,原值,V007,主案,max_angle_deg,艏部光顺
+最大位置差,B3 v002 艏主体—艏柱上片,原表,6.983534719395846e-07,0.0000006984,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/04_艏部接缝光顺对照.csv,CSV 第5行,B3 v002 艏主体—艏柱上片,原值,V007,主案,max_positional_difference_m,艏部光顺

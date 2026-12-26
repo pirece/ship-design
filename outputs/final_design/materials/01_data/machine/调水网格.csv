@@ -1,0 +1,578 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+航次,loaded 0.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 0.0 海里,航程网格,0.0,0.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 0.0 海里,航程网格,0.3421784304207918,0.34218,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 0.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 0.0 海里,航程网格,33499.99999999999,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 0.0 海里,航程网格,10.38638818409304,10.38639,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 0.0 海里,航程网格,10.044209753672249,10.04421,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 0.0 海里,航程网格,3.478105556671729,3.47811,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 0.0 海里,航程网格,1488.3004337444609,"1,488.30",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第2行,loaded 0.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 800.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 800.0 海里,航程网格,800.0,800.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 800.0 海里,航程网格,0.327255419137199,0.32726,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 800.0 海里,航程网格,76.5,76.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 800.0 海里,航程网格,33496.75974324076,"33,496.76",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 800.0 海里,航程网格,10.378401944693735,10.37840,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 800.0 海里,航程网格,10.051146525556536,10.05115,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 800.0 海里,航程网格,3.4388319009165715,3.43883,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 800.0 海里,航程网格,1421.3691397146101,"1,421.37",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第3行,loaded 800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 1600.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 1600.0 海里,航程网格,1600.0,"1,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 1600.0 海里,航程网格,0.31298553931712286,0.31299,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 1600.0 海里,航程网格,153.0,153.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 1600.0 海里,航程网格,33493.51948648152,"33,493.52",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 1600.0 海里,航程网格,10.3707336615991,10.37073,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 1600.0 海里,航程网格,10.057748122281978,10.05775,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 1600.0 海里,航程网格,3.4507450579621355,3.45075,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 1600.0 海里,航程网格,1354.4378456847592,"1,354.44",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第4行,loaded 1600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 2400.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 2400.0 海里,航程网格,2400.0,"2,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 2400.0 海里,航程网格,0.29936627661696397,0.29937,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 2400.0 海里,航程网格,229.5,229.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 2400.0 海里,航程网格,33490.279229722255,"33,490.28",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 2400.0 海里,航程网格,10.363382578129059,10.36338,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 2400.0 海里,航程网格,10.064016301512094,10.06402,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 2400.0 海里,航程网格,3.4617495556125943,3.46175,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 2400.0 海里,航程网格,1287.506551654909,"1,287.51",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第5行,loaded 2400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 3200.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 3200.0 海里,航程网格,3200.0,"3,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 3200.0 海里,航程网格,0.2861400784011812,0.28614,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 3200.0 海里,航程网格,306.0,306.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 3200.0 海里,航程网格,33487.038972963004,"33,487.04",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 3200.0 海里,航程网格,10.356223024337824,10.35622,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 3200.0 海里,航程网格,10.070082945936642,10.07008,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 3200.0 海里,航程网格,3.4742335988878645,3.47423,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 3200.0 海里,航程网格,1220.575257625058,"1,220.58",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第6行,loaded 3200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 4000.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 4000.0 海里,航程网格,4000.0,"4,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 4000.0 海里,航程网格,0.27324376997935046,0.27324,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 4000.0 海里,航程网格,382.5,382.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 4000.0 海里,航程网格,33483.79871620377,"33,483.80",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 4000.0 海里,航程网格,10.349224180364207,10.34922,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 4000.0 海里,航程网格,10.075980410384854,10.07598,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 4000.0 海里,航程网格,3.487102714359926,3.48710,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 4000.0 海里,航程网格,1153.643963595207,"1,153.64",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第7行,loaded 4000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 4800.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 4800.0 海里,航程网格,4800.0,"4,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 4800.0 海里,航程网格,0.2606488060849071,0.26065,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 4800.0 海里,航程网格,459.0,459.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 4800.0 海里,航程网格,33480.55845944453,"33,480.56",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 4800.0 海里,航程网格,10.342372131526991,10.34237,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 4800.0 海里,航程网格,10.081723325442082,10.08172,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 4800.0 海里,航程网格,3.500026558025181,3.50003,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 4800.0 海里,航程网格,1086.712669565356,"1,086.71",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第8行,loaded 4800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 5600.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 5600.0 海里,航程网格,5600.0,"5,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 5600.0 海里,航程网格,0.24820103681949376,0.24820,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 5600.0 海里,航程网格,535.5,535.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 5600.0 海里,航程网格,33477.31820268528,"33,477.32",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 5600.0 海里,航程网格,10.335591642042624,10.33559,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 5600.0 海里,航程网格,10.08739060522313,10.08739,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 5600.0 海里,航程网格,3.5136123975515425,3.51361,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 5600.0 海里,航程网格,1019.7813755355056,"1,019.78",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第9行,loaded 5600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 6400.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 6400.0 海里,航程网格,6400.0,"6,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 6400.0 海里,航程网格,0.23604919267997604,0.23605,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 6400.0 海里,航程网格,612.0,612.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 6400.0 海里,航程网格,33474.07794592603,"33,474.08",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 6400.0 海里,航程网格,10.32895532874965,10.32896,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 6400.0 海里,航程网格,10.092906136069676,10.09291,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 6400.0 海里,航程网格,3.5267601589805513,3.52676,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 6400.0 海里,航程网格,952.8500815056548,952.85,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第10行,loaded 6400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 7200.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 7200.0 海里,航程网格,7200.0,"7,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 7200.0 海里,航程网格,0.22402766522854464,0.22403,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 7200.0 海里,航程网格,688.5,688.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 7200.0 海里,航程网格,33470.837689166794,"33,470.84",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 7200.0 海里,航程网格,10.322382359301082,10.32238,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 7200.0 海里,航程网格,10.098354694072539,10.09835,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 7200.0 海里,航程网格,3.5401272260484253,3.54013,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 7200.0 海里,航程网格,885.9187874758039,885.92,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第11行,loaded 7200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 7849.891744162176 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,case,调水网格
+已航,loaded 7849.891744162176 海里,航程网格,7849.891744162176,"7,849.9",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 7849.891744162176 海里,航程网格,0.2144349432767076,0.21443,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 7849.891744162176 海里,航程网格,750.645898035508,750.65,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 7849.891744162176 海里,航程网格,33468.20541902079,"33,468.21",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 7849.891744162176 海里,航程网格,10.317126968994947,10.31713,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 7849.891744162176 海里,航程网格,10.10269202571824,10.10269,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 7849.891744162176 海里,航程网格,3.5506900669036012,3.55069,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,GM,调水网格
+重油,loaded 7849.891744162176 海里,航程网格,831.5461682056903,831.55,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第12行,loaded 7849.891744162176 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 8000.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 8000.0 海里,航程网格,8000.0,"8,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 8000.0 海里,航程网格,0.21266320460087665,0.21266,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 8000.0 海里,航程网格,765.0,765.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 8000.0 海里,航程网格,33467.59743240756,"33,467.60",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 8000.0 海里,航程网格,10.31612969536723,10.31613,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 8000.0 海里,航程网格,10.103466490766355,10.10347,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 8000.0 海里,航程网格,3.675114428585234,3.67511,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 8000.0 海里,航程网格,818.9874934459534,818.99,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第13行,loaded 8000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 8800.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 8800.0 海里,航程网格,8800.0,"8,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 8800.0 海里,航程网格,0.20425344986503297,0.20425,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 8800.0 海里,航程网格,841.5000000000001,841.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 8800.0 海里,航程网格,33464.35717564831,"33,464.36",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 8800.0 海里,航程网格,10.311319987307408,10.31132,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 8800.0 海里,航程网格,10.107066537442376,10.10707,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 8800.0 海里,航程网格,3.695549528616075,3.69555,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 8800.0 海里,航程网格,752.0561994161025,752.06,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第14行,loaded 8800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 9600.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 9600.0 海里,航程网格,9600.0,"9,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 9600.0 海里,航程网格,0.19668907386120588,0.19669,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 9600.0 海里,航程网格,918.0,918.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 9600.0 海里,航程网格,33461.11691888907,"33,461.12",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 9600.0 海里,航程网格,10.30692277604542,10.30692,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 9600.0 海里,航程网格,10.110233702184216,10.11023,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 9600.0 海里,航程网格,3.7159415460851872,3.71594,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 9600.0 海里,航程网格,685.1249053862516,685.12,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第15行,loaded 9600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 10400.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 10400.0 海里,航程网格,10400.0,"10,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 10400.0 海里,航程网格,0.18993305715534214,0.18993,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 10400.0 海里,航程网格,994.5,994.50,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 10400.0 海里,航程网格,33457.87666212982,"33,457.88",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 10400.0 海里,航程网格,10.302920194764441,10.30292,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 10400.0 海里,航程网格,10.112987137609098,10.11299,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 10400.0 海里,航程网格,3.736499873332875,3.73650,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 10400.0 海里,航程网格,618.1936113564008,618.19,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第16行,loaded 10400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 11200.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 11200.0 海里,航程网格,11200.0,"11,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 11200.0 海里,航程网格,0.1839140300035866,0.18391,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 11200.0 海里,航程网格,1071.0,"1,071.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 11200.0 海里,航程网格,33454.636405370584,"33,454.64",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 11200.0 海里,航程网格,10.299277422612406,10.29928,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 11200.0 海里,航程网格,10.11536339260882,10.11536,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 11200.0 海里,航程网格,3.7568181322203906,3.75682,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 11200.0 海里,航程网格,551.2623173265501,551.26,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第17行,loaded 11200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 12000.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 12000.0 海里,航程网格,12000.0,"12,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 12000.0 海里,航程网格,0.1785449410060479,0.17854,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 12000.0 海里,航程网格,1147.5,"1,147.50",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 12000.0 海里,航程网格,33451.39614861133,"33,451.40",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 12000.0 海里,航程网格,10.295951973535976,10.29595,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 12000.0 海里,航程网格,10.117407032529927,10.11741,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 12000.0 海里,航程网格,3.7761030514445175,3.77610,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 12000.0 海里,航程网格,484.3310232966993,484.33,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第18行,loaded 12000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 12800.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 12800.0 海里,航程网格,12800.0,"12,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 12800.0 海里,航程网格,0.17368933487715524,0.17369,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 12800.0 海里,航程网格,1224.0,"1,224.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 12800.0 海里,航程网格,33448.1558918521,"33,448.16",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 12800.0 海里,航程网格,10.29287722872131,10.29288,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 12800.0 海里,航程网格,10.119187893844153,10.11919,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 12800.0 海里,航程网格,3.794101927843705,3.79410,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 12800.0 海里,航程网格,417.39972926684857,417.40,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第19行,loaded 12800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 13600.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 13600.0 海里,航程网格,13600.0,"13,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 13600.0 海里,航程网格,0.16916265834845404,0.16916,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 13600.0 海里,航程网格,1300.5,"1,300.50",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 13600.0 海里,航程网格,33444.915635092846,"33,444.92",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 13600.0 海里,航程网格,10.289963072376718,10.28996,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 13600.0 海里,航程网格,10.120800414028263,10.12080,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 13600.0 海里,航程网格,3.810585332022579,3.81059,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 13600.0 海里,航程网格,350.46843523699783,350.47,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第20行,loaded 13600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 14400.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 14400.0 海里,航程网格,14400.0,"14,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 14400.0 海里,航程网格,0.16469863809210464,0.16470,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 14400.0 海里,航程网格,1377.0,"1,377.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 14400.0 海里,航程网格,33441.675378333595,"33,441.68",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 14400.0 海里,航程网格,10.287079470941933,10.28708,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 14400.0 海里,航程网格,10.122380832849828,10.12238,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 14400.0 海里,航程网格,3.8253435357133974,3.82534,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 14400.0 海里,航程网格,283.537141207147,283.54,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第21行,loaded 14400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 15200.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 15200.0 海里,航程网格,15200.0,"15,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 15200.0 海里,航程网格,0.1598941436119597,0.15989,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 15200.0 海里,航程网格,1453.5,"1,453.50",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 15200.0 海里,航程网格,33438.435121574345,"33,438.44",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 15200.0 海里,航程网格,10.28402954209542,10.28403,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 15200.0 海里,航程网格,10.124135398483459,10.12414,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 15200.0 海里,航程网格,3.8380850926279013,3.83809,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 15200.0 海里,航程网格,216.60584717729637,216.61,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第22行,loaded 15200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded 16000.0 海里,航程网格,loaded,loaded,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,case,调水网格
+已航,loaded 16000.0 海里,航程网格,16000.0,"16,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,loaded 16000.0 海里,航程网格,0.15410781148972108,0.15411,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,trim,调水网格
+压载水,loaded 16000.0 海里,航程网格,1530.0,"1,530.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,loaded 16000.0 海里,航程网格,33435.19486481511,"33,435.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,loaded 16000.0 海里,航程网格,10.280500036351917,10.28050,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,loaded 16000.0 海里,航程网格,10.126392224862197,10.12639,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,loaded 16000.0 海里,航程网格,3.84833777071204,3.84834,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,GM,调水网格
+重油,loaded 16000.0 海里,航程网格,149.6745531474455,149.67,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第23行,loaded 16000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,loaded_no_adjust 0.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 0.0 海里,航程网格,0.0,0.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 0.0 海里,航程网格,0.3421784304207918,0.34218,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 0.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 0.0 海里,航程网格,33499.99999999999,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 0.0 海里,航程网格,10.38638818409304,10.38639,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 0.0 海里,航程网格,10.044209753672249,10.04421,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 0.0 海里,航程网格,3.478105556671729,3.47811,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 0.0 海里,航程网格,1488.3004337444609,"1,488.30",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第45行,loaded_no_adjust 0.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 800.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 800.0 海里,航程网格,800.0,800.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 800.0 海里,航程网格,0.2747869050348052,0.27479,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 800.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 800.0 海里,航程网格,33420.25974324076,"33,420.26",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 800.0 海里,航程网格,10.336185126047624,10.33619,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 800.0 海里,航程网格,10.06139822101282,10.06140,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 800.0 海里,航程网格,3.4888141319661647,3.48881,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 800.0 海里,航程网格,1421.3691397146101,"1,421.37",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第46行,loaded_no_adjust 800.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 1600.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 1600.0 海里,航程网格,1600.0,"1,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 1600.0 海里,航程网格,0.20732166678340216,0.20732,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 1600.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 1600.0 海里,航程网格,33340.51948648152,"33,340.52",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 1600.0 海里,航程网格,10.285932185743288,10.28593,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 1600.0 海里,航程网格,10.078610518959884,10.07861,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 1600.0 海里,航程网格,3.499315380618486,3.49932,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 1600.0 海里,航程网格,1354.4378456847592,"1,354.44",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第47行,loaded_no_adjust 1600.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 2400.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 2400.0 海里,航程网格,2400.0,"2,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 2400.0 海里,航程网格,0.13978018853896215,0.13978,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 2400.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 2400.0 海里,航程网格,33260.779229722255,"33,260.78",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 2400.0 海里,航程网格,10.235627848036717,10.23563,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 2400.0 海里,航程网格,10.095847659497757,10.09585,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 2400.0 海里,航程网格,3.5096081956663823,3.50961,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 2400.0 海里,航程网格,1287.506551654909,"1,287.51",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第48行,loaded_no_adjust 2400.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 3200.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 3200.0 海里,航程网格,3200.0,"3,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 3200.0 海里,航程网格,0.07215984761478329,0.07216,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 3200.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 3200.0 海里,航程网格,33181.038972963004,"33,181.04",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 3200.0 海里,航程网格,10.185270431412649,10.18527,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 3200.0 海里,航程网格,10.113110583797864,10.11311,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 3200.0 海里,航程网格,3.519682928262398,3.51968,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 3200.0 海里,航程网格,1220.575257625058,"1,220.58",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第49行,loaded_no_adjust 3200.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 4000.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 4000.0 海里,航程网格,4000.0,"4,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 4000.0 海里,航程网格,0.004457724800197919,0.00446,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 4000.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 4000.0 海里,航程网格,33101.29871620377,"33,101.30",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 4000.0 海里,航程网格,10.134858063438225,10.13486,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 4000.0 海里,航程网格,10.130400338638028,10.13040,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 4000.0 海里,航程网格,3.529543586792426,3.52954,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 4000.0 海里,航程网格,1153.643963595207,"1,153.64",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第50行,loaded_no_adjust 4000.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 4800.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 4800.0 海里,航程网格,4800.0,"4,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 4800.0 海里,航程网格,-0.0633288253524208,-0.06333,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 4800.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 4800.0 海里,航程网格,33021.55845944453,"33,021.56",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 4800.0 海里,航程网格,10.084389050765328,10.08439,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 4800.0 海里,航程网格,10.14771787611775,10.14772,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 4800.0 海里,航程网格,3.5391980728066352,3.53920,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 4800.0 海里,航程网格,1086.712669565356,"1,086.71",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第51行,loaded_no_adjust 4800.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 5600.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 5600.0 海里,航程网格,5600.0,"5,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 5600.0 海里,航程网格,-0.13120227583263097,-0.13120,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 5600.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 5600.0 海里,航程网格,32941.81820268528,"32,941.82",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 5600.0 海里,航程网格,10.033861808762751,10.03386,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 5600.0 海里,航程网格,10.165064084595382,10.16506,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 5600.0 海里,航程网格,3.548643965479978,3.54864,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 5600.0 海里,航程网格,1019.7813755355056,"1,019.78",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第52行,loaded_no_adjust 5600.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 6400.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 6400.0 海里,航程网格,6400.0,"6,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 6400.0 海里,航程网格,-0.19916524413576978,-0.19917,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 6400.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 6400.0 海里,航程网格,32862.07794592603,"32,862.08",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 6400.0 海里,航程网格,9.983274657216079,9.98327,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 6400.0 海里,航程网格,10.182439901351849,10.18244,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 6400.0 海里,航程网格,3.557863571168269,3.55786,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 6400.0 海里,航程网格,952.8500815056548,952.85,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第53行,loaded_no_adjust 6400.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 7200.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 7200.0 海里,航程网格,7200.0,"7,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 7200.0 海里,航程网格,-0.2672213463233837,-0.26722,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 7200.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 7200.0 海里,航程网格,32782.337689166794,"32,782.34",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 7200.0 海里,航程网格,9.932625268999786,9.93263,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 7200.0 海里,航程网格,10.199846615323171,10.19985,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 7200.0 海里,航程网格,3.566842149729057,3.56684,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 7200.0 海里,航程网格,885.9187874758039,885.92,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第54行,loaded_no_adjust 7200.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 8000.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 8000.0 海里,航程网格,8000.0,"8,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 8000.0 海里,航程网格,-0.33537418424763954,-0.33537,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 8000.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 8000.0 海里,航程网格,32702.597432407558,"32,702.60",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 8000.0 海里,航程网格,9.881911326974835,9.88191,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 8000.0 海里,航程网格,10.217285511222476,10.21729,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 8000.0 海里,航程网格,3.5755861824257407,3.57559,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 8000.0 海里,航程网格,818.9874934459534,818.99,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第55行,loaded_no_adjust 8000.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 8800.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 8800.0 海里,航程网格,8800.0,"8,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 8800.0 海里,航程网格,-0.40362703827125046,-0.40363,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 8800.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 8800.0 海里,航程网格,32622.857175648307,"32,622.86",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 8800.0 海里,航程网格,9.831130720417995,9.83113,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 8800.0 海里,航程网格,10.234757758689245,10.23476,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 8800.0 海里,航程网格,3.584093660696553,3.58409,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 8800.0 海里,航程网格,752.0561994161025,752.06,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第56行,loaded_no_adjust 8800.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 9600.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 9600.0 海里,航程网格,9600.0,"9,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 9600.0 海里,航程网格,-0.4719835998587436,-0.47198,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 9600.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 9600.0 海里,航程网格,32543.11691888907,"32,543.12",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 9600.0 海里,航程网格,9.780281068912714,9.78028,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 9600.0 海里,航程网格,10.252264668771456,10.25226,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 9600.0 海里,航程网格,3.592337185254065,3.59234,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 9600.0 海里,航程网格,685.1249053862516,685.12,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第57行,loaded_no_adjust 9600.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 10400.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 10400.0 海里,航程网格,10400.0,"10,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 10400.0 海里,航程网格,-0.5404483731319063,-0.54045,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 10400.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 10400.0 海里,航程网格,32463.37666212982,"32,463.38",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 10400.0 海里,航程网格,9.72935945930074,9.72936,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 10400.0 海里,航程网格,10.269807832432646,10.26981,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 10400.0 海里,航程网格,3.600934286746727,3.60093,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 10400.0 海里,航程网格,618.1936113564008,618.19,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第58行,loaded_no_adjust 10400.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 11200.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 11200.0 海里,航程网格,11200.0,"11,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 11200.0 海里,航程网格,-0.609025297045566,-0.60903,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 11200.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 11200.0 海里,航程网格,32383.636405370584,"32,383.64",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 11200.0 海里,航程网格,9.678363347244229,9.67836,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 11200.0 海里,航程网格,10.287388644289795,10.28739,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 11200.0 海里,航程网格,3.6097501630404256,3.60975,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 11200.0 海里,航程网格,551.2623173265501,551.26,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第59行,loaded_no_adjust 11200.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 12000.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 12000.0 海里,航程网格,12000.0,"12,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 12000.0 海里,航程网格,-0.6777191204068609,-0.67772,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 12000.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 12000.0 海里,航程网格,32303.896148611333,"32,303.90",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 12000.0 海里,航程网格,9.627289671992672,9.62729,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 12000.0 海里,航程网格,10.305008792399532,10.30501,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 12000.0 海里,航程网格,3.6182239568087984,3.61822,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 12000.0 海里,航程网格,484.3310232966993,484.33,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第60行,loaded_no_adjust 12000.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 12800.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 12800.0 海里,航程网格,12800.0,"12,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 12800.0 海里,航程网格,-0.746534562308831,-0.74653,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 12800.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 12800.0 海里,航程网格,32224.155891852097,"32,224.16",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 12800.0 海里,航程网格,9.576135392103563,9.57614,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 12800.0 海里,航程网格,10.322669954412394,10.32267,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 12800.0 海里,航程网格,3.626343739016657,3.62634,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 12800.0 海里,航程网格,417.39972926684857,417.40,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第61行,loaded_no_adjust 12800.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 13600.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 13600.0 海里,航程网格,13600.0,"13,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 13600.0 海里,航程网格,-0.8154762985363849,-0.81548,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 13600.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 13600.0 海里,航程网格,32144.415635092846,"32,144.42",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 13600.0 海里,航程网格,9.524897495686126,9.52490,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 13600.0 海里,航程网格,10.340373794222511,10.34037,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 13600.0 海里,航程网格,3.6340998430844453,3.63410,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 13600.0 海里,航程网格,350.46843523699783,350.47,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第62行,loaded_no_adjust 13600.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 14400.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 14400.0 海里,航程网格,14400.0,"14,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 14400.0 海里,航程网格,-0.8845492128909568,-0.88455,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 14400.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 14400.0 海里,航程网格,32064.675378333595,"32,064.68",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 14400.0 海里,航程网格,9.473572850761999,9.47357,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 14400.0 海里,航程网格,10.358122063652955,10.35812,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 14400.0 海里,航程网格,3.6414705550968103,3.64147,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 14400.0 海里,航程网格,283.537141207147,283.54,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第63行,loaded_no_adjust 14400.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 15200.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 15200.0 海里,航程网格,15200.0,"15,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 15200.0 海里,航程网格,-0.9537588568446645,-0.95376,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 15200.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 15200.0 海里,航程网格,31984.935121574345,"31,984.94",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 15200.0 海里,航程网格,9.422157904003804,9.42216,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 15200.0 海里,航程网格,10.375916760848469,10.37592,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 15200.0 海里,航程网格,3.6484306257608146,3.64843,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 15200.0 海里,航程网格,216.60584717729637,216.61,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第64行,loaded_no_adjust 15200.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,loaded_no_adjust 16000.0 海里,航程网格,loaded_no_adjust,loaded_no_adjust,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,case,调水网格
+已航,loaded_no_adjust 16000.0 海里,航程网格,16000.0,"16,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,nm,调水网格
+艉倾,loaded_no_adjust 16000.0 海里,航程网格,-1.0231104765785368,-1.02311,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,trim,调水网格
+压载水,loaded_no_adjust 16000.0 海里,航程网格,0,0.00,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,ballast_t,调水网格
+在船 DWT,loaded_no_adjust 16000.0 海里,航程网格,31905.19486481511,"31,905.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,DWT_t,调水网格
+艉吃水,loaded_no_adjust 16000.0 海里,航程网格,9.370649311954384,9.37065,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,AP,调水网格
+艏吃水,loaded_no_adjust 16000.0 海里,航程网格,10.393759788532922,10.39376,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,FP,调水网格
+修正 GM,loaded_no_adjust 16000.0 海里,航程网格,3.6549392092099975,3.65494,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,GM,调水网格
+重油,loaded_no_adjust 16000.0 海里,航程网格,149.6745531474455,149.67,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第65行,loaded_no_adjust 16000.0 海里,原值,V007,同船对照,HFO_t,调水网格
+航次,ballast 0.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 0.0 海里,航程网格,0.0,0.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 0.0 海里,航程网格,2.4613537530422547,2.46135,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 0.0 海里,航程网格,11385.909692797537,"11,385.91",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 0.0 海里,航程网格,13420.738392541361,"13,420.74",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 0.0 海里,航程网格,6.9706964829521,6.97070,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 0.0 海里,航程网格,4.509342729909845,4.50934,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 0.0 海里,航程网格,7.154896500272657,7.15490,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 0.0 海里,航程网格,1488.3004337444609,"1,488.30",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第24行,ballast 0.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 800.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 800.0 海里,航程网格,800.0,800.0,海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 800.0 海里,航程网格,2.4545771718689005,2.45458,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 800.0 海里,航程网格,11364.960047209051,"11,364.96",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 800.0 海里,航程网格,13320.048490193638,"13,320.05",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 800.0 海里,航程网格,6.943844145724844,6.94384,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 800.0 海里,航程网格,4.489266973855944,4.48927,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 800.0 海里,航程网格,7.180526369602219,7.18053,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 800.0 海里,航程网格,1421.3691397146101,"1,421.37",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第25行,ballast 800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 1600.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 1600.0 海里,航程网格,1600.0,"1,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 1600.0 海里,航程网格,2.447661586240571,2.44766,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 1600.0 海里,航程网格,11344.010401620566,"11,344.01",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 1600.0 海里,航程网格,13219.358587845907,"13,219.36",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 1600.0 海里,航程网格,6.916902532389602,6.91690,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 1600.0 海里,航程网格,4.469240946149031,4.46924,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 1600.0 海里,航程网格,7.243132535999104,7.24313,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 1600.0 海里,航程网格,1354.4378456847592,"1,354.44",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第26行,ballast 1600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 2400.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 2400.0 海里,航程网格,2400.0,"2,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 2400.0 海里,航程网格,2.4407849815023366,2.44078,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 2400.0 海里,航程网格,11323.06075603208,"11,323.06",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 2400.0 海里,航程网格,13118.668685498169,"13,118.67",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 2400.0 海里,航程网格,6.8899630301326305,6.88996,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 2400.0 海里,航程网格,4.449178048630294,4.44918,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 2400.0 海里,航程网格,7.297853687905338,7.29785,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 2400.0 海里,航程网格,1287.506551654909,"1,287.51",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第27行,ballast 2400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 3200.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 3200.0 海里,航程网格,3200.0,"3,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 3200.0 海里,航程网格,2.4340304717345664,2.43403,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 3200.0 海里,航程网格,11302.111110443595,"11,302.11",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 3200.0 海里,航程网格,13017.978783150438,"13,017.98",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 3200.0 海里,航程网格,6.863068390760189,6.86307,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 3200.0 海里,航程网格,4.429037919025623,4.42904,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 3200.0 海里,航程网格,7.3485914883287835,7.34859,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 3200.0 海里,航程网格,1220.575257625058,"1,220.58",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第28行,ballast 3200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 4000.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 4000.0 海里,航程网格,4000.0,"4,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 4000.0 海里,航程网格,2.4275826060247514,2.42758,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 4000.0 海里,航程网格,11281.161464855111,"11,281.16",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 4000.0 海里,航程网格,12917.288880802715,"12,917.29",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 4000.0 海里,航程网格,6.8363137441318935,6.83631,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 4000.0 海里,航程网格,4.408731138107142,4.40873,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 4000.0 海里,航程网格,7.396955828440187,7.39696,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 4000.0 海里,航程网格,1153.643963595207,"1,153.64",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第29行,ballast 4000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 4800.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 4800.0 海里,航程网格,4800.0,"4,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 4800.0 海里,航程网格,2.4213586171884707,2.42136,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 4800.0 海里,航程网格,11260.211819266626,"11,260.21",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 4800.0 海里,航程网格,12816.598978454987,"12,816.60",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 4800.0 海里,航程网格,6.809656695553472,6.80966,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 4800.0 海里,航程网格,4.388298078365001,4.38830,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 4800.0 海里,航程网格,7.44441119300062,7.44441,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 4800.0 海里,航程网格,1086.712669565356,"1,086.71",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第30行,ballast 4800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 5600.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 5600.0 海里,航程网格,5600.0,"5,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 5600.0 海里,航程网格,2.415169579679262,2.41517,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 5600.0 海里,航程网格,11239.26217367814,"11,239.26",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 5600.0 海里,航程网格,12715.909076107257,"12,715.91",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 5600.0 海里,航程网格,6.782999943111926,6.78300,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 5600.0 海里,航程网格,4.367830363432664,4.36783,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 5600.0 海里,航程网格,7.491938072943707,7.49194,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 5600.0 海里,航程网格,1019.7813755355056,"1,019.78",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第31行,ballast 5600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 6400.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 6400.0 海里,航程网格,6400.0,"6,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 6400.0 海里,航程网格,2.409021604997524,2.40902,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 6400.0 海里,航程网格,11218.312528089655,"11,218.31",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 6400.0 海里,航程网格,12615.219173759526,"12,615.22",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 6400.0 海里,航程网格,6.75634655577751,6.75635,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 6400.0 海里,航程网格,4.347324950779985,4.34732,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 6400.0 海里,航程网格,7.5385243370148345,7.53852,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 6400.0 海里,航程网格,952.8500815056548,952.85,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第32行,ballast 6400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 7200.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 7200.0 海里,航程网格,7200.0,"7,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 7200.0 海里,航程网格,2.4028775289511777,2.40288,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 7200.0 海里,航程网格,11197.362882501171,"11,197.36",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 7200.0 海里,航程网格,12514.529271411795,"12,514.53",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 7200.0 海里,航程网格,6.729677274216809,6.72968,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 7200.0 海里,航程网格,4.326799745265631,4.32680,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 7200.0 海里,航程网格,7.584284049118001,7.58428,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 7200.0 海里,航程网格,885.9187874758039,885.92,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第33行,ballast 7200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 8000.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 8000.0 海里,航程网格,8000.0,"8,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 8000.0 海里,航程网格,2.39671442029955,2.39671,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 8000.0 海里,航程网格,11176.413236912686,"11,176.41",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 8000.0 海里,航程网格,12413.839369064071,"12,413.84",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 8000.0 海里,航程网格,6.702980158746948,6.70298,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 8000.0 海里,航程网格,4.306265738447397,4.30627,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 8000.0 海里,航程网格,7.629393345730756,7.62939,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 8000.0 海里,航程网格,818.9874934459534,818.99,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第34行,ballast 8000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 8800.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 8800.0 海里,航程网格,8800.0,"8,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 8800.0 海里,航程网格,2.390520893629317,2.39052,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 8800.0 海里,航程网格,11155.4635913242,"11,155.46",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 8800.0 海里,航程网格,12313.14946671634,"12,313.15",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 8800.0 海里,航程网格,6.676249351973036,6.67625,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 8800.0 海里,航程网格,4.285728458343719,4.28573,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 8800.0 海里,航程网格,7.673869273188206,7.67387,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 8800.0 海里,航程网格,752.0561994161025,752.06,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第35行,ballast 8800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 9600.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 9600.0 海里,航程网格,9600.0,"9,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 9600.0 海里,航程网格,2.384137634689379,2.38414,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 9600.0 海里,航程网格,11134.513945735715,"11,134.51",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 9600.0 海里,航程网格,12212.459564368613,"12,212.46",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 9600.0 海里,航程网格,6.649402740897517,6.64940,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 9600.0 海里,航程网格,4.265265106208138,4.26527,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 9600.0 海里,航程网格,7.719192764794612,7.71919,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 9600.0 海里,航程网格,685.1249053862516,685.12,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第36行,ballast 9600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 10400.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 10400.0 海里,航程网格,10400.0,"10,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 10400.0 海里,航程网格,2.377667854655892,2.37767,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 10400.0 海里,航程网格,11113.564300147229,"11,113.56",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 10400.0 海里,航程网格,12111.769662020879,"12,111.77",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 10400.0 海里,航程网格,6.622493508805978,6.62249,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 10400.0 海里,航程网格,4.244825654150087,4.24483,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 10400.0 海里,航程网格,7.765486818567427,7.76549,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 10400.0 海里,航程网格,618.1936113564008,618.19,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第37行,ballast 10400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 11200.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 11200.0 海里,航程网格,11200.0,"11,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 11200.0 海里,航程网格,2.3711292033809017,2.37113,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 11200.0 海里,航程网格,11092.614654558745,"11,092.61",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 11200.0 海里,航程网格,12011.079759673155,"12,011.08",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 11200.0 海里,航程网格,6.595530633930555,6.59553,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 11200.0 海里,航程网格,4.224401430549654,4.22440,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 11200.0 海里,航程网格,7.8122997588689636,7.81230,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 11200.0 海里,航程网格,551.2623173265501,551.26,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第38行,ballast 11200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 12000.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 12000.0 海里,航程网格,12000.0,"12,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 12000.0 海里,航程网格,2.364517562153795,2.36452,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 12000.0 海里,航程网格,11071.66500897026,"11,071.67",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 12000.0 海里,航程网格,11910.389857325425,"11,910.39",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 12000.0 海里,航程网格,6.568511883729367,6.56851,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 12000.0 海里,航程网格,4.203994321575572,4.20399,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 12000.0 海里,航程网格,7.8586161196033695,7.85862,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 12000.0 海里,航程网格,484.3310232966993,484.33,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第39行,ballast 12000.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 12800.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 12800.0 海里,航程网格,12800.0,"12,800.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 12800.0 海里,航程网格,2.357829118163143,2.35783,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 12800.0 海里,航程网格,11050.715363381774,"11,050.72",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 12800.0 海里,航程网格,11809.699954977705,"11,809.70",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 12800.0 海里,航程网格,6.541435257325432,6.54144,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 12800.0 海里,航程网格,4.183606139162288,4.18361,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 12800.0 海里,航程网格,7.904450041929512,7.90445,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 12800.0 海里,航程网格,417.39972926684857,417.40,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第40行,ballast 12800.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 13600.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 13600.0 海里,航程网格,13600.0,"13,600.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 13600.0 海里,航程网格,2.351030279937693,2.35103,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 13600.0 海里,航程网格,11029.765717793289,"11,029.77",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 13600.0 海里,航程网格,11709.010052629963,"11,709.01",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 13600.0 海里,航程网格,6.51428336628245,6.51428,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 13600.0 海里,航程网格,4.163253086344758,4.16325,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 13600.0 海里,航程网格,7.950145016295207,7.95015,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 13600.0 海里,航程网格,350.46843523699783,350.47,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第41行,ballast 13600.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 14400.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 14400.0 海里,航程网格,14400.0,"14,400.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 14400.0 海里,航程网格,2.3440813887705465,2.34408,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 14400.0 海里,航程网格,11008.816072204805,"11,008.82",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 14400.0 海里,航程网格,11608.320150282228,"11,608.32",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 14400.0 海里,航程网格,6.487035625124554,6.48704,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 14400.0 海里,航程网格,4.142954236354006,4.14295,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 14400.0 海里,航程网格,7.995837300665482,7.99584,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 14400.0 海里,航程网格,283.537141207147,283.54,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第42行,ballast 14400.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 15200.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 15200.0 海里,航程网格,15200.0,"15,200.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 15200.0 海里,航程网格,2.3372090090741118,2.33721,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 15200.0 海里,航程网格,10987.86642661632,"10,987.87",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 15200.0 海里,航程网格,11507.630247934501,"11,507.63",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 15200.0 海里,航程网格,6.459809377771143,6.45981,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 15200.0 海里,航程网格,4.122600368697031,4.12260,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 15200.0 海里,航程网格,8.041797421945063,8.04180,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 15200.0 海里,航程网格,216.60584717729637,216.61,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第43行,ballast 15200.0 海里,原值,V007,主案,HFO_t,调水网格
+航次,ballast 16000.0 海里,航程网格,ballast,ballast,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,case,调水网格
+已航,ballast 16000.0 海里,航程网格,16000.0,"16,000.0",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,nm,调水网格
+艉倾,ballast 16000.0 海里,航程网格,2.3300464751236336,2.33005,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,trim,调水网格
+压载水,ballast 16000.0 海里,航程网格,10966.916781027834,"10,966.92",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,ballast_t,调水网格
+在船 DWT,ballast 16000.0 海里,航程网格,11406.940345586778,"11,406.94",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,DWT_t,调水网格
+艉吃水,ballast 16000.0 海里,航程网格,6.432414609709941,6.43241,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,AP,调水网格
+艏吃水,ballast 16000.0 海里,航程网格,4.102368134586307,4.10237,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,FP,调水网格
+修正 GM,ballast 16000.0 海里,航程网格,8.089840179248078,8.08984,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,GM,调水网格
+重油,ballast 16000.0 海里,航程网格,149.6745531474455,149.67,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,CSV 第44行,ballast 16000.0 海里,原值,V007,主案,HFO_t,调水网格
+不补水转艏倾里程,loaded_no_adjust,相邻点插值,4052.608959035815,"4,052.6",海里,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_航程浮态与调载对照.csv,08 航程浮态与调载对照,loaded_no_adjust,4000 与 4800 海里间线性插值,V007,同船对照,,调水网格

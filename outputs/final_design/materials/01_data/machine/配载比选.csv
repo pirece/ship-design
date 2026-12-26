@@ -1,0 +1,67 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+方案,原配货出港,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,plan,配载比选
+时点,原配货出港,08D 同法复核,出港,出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,point,配载比选
+货物,原配货出港,08D 同法复核,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,cargo,配载比选
+艏水,原配货出港,08D 同法复核,0,0.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,原配货出港,08D 同法复核,0,0.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,原配货出港,08D 同法复核,33499.99999999999,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,DWT,配载比选
+艉吃水,原配货出港,08D 同法复核,10.385903723699302,10.3859,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,AP,配载比选
+艏吃水,原配货出港,08D 同法复核,10.042570417769758,10.0426,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,FP,配载比选
+艉倾,原配货出港,08D 同法复核,0.3433333059295428,0.34333,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,trim,配载比选
+FR220,原配货出港,08D 同法复核,-251.9563461264564,-251.96,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,原配货出港,08D 同法复核,0.24769210132317393,0.24769,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第2行,原配货出港,原值,V007,同船对照,trim_moved,配载比选
+方案,原配货抵港,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,plan,配载比选
+时点,原配货抵港,08D 同法复核,抵港,抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,point,配载比选
+货物,原配货抵港,08D 同法复核,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,cargo,配载比选
+艏水,原配货抵港,08D 同法复核,0,0.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,原配货抵港,08D 同法复核,1530,"1,530.0",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,原配货抵港,08D 同法复核,33435.19486481511,"33,435.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,DWT,配载比选
+艉吃水,原配货抵港,08D 同法复核,10.27982811300325,10.2798,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,AP,配载比选
+艏吃水,原配货抵港,08D 同法复核,10.124955844300557,10.1250,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,FP,配载比选
+艉倾,原配货抵港,08D 同法复核,0.1548722687026921,0.15487,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,trim,配载比选
+FR220,原配货抵港,08D 同法复核,-251.9563461567813,-251.96,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,原配货抵港,08D 同法复核,0.0593324963046634,0.05933,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第3行,原配货抵港,原值,V007,同船对照,trim_moved,配载比选
+方案,艏水220出港,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,plan,配载比选
+时点,艏水220出港,08D 同法复核,出港,出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,point,配载比选
+货物,艏水220出港,08D 同法复核,31245.17130025617,"31,245.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,cargo,配载比选
+艏水,艏水220出港,08D 同法复核,220,220.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,艏水220出港,08D 同法复核,0,0.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,艏水220出港,08D 同法复核,33499.99999999999,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,DWT,配载比选
+艉吃水,艏水220出港,08D 同法复核,10.381050972793545,10.3811,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,AP,配载比选
+艏吃水,艏水220出港,08D 同法复核,10.047660717421735,10.0477,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,FP,配载比选
+艉倾,艏水220出港,08D 同法复核,0.33339025537180994,0.33339,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,trim,配载比选
+FR220,艏水220出港,08D 同法复核,-407.4165732161555,-407.42,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,艏水220出港,08D 同法复核,0.23776861738248964,0.23777,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第4行,艏水220出港,原值,V007,同船对照,trim_moved,配载比选
+方案,艏水220抵港,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,plan,配载比选
+时点,艏水220抵港,08D 同法复核,抵港,抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,point,配载比选
+货物,艏水220抵港,08D 同法复核,31245.17130025617,"31,245.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,cargo,配载比选
+艏水,艏水220抵港,08D 同法复核,220,220.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,艏水220抵港,08D 同法复核,1530,"1,530.0",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,艏水220抵港,08D 同法复核,33435.19486481511,"33,435.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,DWT,配载比选
+艉吃水,艏水220抵港,08D 同法复核,10.274998712700578,10.2750,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,AP,配载比选
+艏吃水,艏水220抵港,08D 同法复核,10.130014530063152,10.1300,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,FP,配载比选
+艉倾,艏水220抵港,08D 同法复核,0.14498418263742555,0.14498,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,trim,配载比选
+FR220,艏水220抵港,08D 同法复核,-407.7930137658481,-407.79,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,艏水220抵港,08D 同法复核,0.049463758754273474,0.04946,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第5行,艏水220抵港,原值,V007,同船对照,trim_moved,配载比选
+方案,艏水680出港,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,plan,配载比选
+时点,艏水680出港,08D 同法复核,出港,出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,point,配载比选
+货物,艏水680出港,08D 同法复核,30785.17130025617,"30,785.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,cargo,配载比选
+艏水,艏水680出港,08D 同法复核,680,680.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,艏水680出港,08D 同法复核,0,0.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,艏水680出港,08D 同法复核,33499.99999999999,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,DWT,配载比选
+艉吃水,艏水680出港,08D 同法复核,10.43573876324829,10.4357,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,AP,配载比选
+艏吃水,艏水680出港,08D 同法复核,9.990275842273627,9.9903,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,FP,配载比选
+艉倾,艏水680出港,08D 同法复核,0.44546292097466106,0.44546,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,trim,配载比选
+FR220,艏水680出港,08D 同法复核,-643.1030650693875,-643.10,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,艏水680出港,08D 同法复核,0.34992259001177767,0.34992,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第6行,艏水680出港,原值,V007,同船对照,trim_moved,配载比选
+方案,艏水680抵港,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,plan,配载比选
+时点,艏水680抵港,08D 同法复核,抵港,抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,point,配载比选
+货物,艏水680抵港,08D 同法复核,30785.17130025617,"30,785.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,cargo,配载比选
+艏水,艏水680抵港,08D 同法复核,680,680.0,t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,FPT,配载比选
+第五对边舱,艏水680抵港,08D 同法复核,1530,"1,530.0",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,WBT5,配载比选
+在船 DWT,艏水680抵港,08D 同法复核,33435.19486481511,"33,435.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,DWT,配载比选
+艉吃水,艏水680抵港,08D 同法复核,10.32971302185313,10.3297,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,AP,配载比选
+艏吃水,艏水680抵港,08D 同法复核,10.072681629822906,10.0727,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,FP,配载比选
+艉倾,艏水680抵港,08D 同法复核,0.2570313920302243,0.25703,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,trim,配载比选
+FR220,艏水680抵港,08D 同法复核,-643.103065054118,-643.10,kN,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,Q220,配载比选
+锚链移矩艉倾,艏水680抵港,08D 同法复核,0.1615942142173872,0.16159,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载六个端点.csv,CSV 第7行,艏水680抵港,原值,V007,同船对照,trim_moved,配载比选

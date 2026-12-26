@@ -1,0 +1,199 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+状态,高风筒满载出港 1,原表,高风筒满载出港,高风筒满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载出港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载出港 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载出港 1,原表,38.57677246243037,38.5768,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载出港 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载出港 1,原表,40.77900275695966,40.7790,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载出港 1,原表,3.47765577127738,3.4777,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载出港 1,原表,0.22138665545157674,0.22139,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载出港 -1,原表,高风筒满载出港,高风筒满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载出港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载出港 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载出港 -1,原表,38.576769172839015,38.5768,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载出港 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载出港 -1,原表,40.77900435137326,40.7790,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载出港 -1,原表,3.47765577127738,3.4777,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载出港 -1,原表,0.2211260721998972,0.22113,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载抵港 1,原表,高风筒满载抵港,高风筒满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载抵港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载抵港 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载抵港 1,原表,38.99465343218148,38.9947,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载抵港 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载抵港 1,原表,40.70302195009375,40.7030,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载抵港 1,原表,3.8479618608613384,3.8480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载抵港 1,原表,0.2655290748052726,0.26553,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载抵港 -1,原表,高风筒满载抵港,高风筒满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载抵港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载抵港 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载抵港 -1,原表,38.99464904697442,38.9946,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载抵港 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载抵港 -1,原表,40.70302381132473,40.7030,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载抵港 -1,原表,3.8479618608613384,3.8480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载抵港 -1,原表,0.2653411896325964,0.26534,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载出港 1,原表,高风筒压载出港,高风筒压载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载出港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载出港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载出港 1,原表,60.69236594289868,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载出港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载出港 1,原表,60.69236594289868,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载出港 1,原表,7.148038759783639,7.1480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载出港 1,原表,0.6948037925688816,0.69480,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载出港 -1,原表,高风筒压载出港,高风筒压载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载出港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载出港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载出港 -1,原表,60.69237592605465,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载出港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载出港 -1,原表,60.69237592605465,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载出港 -1,原表,7.148038759783639,7.1480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载出港 -1,原表,0.6942290293166731,0.69423,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载抵港 1,原表,高风筒压载抵港,高风筒压载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载抵港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载抵港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载抵港 1,原表,63.44861358603047,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载抵港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载抵港 1,原表,63.44861358603047,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载抵港 1,原表,8.081288810988484,8.0813,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载抵港 1,原表,0.7370279352791298,0.73703,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载抵港 -1,原表,高风筒压载抵港,高风筒压载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载抵港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载抵港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载抵港 -1,原表,63.44862017095887,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载抵港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载抵港 -1,原表,63.44862017095887,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载抵港 -1,原表,8.081288810988484,8.0813,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载抵港 -1,原表,0.7365928006378547,0.73659,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载初期 1,原表,高风筒满载初期,高风筒满载初期,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载初期 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载初期 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载初期 1,原表,38.60779238668781,38.6078,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载初期 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载初期 1,原表,40.77150661813886,40.7715,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载初期 1,原表,3.4383895797650883,3.4384,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载初期 1,原表,0.21888033551123845,0.21888,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载初期 -1,原表,高风筒满载初期,高风筒满载初期,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载初期 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载初期 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载初期 -1,原表,38.60778891294362,38.6078,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载初期 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载初期 -1,原表,40.771508273610394,40.7715,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载初期 -1,原表,3.4383895797650883,3.4384,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载初期 -1,原表,0.2186229151665672,0.21862,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载补水过渡 1,原表,高风筒满载补水过渡,高风筒满载补水过渡,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载补水过渡 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载补水过渡 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载补水过渡 1,原表,38.84700208670475,38.8470,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载补水过渡 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载补水过渡 1,原表,40.71789185474525,40.7179,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载补水过渡 1,原表,3.5502969920410132,3.5503,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载补水过渡 1,原表,0.23485880810562362,0.23486,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载补水过渡 -1,原表,高风筒满载补水过渡,高风筒满载补水过渡,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载补水过渡 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载补水过渡 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载补水过渡 -1,原表,38.84699756145439,38.8470,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载补水过渡 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载补水过渡 -1,原表,40.717893839611506,40.7179,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载补水过渡 -1,原表,3.5502969920410132,3.5503,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载补水过渡 -1,原表,0.23463132496130212,0.23463,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,area_30_limit,常开风筒
+桨型,MCR_dep_53400 网格 136,原表,MCR_dep_53400,MCR_dep_53400,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,design,两桨净空
+网格,MCR_dep_53400 网格 136,原表,136,136,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,grid,两桨净空
+直径,MCR_dep_53400 网格 136,原表,5.34,5.3400,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,D,两桨净空
+转舵包络下界,MCR_dep_53400 网格 136,原表,1.309938365922492,1.309938,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,a,两桨净空
+桨壳径向,MCR_dep_53400 网格 136,原表,1.1855744343924157,1.185574,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,c_radial,两桨净空
+距基线,MCR_dep_53400 网格 136,原表,0.48760000000000003,0.4876,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第3行,MCR_dep_53400 网格 136,原值,V007,改型备选,BL,两桨净空
+桨型,MCR_dep_53400 网格 192,原表,MCR_dep_53400,MCR_dep_53400,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,design,两桨净空
+网格,MCR_dep_53400 网格 192,原表,192,192,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,grid,两桨净空
+直径,MCR_dep_53400 网格 192,原表,5.34,5.3400,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,D,两桨净空
+转舵包络下界,MCR_dep_53400 网格 192,原表,1.309938365922492,1.309938,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,a,两桨净空
+桨壳径向,MCR_dep_53400 网格 192,原表,1.1856084250739118,1.185608,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,c_radial,两桨净空
+距基线,MCR_dep_53400 网格 192,原表,0.48760000000000003,0.4876,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第5行,MCR_dep_53400 网格 192,原值,V007,改型备选,BL,两桨净空
+桨型,MCR_dep_53400 网格 256,原表,MCR_dep_53400,MCR_dep_53400,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,design,两桨净空
+网格,MCR_dep_53400 网格 256,原表,256,256,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,grid,两桨净空
+直径,MCR_dep_53400 网格 256,原表,5.34,5.3400,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,D,两桨净空
+转舵包络下界,MCR_dep_53400 网格 256,原表,1.309938365922492,1.309938,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,a,两桨净空
+桨壳径向,MCR_dep_53400 网格 256,原表,1.1857552600119727,1.185755,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,c_radial,两桨净空
+距基线,MCR_dep_53400 网格 256,原表,0.48760000000000003,0.4876,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09B_两桨净空对照.csv,CSV 第7行,MCR_dep_53400 网格 256,原值,V007,改型备选,BL,两桨净空
+额定功率,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,4355.907701239539,"4,355.91",kW,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,power,能效方案
+阻力倍率,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,1.0,1.00,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,resistance_factor,能效方案
+主机排放倍率,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,1.0,1.00,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,main_CO2_factor,能效方案
+出港服务航速,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,12.194456099765375,12.1945,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,Vservice,能效方案
+参考航速,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,11.56383161409758,11.5638,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,Vref,能效方案
+EEDI,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,4.674465128980286,4.67447,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,EEDI,能效方案
+最低功率初筛,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原表,False,False,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第6行,功率 4355.907701239539，阻力系数 1.0，排放系数 1.0,原值,V007,改型备选,meets_line,能效方案
+额定功率,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,6119.579827193138,"6,119.58",kW,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,power,能效方案
+阻力倍率,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,0.9,0.90,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,resistance_factor,能效方案
+主机排放倍率,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,1.0,1.00,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,main_CO2_factor,能效方案
+出港服务航速,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,14.000000003026798,14.0000,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,Vservice,能效方案
+参考航速,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,13.355619347887114,13.3556,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,Vref,能效方案
+EEDI,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,5.686075033980701,5.68608,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,EEDI,能效方案
+最低功率初筛,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原表,True,True,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第10行,功率 6119.579827193138，阻力系数 0.9，排放系数 1.0,原值,V007,改型备选,meets_line,能效方案
+额定功率,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,6119.579827193138,"6,119.58",kW,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,power,能效方案
+阻力倍率,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,0.9,0.90,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,resistance_factor,能效方案
+主机排放倍率,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,0.75,0.75,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,main_CO2_factor,能效方案
+出港服务航速,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,14.000000003026798,14.0000,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,Vservice,能效方案
+参考航速,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,13.355619347887114,13.3556,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,Vref,能效方案
+EEDI,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,4.385145631676988,4.38515,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,EEDI,能效方案
+最低功率初筛,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原表,True,True,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效与航速取舍.csv,CSV 第11行,功率 6119.579827193138，阻力系数 0.9，排放系数 0.75,原值,V007,改型备选,meets_line,能效方案
+罐径,8.0 m、12.0 mm,原表,8.0,8.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.0 m、12.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.0 m、12.0 mm,原表,29.52406331342401,29.52,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.0 m、12.0 mm,原表,12.0,12,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.0 m、12.0 mm,原表,139.7966891933081,139.80,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.0 m、12.0 mm,原表,141.7966891933081,141.80,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.0 m、12.0 mm,原表,42.89331080669422,42.89,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第2行,8.0 m、12.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,8.0 m、16.0 mm,原表,8.0,8.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.0 m、16.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.0 m、16.0 mm,原表,29.52406331342401,29.52,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.0 m、16.0 mm,原表,16.0,16,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.0 m、16.0 mm,原表,186.3955855910775,186.40,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.0 m、16.0 mm,原表,188.3955855910775,188.40,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.0 m、16.0 mm,原表,-3.705585591075163,-3.71,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第3行,8.0 m、16.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,8.0 m、20.0 mm,原表,8.0,8.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.0 m、20.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.0 m、20.0 mm,原表,29.52406331342401,29.52,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.0 m、20.0 mm,原表,20.0,20,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.0 m、20.0 mm,原表,232.99448198884684,232.99,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.0 m、20.0 mm,原表,234.99448198884684,234.99,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.0 m、20.0 mm,原表,-50.304481988844515,-50.30,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第4行,8.0 m、20.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,8.5 m、12.0 mm,原表,8.5,8.50,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.5 m、12.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.5 m、12.0 mm,原表,26.623968425270633,26.62,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.5 m、12.0 mm,原表,12.0,12,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.5 m、12.0 mm,原表,133.94376011183888,133.94,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.5 m、12.0 mm,原表,135.94376011183888,135.94,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.5 m、12.0 mm,原表,48.746239888163444,48.75,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第5行,8.5 m、12.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,8.5 m、16.0 mm,原表,8.5,8.50,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.5 m、16.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.5 m、16.0 mm,原表,26.623968425270633,26.62,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.5 m、16.0 mm,原表,16.0,16,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.5 m、16.0 mm,原表,178.5916801491185,178.59,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.5 m、16.0 mm,原表,180.5916801491185,180.59,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.5 m、16.0 mm,原表,4.098319850883826,4.10,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第6行,8.5 m、16.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,8.5 m、20.0 mm,原表,8.5,8.50,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,8.5 m、20.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,8.5 m、20.0 mm,原表,26.623968425270633,26.62,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,8.5 m、20.0 mm,原表,20.0,20,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,8.5 m、20.0 mm,原表,223.23960018639812,223.24,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,8.5 m、20.0 mm,原表,225.23960018639812,225.24,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,8.5 m、20.0 mm,原表,-40.54960018639579,-40.55,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第7行,8.5 m、20.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,9.0 m、12.0 mm,原表,9.0,9.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,9.0 m、12.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,9.0 m、12.0 mm,原表,24.220659078919383,24.22,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,9.0 m、12.0 mm,原表,12.0,12,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,9.0 m、12.0 mm,原表,129.02065351028054,129.02,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,9.0 m、12.0 mm,原表,131.02065351028054,131.02,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,9.0 m、12.0 mm,原表,53.66934648972179,53.67,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第8行,9.0 m、12.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,9.0 m、16.0 mm,原表,9.0,9.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,9.0 m、16.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,9.0 m、16.0 mm,原表,24.220659078919383,24.22,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,9.0 m、16.0 mm,原表,16.0,16,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,9.0 m、16.0 mm,原表,172.0275380137074,172.03,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,9.0 m、16.0 mm,原表,174.0275380137074,174.03,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,9.0 m、16.0 mm,原表,10.662461986294915,10.66,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第9行,9.0 m、16.0 mm,原值,V007,改型备选,available_t,燃气罐试算
+罐径,9.0 m、20.0 mm,原表,9.0,9.00,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,dia,燃气罐试算
+舱口单侧余宽,9.0 m、20.0 mm,原表,4.341700337080379,4.342,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,B_strip,燃气罐试算
+总长,9.0 m、20.0 mm,原表,24.220659078919383,24.22,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,overall,燃气罐试算
+假定厚度,9.0 m、20.0 mm,原表,20.0,20,mm,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,mm,燃气罐试算
+裸罐质量,9.0 m、20.0 mm,原表,215.03442251713426,215.03,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,bare_t,燃气罐试算
+增加重量,9.0 m、20.0 mm,原表,217.03442251713426,217.03,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,added_t,燃气罐试算
+余量,9.0 m、20.0 mm,原表,-32.34442251713193,-32.34,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_低温罐几何敏感性.csv,CSV 第10行,9.0 m、20.0 mm,原值,V007,改型备选,available_t,燃气罐试算

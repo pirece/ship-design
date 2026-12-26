@@ -1,0 +1,5 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+重油折算里程,出港CSR,固定出港状态,16077.852306766907,"16,077.85",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_续航与燃油边界.csv,CSV 第3行,mode=出港CSR,原装油量扣不可用量，以海耗及 10% 留存折算,V007,主案,loaded_hfo_range_nm,航程比较
+重油折算里程,出港阻力增加10%,固定出港状态,15540.896956708364,"15,540.90",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_续航与燃油边界.csv,CSV 第6行,mode=出港阻力增加10%,原装油量扣不可用量，以海耗及 10% 留存折算,V007,同船对照,loaded_hfo_range_nm,航程比较
+增供积分航程,增阻 10% 调整供给,沿程积分,16081.798381909563,"16,081.80",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_增阻10%配载备选航程.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_增阻10%配载备选供给预算.csv,航程 CSV 第2至22行，预算第2行,phase 由 0 至 1,R10_kn 对 phase 梯形积分×16000/13.45,V007,同船对照,R10_kn,航程比较
+减货,增阻 10% 调整供给,配载比较,59.17775553658066,59.18,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_增阻10%配载备选载荷清单.csv|outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,原案 CH3 和备选出港 CH3,状态=增阻备选出港,原配货减新增供给案配货,V007,同船对照,,航程比较

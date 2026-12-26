@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="460.8pt" viewBox="0 0 820.8 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 820.8 460.8 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.8032 167.525184 
+L 796.9968 167.525184 
+L 796.9968 106.727451 
+L 23.8032 106.727451 
+z
+" clip-path="url(#p842d0cb365)" style="fill: #e9f2f7; stroke: #e9f2f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 23.8032 170.168563 
+L 796.9968 170.168563 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke: #cfdbe4; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 609.626296 364.456971 
+L 609.626296 105.405761 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ae1732; stroke-width: 1.8"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 609.626296 137.126317 
+L 728.494688 137.126317 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke: #123d63; stroke-width: 2.1"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 609.626296 203.21081 
+L 609.626296 203.21081 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke: #b66938; stroke-width: 2.1"/>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 609.626296 269.295302 
+L 676.501857 269.295302 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke: #117fa3; stroke-width: 2.1"/>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 609.626296 335.379794 
+L 590.499948 335.379794 
+" clip-path="url(#p842d0cb365)" style="fill: none; stroke: #644479; stroke-width: 2.1"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #4d6579; font: 700 13.4px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="31.535136" y="85.966423" transform="rotate(-0 31.535136 85.966423)">方案</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #4d6579; font: 700 13.4px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="333.08064" y="85.966423" transform="rotate(-0 333.08064 85.966423)">额定功率（kW）</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #4d6579; font: 700 13.4px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="479.987424" y="85.966423" transform="rotate(-0 479.987424 85.966423)">满出航速（kn）</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #4d6579; font: 700 13.4px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="681.01776" y="85.966423" transform="rotate(-0 681.01776 85.966423)">EEDI</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #123d63; font: 700 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="31.535136" y="141.036864" transform="rotate(-0 31.535136 141.036864)">现有配置</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #123d63; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="333.08064" y="141.257176" transform="rotate(-0 333.08064 141.257176)">6,950</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #123d63; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="479.987424" y="141.257176" transform="rotate(-0 479.987424 141.257176)">13.968</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_3">
+     <path d="M 739.808592 144.850895 
+L 788.219498 144.850895 
+L 788.219498 129.401739 
+L 739.808592 129.401739 
+z
+" style="fill: #e9f2f7"/>
+    </g>
+    <text style="fill: #123d63; font: 700 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="740.092592" y="141.036864" transform="rotate(-0 740.092592 141.036864)">6.4726</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #4d6579; font: 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="31.535136" y="207.121356" transform="rotate(-0 31.535136 207.121356)">仅降额定功率</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="333.08064" y="207.341669" transform="rotate(-0 333.08064 207.341669)">4,356</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="479.987424" y="207.341669" transform="rotate(-0 479.987424 207.341669)">12.194</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_4">
+     <path d="M 620.9402 210.935388 
+L 669.351107 210.935388 
+L 669.351107 195.486231 
+L 620.9402 195.486231 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #b66938; font: 700 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="621.2242" y="207.121356" transform="rotate(-0 621.2242 207.121356)">4.6745</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #4d6579; font: 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="31.535136" y="273.205849" transform="rotate(-0 31.535136 273.205849)">减阻 10% 并降功率</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="333.08064" y="273.426161" transform="rotate(-0 333.08064 273.426161)">6,120</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="479.987424" y="273.426161" transform="rotate(-0 479.987424 273.426161)">14.000</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_5">
+     <path d="M 687.815761 277.01988 
+L 736.226668 277.01988 
+L 736.226668 261.570724 
+L 687.815761 261.570724 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #117fa3; font: 700 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="688.099761" y="273.205849" transform="rotate(-0 688.099761 273.205849)">5.6861</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #4d6579; font: 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="31.535136" y="339.290341" transform="rotate(-0 31.535136 339.290341)">再降主机单位功排放 25%</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="333.08064" y="339.510654" transform="rotate(-0 333.08064 339.510654)">6,120</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #4d6579; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="479.987424" y="339.510654" transform="rotate(-0 479.987424 339.510654)">14.000</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_6">
+     <path d="M 530.775138 343.104373 
+L 579.186044 343.104373 
+L 579.186044 327.655216 
+L 530.775138 327.655216 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #644479; font: 700 14.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="578.902044" y="339.290341" transform="rotate(-0 578.902044 339.290341)">4.3851</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mf50d321f3c" d="M 0 4.527693 
+C 1.200758 4.527693 2.352498 4.050626 3.201562 3.201562 
+C 4.050626 2.352498 4.527693 1.200758 4.527693 0 
+C 4.527693 -1.200758 4.050626 -2.352498 3.201562 -3.201562 
+C 2.352498 -4.050626 1.200758 -4.527693 0 -4.527693 
+C -1.200758 -4.527693 -2.352498 -4.050626 -3.201562 -3.201562 
+C -4.050626 -2.352498 -4.527693 -1.200758 -4.527693 0 
+C -4.527693 1.200758 -4.050626 2.352498 -3.201562 3.201562 
+C -2.352498 4.050626 -1.200758 4.527693 0 4.527693 
+z
+" style="stroke: #123d63"/>
+    </defs>
+    <g clip-path="url(#p842d0cb365)">
+     <use xlink:href="#mf50d321f3c" x="728.494688" y="137.126317" style="fill: #123d63; stroke: #123d63"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m9b1fa808f6" d="M -4.527693 4.527693 
+L 4.527693 4.527693 
+L 4.527693 -4.527693 
+L -4.527693 -4.527693 
+z
+" style="stroke: #b66938"/>
+    </defs>
+    <g clip-path="url(#p842d0cb365)">
+     <use xlink:href="#m9b1fa808f6" x="609.626296" y="203.21081" style="fill: #b66938; stroke: #b66938"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="md1c1176438" d="M 0 -4.527693 
+L -4.527693 4.527693 
+L 4.527693 4.527693 
+z
+" style="stroke: #117fa3"/>
+    </defs>
+    <g clip-path="url(#p842d0cb365)">
+     <use xlink:href="#md1c1176438" x="676.501857" y="269.295302" style="fill: #117fa3; stroke: #117fa3"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m6f87bb5af3" d="M 0 6.403124 
+L 6.403124 0 
+L 0 -6.403124 
+L -6.403124 0 
+z
+" style="stroke: #644479"/>
+    </defs>
+    <g clip-path="url(#p842d0cb365)">
+     <use xlink:href="#m6f87bb5af3" x="590.499948" y="335.379794" style="fill: #644479; stroke: #644479"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="444.794225" transform="rotate(-0 410.4 444.794225)">比较值 4.6745 g CO₂/(t·n mile)　·　主案参考航速 13.3249 kn（75% MCR）</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #4d6579; font: 12.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="32.0112" y="408.2688" transform="rotate(-0 32.0112 408.2688)">后三行为假设情景。仅降功率方案低于推进功率初筛值。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p842d0cb365">
+   <rect x="23.8032" y="67.7376" width="773.1936" height="305.9712"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,65 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+状态,满载出港 减 0 t,原表,满载出港,满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载出港 减 0 t,原表,0,0,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载出港 减 0 t,原表,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载出港 减 0 t,原表,33500.0,"33,500.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载出港 减 0 t,原表,10.385794287589691,10.3858,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载出港 减 0 t,原表,10.043733508777036,10.0437,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载出港 减 0 t,原表,0.3420607788126556,0.3421,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载出港 减 0 t,原表,-0.1694847369322119,-0.1695,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第2行,满载出港 减 0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载抵港 减 0 t,原表,满载抵港,满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载抵港 减 0 t,原表,0,0,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载抵港 减 0 t,原表,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载抵港 减 0 t,原表,33435.19486481511,"33,435.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载抵港 减 0 t,原表,10.279924466331167,10.2799,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载抵港 减 0 t,原表,10.125900197588539,10.1259,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载抵港 减 0 t,原表,0.15402426874262884,0.1540,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载抵港 减 0 t,原表,-0.15800012537253139,-0.1580,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第3行,满载抵港 减 0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载出港 减 800.0 t,原表,满载出港,满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载出港 减 800.0 t,原表,800.0,800,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载出港 减 800.0 t,原表,30665.17130025617,"30,665.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载出港 减 800.0 t,原表,32700.0,"32,700.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载出港 减 800.0 t,原表,10.254514104717174,10.2545,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载出港 减 800.0 t,原表,9.825491276261857,9.8255,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载出港 减 800.0 t,原表,0.4290228284553154,0.4290,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载出港 减 800.0 t,原表,0.005446177855649381,0.0054,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第4行,满载出港 减 800.0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载抵港 减 800.0 t,原表,满载抵港,满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载抵港 减 800.0 t,原表,800.0,800,t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载抵港 减 800.0 t,原表,30665.17130025617,"30,665.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载抵港 减 800.0 t,原表,32635.19486481511,"32,635.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载抵港 减 800.0 t,原表,10.148200508708783,10.1482,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载抵港 减 800.0 t,原表,9.908041173710945,9.9080,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载抵港 减 800.0 t,原表,0.24015933499783657,0.2402,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载抵港 减 800.0 t,原表,0.016959458607169964,0.0170,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第5行,满载抵港 减 800.0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载出港 减 1050.0 t,原表,满载出港,满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载出港 减 1050.0 t,原表,1050.0,"1,050",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载出港 减 1050.0 t,原表,30415.17130025617,"30,415.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载出港 减 1050.0 t,原表,32450.0,"32,450.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载出港 减 1050.0 t,原表,10.21344626086821,10.2134,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载出港 减 1050.0 t,原表,9.757240976831515,9.7572,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载出港 减 1050.0 t,原表,0.45620528403669536,0.4562,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载出港 减 1050.0 t,原表,0.06015829626183944,0.0602,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第6行,满载出港 减 1050.0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载抵港 减 1050.0 t,原表,满载抵港,满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载抵港 减 1050.0 t,原表,1050.0,"1,050",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载抵港 减 1050.0 t,原表,30415.17130025617,"30,415.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载抵港 减 1050.0 t,原表,32385.19486481511,"32,385.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载抵港 减 1050.0 t,原表,10.106988910029052,10.1070,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载抵港 减 1050.0 t,原表,9.83991178360004,9.8399,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载抵港 减 1050.0 t,原表,0.26707712642901155,0.2671,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载抵港 减 1050.0 t,原表,0.07168248327494453,0.0717,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第7行,满载抵港 减 1050.0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载出港 减 1250.0 t,原表,满载出港,满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载出港 减 1250.0 t,原表,1250.0,"1,250",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载出港 减 1250.0 t,原表,30215.17130025617,"30,215.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载出港 减 1250.0 t,原表,32250.0,"32,250.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载出港 减 1250.0 t,原表,10.180575527493964,10.1806,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载出港 减 1250.0 t,原表,9.702625721033296,9.7026,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载出港 减 1250.0 t,原表,0.4779498064606663,0.4779,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载出港 减 1250.0 t,原表,0.10394372544714692,0.1039,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第8行,满载出港 减 1250.0 t,原值,V007,同船对照,winter_margin,冬减主册
+状态,满载抵港 减 1250.0 t,原表,满载抵港,满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,stage,冬减主册
+减货,满载抵港 减 1250.0 t,原表,1250.0,"1,250",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,remove,冬减主册
+货物,满载抵港 减 1250.0 t,原表,30215.17130025617,"30,215.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,cargo,冬减主册
+在船 DWT,满载抵港 减 1250.0 t,原表,32185.19486481511,"32,185.19",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,DWT,冬减主册
+艉吃水,满载抵港 减 1250.0 t,原表,10.074001355718792,10.0740,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,AP,冬减主册
+艏吃水,满载抵港 减 1250.0 t,原表,9.785393671462899,9.7854,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,FP,冬减主册
+艉倾,满载抵港 减 1250.0 t,原表,0.28860768425589417,0.2886,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,trim,冬减主册
+冬季余量,满载抵港 减 1250.0 t,原表,0.11547733354420053,0.1155,m,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_冬季减载与浮态校核.csv,CSV 第9行,满载抵港 减 1250.0 t,原值,V007,同船对照,winter_margin,冬减主册

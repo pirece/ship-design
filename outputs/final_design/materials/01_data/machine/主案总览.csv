@@ -1,0 +1,20 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+出港载重量,含货物与其他载荷,引用原值或复算结果,33500.0,"33,500",t,outputs/stage3/01_十项课程主件/06_静水力计算书_V007.docx,表 1,原配货,船型参数!C8,V007,主案,,主案总览
+出港其他载荷,油水、滑油、残液、人员及物料,引用原值或复算结果,2034.8286997438292,"2,034.83",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四工况重量矩与自由液面.csv,CSV 第2至44行,满载出港,重量矩!L7,V007,主案,,主案总览
+五舱货量,至抵港不改配货,引用原值或复算结果,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,五舱配货!C12,V007,主案,,主案总览
+1 号舱余量,允许部分货物进入围板内,引用原值或复算结果,97.12814065478779,97.13,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,五舱配货!F7,V007,主案,余量,主案总览
+满载排水量,统计空船加出港载重量,引用原值或复算结果,42143.16944468904,"42,143.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_空船分组与重量矩.csv,CSV 第2至32行,原配货,船型参数!C15,V007,主案,,主案总览
+设计正浮吃水,历史静水力表相邻两点插值,引用原值或复算结果,10.218080314062835,10.21808,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_正浮静水力55点及派生量.csv,CSV 第46、47行,原配货,船型参数!C16,V007,主案,,主案总览
+出港艉倾,满载出港自由纵倾,引用原值或复算结果,0.34262703976233705,0.343,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第4行,满载出港，分段参数=128,四况主表!F7,V007,主案,纵倾 m,主案总览
+抵港压载水,WBT5 左右舱沿途同步补水,引用原值或复算结果,1530.0,"1,530",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四工况重量矩与自由液面.csv,CSV 第45至89行,满载抵港,重量矩!M8,V007,主案,,主案总览
+抵港艉倾,满载抵港自由纵倾,引用原值或复算结果,0.15462545180138831,0.155,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_四况浮态及网格收敛.csv,CSV 第7行,满载抵港，分段参数=128,四况主表!F8,V007,主案,纵倾 m,主案总览
+四况最低修正 GM,满载出港。沿程最低值查移液满载,引用原值或复算结果,3.4786394499818547,3.479,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_一般衡准与开口情景.csv,CSV 第2行,满载出港，normal，右,四况主表!G7,V007,主案,GM0,主案总览
+正浮服务航速,清洁静水，90% MCR,引用原值或复算结果,14.003769571660087,14.004,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_服务点与空泡初筛.csv,CSV 第4行,eq at90,推进服务点!I7,V007,主案,speed_kn,主案总览
+出港服务航速,满载出港，90% MCR,引用原值或复算结果,13.967634191503748,13.968,kn,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_服务点与空泡初筛.csv,CSV 第8行,dep at90,推进服务点!I8,V007,主案,speed_kn,主案总览
+原案重油折算航程,按出港服务点持续航行,引用原值或复算结果,16077.852306766907,"16,078",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_续航与燃油边界.csv,CSV 第3行,mode=出港CSR,航程比较!C7,V007,主案,loaded_hfo_range_nm,主案总览
+持续增阻 10%,保持原装油量，航程不足,引用原值或复算结果,15540.896956708364,"15,541",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_续航与燃油边界.csv,CSV 第6行,mode=出港阻力增加10%,航程比较!C8,V007,同船对照,loaded_hfo_range_nm,主案总览
+增供备选航程,减货后增供，沿程积分,引用原值或复算结果,16081.798381909563,"16,082",海里,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_增阻10%配载备选航程.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/09_增阻10%配载备选供给预算.csv,航程 CSV 第2至22行，预算第2行,phase 由 0 至 1,航程比较!C9,V007,同船对照,R10_kn,主案总览
+常规燃油 EEDI,按正浮 75% MCR 参考航速,引用原值或复算结果,6.472557592322716,6.4726,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第16行,attained,能效计算!C21,V007,主案,attained,主案总览
+EEDI 比较值,第三阶段，未计特殊修正,引用原值或复算结果,4.674465128980374,4.6745,g CO₂/(t·n mile),outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_能效计算.csv,能效计算 第13行,required,能效计算!C22,V007,主案,required,主案总览
+建造成本,原桨主案，不含动力改型,引用原值或复算结果,18415.057595743117,"18,415.06",万元,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_成本分项估算.csv,CSV 第2至17行,排除总计,造价估算!G24,V007,主案,,主案总览
+单位造价,按任务载重量折算,引用原值或复算结果,5497.032118132273,"5,497",元/DWT,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_数据与核算依据/01_成本分项估算.csv,CSV 第2至17行,排除总计,造价估算!G25,V007,主案,,主案总览

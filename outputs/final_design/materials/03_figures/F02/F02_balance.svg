@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="313.2pt" viewBox="0 0 820.8 313.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 313.2 
+L 820.8 313.2 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 22.9824 139.78116 
+L 797.8176 139.78116 
+" clip-path="url(#p83662848fe)" style="fill: none; stroke: #cfdbe4; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="133.783834" y="61.209838" transform="rotate(-0 133.783834 61.209838)">空船</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #123d63; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="133.783834" y="101.948357" transform="rotate(-0 133.783834 101.948357)">8,643.17 t</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #4d6579; font: 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="270.154829" y="99.398909" transform="rotate(-0 270.154829 99.398909)">+</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="408.85033" y="61.209838" transform="rotate(-0 408.85033 61.209838)">载重量</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #123d63; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="408.85033" y="101.948357" transform="rotate(-0 408.85033 101.948357)">33,500.00 t</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #4d6579; font: 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="545.221325" y="99.398909" transform="rotate(-0 545.221325 99.398909)">=</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="683.916826" y="61.209838" transform="rotate(-0 683.916826 61.209838)">满载出港排水量</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ae1732; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="683.916826" y="101.948357" transform="rotate(-0 683.916826 101.948357)">42,143.17 t</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="133.783834" y="179.411518" transform="rotate(-0 133.783834 179.411518)">散货</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #123d63; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="133.783834" y="220.150036" transform="rotate(-0 133.783834 220.150036)">31,465.17 t</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #4d6579; font: 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="270.154829" y="217.600588" transform="rotate(-0 270.154829 217.600588)">+</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="408.85033" y="179.411518" transform="rotate(-0 408.85033 179.411518)">其他载荷</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #123d63; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="408.85033" y="220.150036" transform="rotate(-0 408.85033 220.150036)">2,034.83 t</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #4d6579; font: 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="545.221325" y="217.600588" transform="rotate(-0 545.221325 217.600588)">=</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #4d6579; font: 14.3px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="683.916826" y="179.411518" transform="rotate(-0 683.916826 179.411518)">载重量</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ae1732; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="683.916826" y="220.150036" transform="rotate(-0 683.916826 220.150036)">33,500.00 t</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="301.397556" transform="rotate(-0 410.4 301.397556)">空船包含设备及 2% 余量，货物已计入载重量。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p83662848fe">
+   <rect x="22.9824" y="25.056" width="774.8352" height="231.768"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,45 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+x,CR1,原表,52.6924540909318,52.6925,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,x,起重覆盖
+y,CR1,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,y,起重覆盖
+radius,CR1,原表,32.0,32.000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,radius,起重覆盖
+required_rim,CR1,原表,26.02028332417397,26.020,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,required_rim,起重覆盖
+required_hold,CR1,原表,31.579856708750622,31.580,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,required_hold,起重覆盖
+swl,CR1,原表,30.0,30,t,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,swl,起重覆盖
+holds,CR1,原表,"['CH5', 'CH4']","['CH5', 'CH4']",—,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,原值,V007,主案,holds,起重覆盖
+rigid_length,CR1,原表,32.2653064451587,32.2653,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第2行,CR1,原值,V007,主案,rigid_length,起重覆盖
+stowed_proj_m,CR1,原表,32.16037935099646,32.1604,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第2行,CR1,原值,V007,主案,stowed_proj_m,起重覆盖
+抬臂水平幅度,CR1,独立计算,30.319470373911642,30.319,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第2行,CR1,rigid_length×cos(20°),V007,主案,,起重覆盖
+名义余量,CR1,独立计算,0.4201432912493779,0.420,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第2行,CR1,radius−required_hold,V007,主案,,起重覆盖
+x,CR2,原表,81.11085629727704,81.1109,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,x,起重覆盖
+y,CR2,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,y,起重覆盖
+radius,CR2,原表,32.0,32.000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,radius,起重覆盖
+required_rim,CR2,原表,26.020283324173977,26.020,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,required_rim,起重覆盖
+required_hold,CR2,原表,31.579856708750643,31.580,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,required_hold,起重覆盖
+swl,CR2,原表,30.0,30,t,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,swl,起重覆盖
+holds,CR2,原表,"['CH4', 'CH3']","['CH4', 'CH3']",—,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,原值,V007,主案,holds,起重覆盖
+rigid_length,CR2,原表,32.26530644515871,32.2653,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第3行,CR2,原值,V007,主案,rigid_length,起重覆盖
+stowed_proj_m,CR2,原表,32.160379350996465,32.1604,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第3行,CR2,原值,V007,主案,stowed_proj_m,起重覆盖
+抬臂水平幅度,CR2,独立计算,30.31947037391165,30.319,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第3行,CR2,rigid_length×cos(20°),V007,主案,,起重覆盖
+名义余量,CR2,独立计算,0.42014329124935657,0.420,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第3行,CR2,radius−required_hold,V007,主案,,起重覆盖
+x,CR3,原表,109.52925850362229,109.5293,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,x,起重覆盖
+y,CR3,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,y,起重覆盖
+radius,CR3,原表,32.0,32.000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,radius,起重覆盖
+required_rim,CR3,原表,26.020283324173977,26.020,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,required_rim,起重覆盖
+required_hold,CR3,原表,31.57985670875063,31.580,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,required_hold,起重覆盖
+swl,CR3,原表,30.0,30,t,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,swl,起重覆盖
+holds,CR3,原表,"['CH3', 'CH2']","['CH3', 'CH2']",—,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,原值,V007,主案,holds,起重覆盖
+rigid_length,CR3,原表,32.26530644515871,32.2653,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第4行,CR3,原值,V007,主案,rigid_length,起重覆盖
+stowed_proj_m,CR3,原表,32.160379350996465,32.1604,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第4行,CR3,原值,V007,主案,stowed_proj_m,起重覆盖
+抬臂水平幅度,CR3,独立计算,30.31947037391165,30.319,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第4行,CR3,rigid_length×cos(20°),V007,主案,,起重覆盖
+名义余量,CR3,独立计算,0.4201432912493708,0.420,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第4行,CR3,radius−required_hold,V007,主案,,起重覆盖
+x,CR4,原表,137.55296067932386,137.5530,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,x,起重覆盖
+y,CR4,原表,0.0,0.0000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,y,起重覆盖
+radius,CR4,原表,32.0,32.000,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,radius,起重覆盖
+required_rim,CR4,原表,25.65550199183952,25.656,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,required_rim,起重覆盖
+required_hold,CR4,原表,30.50334815651651,30.503,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,required_hold,起重覆盖
+swl,CR4,原表,30.0,30,t,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,swl,起重覆盖
+holds,CR4,原表,"['CH2', 'CH1']","['CH2', 'CH1']",—,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,原值,V007,主案,holds,起重覆盖
+rigid_length,CR4,原表,32.26530644515871,32.2653,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第5行,CR4,原值,V007,主案,rigid_length,起重覆盖
+stowed_proj_m,CR4,原表,32.160379350996465,32.1604,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第5行,CR4,原值,V007,主案,stowed_proj_m,起重覆盖
+抬臂水平幅度,CR4,独立计算,30.31947037391165,30.319,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02C_起重机几何回读.csv,CSV 第5行,CR4,rigid_length×cos(20°),V007,主案,,起重覆盖
+名义余量,CR4,独立计算,1.496651843483491,1.497,m,outputs/stage3/03_V007四人原档/outputs/stage3/lin-senqi/11_数据与核算依据/02_起重机覆盖核算.csv,CSV 第5行,CR4,radius−required_hold,V007,主案,,起重覆盖

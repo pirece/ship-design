@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="460.8pt" viewBox="0 0 820.8 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 820.8 460.8 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 205.2 361.728 
+L 769.0896 361.728 
+L 769.0896 62.208 
+L 205.2 62.208 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 205.2 361.728 
+L 205.2 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="205.2" y="380.91925" transform="rotate(-0 205.2 380.91925)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 295.422336 361.728 
+L 295.422336 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="295.422336" y="380.91925" transform="rotate(-0 295.422336 380.91925)">200</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 385.644672 361.728 
+L 385.644672 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="385.644672" y="380.91925" transform="rotate(-0 385.644672 380.91925)">400</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 475.867008 361.728 
+L 475.867008 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="475.867008" y="380.91925" transform="rotate(-0 475.867008 380.91925)">600</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 566.089344 361.728 
+L 566.089344 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="566.089344" y="380.91925" transform="rotate(-0 566.089344 380.91925)">800</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 656.31168 361.728 
+L 656.31168 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="656.31168" y="380.91925" transform="rotate(-0 656.31168 380.91925)">1,000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 746.534016 361.728 
+L 746.534016 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke: #cfdbe4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="fill: #4d6579; font: 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="746.534016" y="380.91925" transform="rotate(-0 746.534016 380.91925)">1,200</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="fill: #142f48; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="487.1448" y="406.390188" transform="rotate(-0 487.1448 406.390188)">估算负荷（kW）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="fill: #142f48; font: 14.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="197.2" y="104.014461" transform="rotate(-0 197.2 104.014461)">海上经济运行</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="fill: #142f48; font: 14.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="197.2" y="161.174766" transform="rotate(-0 197.2 161.174766)">航行及压载处理</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="fill: #142f48; font: 14.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="197.2" y="218.335072" transform="rotate(-0 197.2 218.335072)">靠离港双泵</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="fill: #142f48; font: 14.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="197.2" y="275.495377" transform="rotate(-0 197.2 275.495377)">港内同时起货</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="fill: #142f48; font: 14.5px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="197.2" y="332.655682" transform="rotate(-0 197.2 332.655682)">起货及单泵</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 205.2 81.928305 
+L 340.533504 81.928305 
+L 340.533504 114.509679 
+L 205.2 114.509679 
+z
+" clip-path="url(#p06237708ba)" style="fill: #123d63"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 205.2 139.088611 
+L 437.522515 139.088611 
+L 437.522515 171.669985 
+L 205.2 171.669985 
+z
+" clip-path="url(#p06237708ba)" style="fill: #123d63"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 205.2 196.248916 
+L 552.555994 196.248916 
+L 552.555994 228.83029 
+L 205.2 228.83029 
+z
+" clip-path="url(#p06237708ba)" style="fill: #123d63"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 205.2 253.409221 
+L 597.667162 253.409221 
+L 597.667162 285.990595 
+L 205.2 285.990595 
+z
+" clip-path="url(#p06237708ba)" style="fill: #117fa3"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 205.2 310.569527 
+L 694.656173 310.569527 
+L 694.656173 343.150901 
+L 205.2 343.150901 
+z
+" clip-path="url(#p06237708ba)" style="fill: #ae1732"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 746.534016 361.728 
+L 746.534016 62.208 
+" clip-path="url(#p06237708ba)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ae1732; stroke-width: 2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 205.2 361.728 
+L 205.2 62.208 
+" style="fill: none; stroke: #cfdbe4; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 205.2 361.728 
+L 769.0896 361.728 
+" style="fill: none; stroke: #cfdbe4; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ae1732; font: 700 14px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="746.534016" y="42.056141" transform="rotate(-0 746.534016 42.056141)">两台容量  1,200 kW</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffffff; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="327.451265" y="102.349852" transform="rotate(-0 327.451265 102.349852)">300</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="424.440276" y="159.510157" transform="rotate(-0 424.440276 159.510157)">515</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffffff; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="539.473755" y="216.670462" transform="rotate(-0 539.473755 216.670462)">770</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffffff; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="584.584923" y="273.830768" transform="rotate(-0 584.584923 273.830768)">870</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #ffffff; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="681.573934" y="330.991073" transform="rotate(-0 681.573934 330.991073)">1,085</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="444.864756" transform="rotate(-0 410.4 444.864756)">三台并车失去一台后，静态余量 115 kW。瞬态启动能力需另核。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p06237708ba">
+   <rect x="205.2" y="62.208" width="563.8896" height="299.52"/>
+  </clipPath>
+ </defs>
+</svg>

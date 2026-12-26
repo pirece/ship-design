@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="290.88pt" viewBox="0 0 820.8 290.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.88 
+L 820.8 290.88 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.3408 15.9984 
+L 799.4592 15.9984 
+L 799.4592 92.5968 
+L 21.3408 92.5968 
+z
+" clip-path="url(#p908263c6ca)" style="fill: #123d63; stroke: #123d63; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.3408 92.5968 
+L 799.4592 92.5968 
+L 799.4592 169.1952 
+L 21.3408 169.1952 
+z
+" clip-path="url(#p908263c6ca)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 21.3408 169.1952 
+L 799.4592 169.1952 
+L 799.4592 245.7936 
+L 21.3408 245.7936 
+z
+" clip-path="url(#p908263c6ca)" style="fill: #f5f8fb; stroke: #f5f8fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 21.3408 245.7936 
+L 799.4592 245.7936 
+" clip-path="url(#p908263c6ca)" style="fill: none; stroke: #123d63; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="149.730336" y="58.318303" transform="rotate(-0 149.730336 58.318303)">接缝</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="58.318303" transform="rotate(-0 352.04112 58.318303)">有效样点 / 缝</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="503.774208" y="58.318303" transform="rotate(-0 503.774208 58.318303)">B2 原始</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 700 14.6px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="690.522624" y="58.318303" transform="rotate(-0 690.522624 58.318303)">B3 v002 光顺后</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #142f48; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="149.730336" y="135.30225" transform="rotate(-0 149.730336 135.30225)">艏主体—球艏上片</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="135.30225" transform="rotate(-0 352.04112 135.30225)">1,999</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="503.774208" y="135.30225" transform="rotate(-0 503.774208 135.30225)">67.86°</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="690.522624" y="135.30225" transform="rotate(-0 690.522624 135.30225)">0.029°</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #142f48; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="149.730336" y="211.90065" transform="rotate(-0 149.730336 211.90065)">艏主体—艏柱上片</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="352.04112" y="211.90065" transform="rotate(-0 352.04112 211.90065)">1,999</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="503.774208" y="211.90065" transform="rotate(-0 503.774208 211.90065)">61.46°</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #142f48; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="690.522624" y="211.90065" transform="rotate(-0 690.522624 211.90065)">0.063°</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="279.702516" transform="rotate(-0 410.4 279.702516)">同一接缝按有效样点取最大法向夹角</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p908263c6ca">
+   <rect x="21.3408" y="15.9984" width="778.1184" height="229.7952"/>
+  </clipPath>
+ </defs>
+</svg>

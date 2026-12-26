@@ -1,0 +1,646 @@
+[
+  {
+    "asset_id": "G04_body",
+    "source": "04",
+    "rect": [
+      30,
+      619,
+      628,
+      1033
+    ],
+    "caption": "横剖型线",
+    "ppt_page": "P02",
+    "report_section": "01 图2、06 图2",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "左半图为艉部，右半图为艏部。艏部 20.45 站仅在水下出现。",
+    "crop_pct": [
+      1.875,
+      54.696121,
+      39.25,
+      91.278017
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G01_deck",
+    "source": "03A",
+    "rect": [
+      29,
+      490,
+      1289,
+      784
+    ],
+    "caption": "上甲板与四台甲板吊",
+    "ppt_page": "P04",
+    "report_section": "02 图2、附表 A1",
+    "condition": "主案，收臂关盖",
+    "revision": "V008",
+    "note": "收臂位置见原线图。CH3 开盖时须同时核查 CR2 与 CR3。",
+    "crop_pct": [
+      1.8125,
+      43.297414,
+      80.5625,
+      69.275862
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G01_CR3",
+    "source": "03A",
+    "rect": [
+      612,
+      503,
+      1035,
+      783
+    ],
+    "caption": "CR3 与相邻两舱的工作幅度",
+    "ppt_page": "P04 A02",
+    "report_section": "02 表3、附表 A1",
+    "condition": "收臂底图叠加几何核对，额载待厂商确认",
+    "revision": "V008",
+    "note": "名义幅度 32 m。抬臂 20° 后仅能确认舱口覆盖。",
+    "crop_pct": [
+      38.25,
+      44.446121,
+      64.6875,
+      69.1875
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G01_profile",
+    "source": "03A",
+    "rect": [
+      29,
+      76,
+      1289,
+      477
+    ],
+    "caption": "总布置侧视与中心纵剖",
+    "ppt_page": "P04 P14",
+    "report_section": "01 §1、02 图1",
+    "condition": "主案，满载出港，关盖收臂",
+    "revision": "V008",
+    "note": "左艉右艏。实线与点划线按原图读取，水线取满载出港自由纵倾。",
+    "crop_pct": [
+      1.8125,
+      6.715517,
+      80.5625,
+      42.148707
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G04_profile",
+    "source": "04",
+    "rect": [
+      29,
+      78,
+      1290,
+      334
+    ],
+    "caption": "纵剖型线",
+    "ppt_page": "P02 A01",
+    "report_section": "01 图2、06 图2",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "艉垂线 AP 为纵向原点，向艏为正。图中水线取等排水量正浮。",
+    "crop_pct": [
+      1.8125,
+      6.892241,
+      80.625,
+      29.512931
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G04_water",
+    "source": "04",
+    "rect": [
+      29,
+      352,
+      1290,
+      598
+    ],
+    "caption": "半宽水线",
+    "ppt_page": "P02 A01",
+    "report_section": "01 图2、06 图2",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "中心线 CL 以上为左舷半宽，各曲线按原始水线高度读取。",
+    "crop_pct": [
+      1.8125,
+      31.103448,
+      80.625,
+      52.840517
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G04_lines",
+    "source": "04",
+    "rect": [
+      29,
+      75,
+      1570,
+      1049
+    ],
+    "caption": "三向型线、图例与半宽型值表",
+    "ppt_page": "P02 A01",
+    "report_section": "01 图2、06 图2",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "保留原张三视图与型值表。原张横剖和纵剖比例不同，数值读表。",
+    "crop_pct": [
+      1.8125,
+      6.627155,
+      98.125,
+      92.69181
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G02_engine",
+    "source": "03B",
+    "rect": [
+      31,
+      784,
+      524,
+      1048
+    ],
+    "caption": "艉机舱与轴线",
+    "ppt_page": "P05 A03",
+    "report_section": "02 图3、07 图4",
+    "condition": "B3 主案",
+    "revision": "V008",
+    "note": "设备按外形框表示。主机座距锅炉约 0.10 m，距循环油舱顶约 0.149 m。",
+    "crop_pct": [
+      1.9375,
+      69.275862,
+      32.75,
+      92.603448
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G02_A",
+    "source": "03B",
+    "rect": [
+      548,
+      78,
+      1045,
+      420
+    ],
+    "caption": "A 甲板与应急发电机",
+    "ppt_page": "A03",
+    "report_section": "02 表8",
+    "condition": "B3 主案",
+    "revision": "V008",
+    "note": "左舷 7 铺、右舷 7 铺。应急发电机单独布置。",
+    "crop_pct": [
+      34.25,
+      6.892241,
+      65.3125,
+      37.112069
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G02_bridge",
+    "source": "03B",
+    "rect": [
+      1060,
+      428,
+      1557,
+      769
+    ],
+    "caption": "驾驶甲板与眼位",
+    "ppt_page": "A03",
+    "report_section": "02 表9",
+    "condition": "B3 主案",
+    "revision": "V008",
+    "note": "艏向向右。驾驶眼位与前方海面视线联查 03C。",
+    "crop_pct": [
+      66.25,
+      37.818966,
+      97.3125,
+      67.950431
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G02_floors",
+    "source": "03B",
+    "rect": [
+      29,
+      77,
+      1570,
+      773
+    ],
+    "caption": "上层建筑各层甲板",
+    "ppt_page": "A03",
+    "report_section": "02 表8",
+    "condition": "B3 主案",
+    "revision": "V008",
+    "note": "A、B、C 三层合计 25 个铺位。舱室按功能分区，通道与逃生路线仍需细化。",
+    "crop_pct": [
+      1.8125,
+      6.803879,
+      98.125,
+      68.303879
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G03_stern",
+    "source": "03C",
+    "rect": [
+      29,
+      74,
+      868,
+      591
+    ],
+    "caption": "原桨、舵与单轴推进布置",
+    "ppt_page": "P10 A07",
+    "report_section": "09 图4、02 图4",
+    "condition": "原四叶定距桨",
+    "revision": "V008",
+    "note": "中舵轴向投影 1.366 m。转舵包络与桨壳径向净距分别核对。",
+    "crop_pct": [
+      1.8125,
+      6.538793,
+      54.25,
+      52.221983
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G03_prop",
+    "source": "03C",
+    "rect": [
+      880,
+      74,
+      1260,
+      583
+    ],
+    "caption": "四叶定距桨艉视",
+    "ppt_page": "P10 A07",
+    "report_section": "09 图4、02 图4",
+    "condition": "原四叶定距桨",
+    "revision": "V008",
+    "note": "原桨。虚线为直径参考圆，桨型按组内 MAU 方案。",
+    "crop_pct": [
+      55.0,
+      6.538793,
+      78.75,
+      51.515086
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G03_sight",
+    "source": "03C",
+    "rect": [
+      30,
+      604,
+      1525,
+      1031
+    ],
+    "caption": "驾驶眼位与前方可见海面",
+    "ppt_page": "A03",
+    "report_section": "02 表9",
+    "condition": "压载抵港，不含桅杆遮挡",
+    "revision": "V008",
+    "note": "纵横比例不同。距离直接读表，桅杆遮挡另计。",
+    "crop_pct": [
+      1.875,
+      53.37069,
+      95.3125,
+      91.101293
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G05_profile",
+    "source": "05A",
+    "rect": [
+      30,
+      76,
+      1289,
+      274
+    ],
+    "caption": "五舱纵剖、型深与装货面",
+    "ppt_page": "P06 P09",
+    "report_section": "01 §3、07 图1～3",
+    "condition": "满载主案，结构暂扣 5%",
+    "revision": "V007",
+    "note": "原案利用 CH1 至 CH3 的围板内空间，货面须可平整并保证舱盖闭合。",
+    "crop_pct": [
+      1.875,
+      6.715517,
+      80.5625,
+      24.211207
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G05_sections",
+    "source": "05A",
+    "rect": [
+      29,
+      597,
+      1568,
+      850
+    ],
+    "caption": "五舱横剖与货面",
+    "ppt_page": "P06 P09",
+    "report_section": "07 图1～3",
+    "condition": "满载主案，结构暂扣 5%",
+    "revision": "V007",
+    "note": "从艉向艏看。橙色为实装货面，蓝色为型深线。",
+    "crop_pct": [
+      1.8125,
+      52.752155,
+      98.0,
+      75.107759
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G05_CH1",
+    "source": "05A",
+    "rect": [
+      1258,
+      641,
+      1561,
+      848
+    ],
+    "caption": "1 号货舱横剖",
+    "ppt_page": "P06 P09",
+    "report_section": "07 图1～3",
+    "condition": "满载主案，结构暂扣 5%",
+    "revision": "V007",
+    "note": "货面高于型深，须核实围板内可用空间。",
+    "crop_pct": [
+      78.625,
+      56.640086,
+      97.5625,
+      74.931034
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G05_CH5",
+    "source": "05A",
+    "rect": [
+      35,
+      641,
+      340,
+      848
+    ],
+    "caption": "5 号货舱横剖",
+    "ppt_page": "P06 P09",
+    "report_section": "07 图1～3",
+    "condition": "满载主案，结构暂扣 5%",
+    "revision": "V007",
+    "note": "货面低于型深。两侧可见顶边燃油舱和压载舱。",
+    "crop_pct": [
+      2.1875,
+      56.640086,
+      21.25,
+      74.931034
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G06_plan",
+    "source": "05A",
+    "rect": [
+      30,
+      277,
+      1287,
+      570
+    ],
+    "caption": "第五对边压载舱与艏尖舱位置",
+    "ppt_page": "P07 P09",
+    "report_section": "01 图3、08 表1～2",
+    "condition": "BL +8.000 m 水平剖面，舱位示意",
+    "revision": "V007",
+    "note": "蓝色定位第五对边压载舱。艏尖舱配水另属备选试算。",
+    "crop_pct": [
+      1.875,
+      24.476293,
+      80.4375,
+      50.366379
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G06_dep",
+    "source": "05A",
+    "rect": [
+      30,
+      277,
+      1287,
+      570
+    ],
+    "caption": "满载出港的 WBT5 左右舱",
+    "ppt_page": "P07",
+    "report_section": "01 图3、08 表1～2",
+    "condition": "满载出港，主案，舱位示意",
+    "revision": "V007",
+    "note": "着色只标识舱位，不表示水面高度。",
+    "crop_pct": [
+      1.875,
+      24.476293,
+      80.4375,
+      50.366379
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G06_arr",
+    "source": "05A",
+    "rect": [
+      30,
+      277,
+      1287,
+      570
+    ],
+    "caption": "满载抵港的 WBT5 左右舱",
+    "ppt_page": "P07",
+    "report_section": "01 图3、08 表1～2",
+    "condition": "满载抵港，主案，舱位示意",
+    "revision": "V007",
+    "note": "着色只标识舱位，不表示水面高度。",
+    "crop_pct": [
+      1.875,
+      24.476293,
+      80.4375,
+      50.366379
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G07_section",
+    "source": "05B",
+    "rect": [
+      637,
+      425,
+      930,
+      709
+    ],
+    "caption": "主机与循环油舱横剖",
+    "ppt_page": "P05 A03",
+    "report_section": "07 图4、02 图3",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "主机底面与循环油舱顶暂留约 0.149 m，设备外形与净空需再核。",
+    "crop_pct": [
+      39.8125,
+      37.553879,
+      58.125,
+      62.648707
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G07_plan",
+    "source": "05B",
+    "rect": [
+      635,
+      110,
+      929,
+      412
+    ],
+    "caption": "滑油与重油舱平面",
+    "ppt_page": "P05 A03",
+    "report_section": "07 图4、02 图3",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "俯视。虚线为主机与机组投影，实线为服务舱边界。",
+    "crop_pct": [
+      39.6875,
+      9.719828,
+      58.0625,
+      36.405172
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G07_slices",
+    "source": "05B",
+    "rect": [
+      30,
+      77,
+      930,
+      727
+    ],
+    "caption": "机舱五层水平剖面与主机横剖",
+    "ppt_page": "P05 A03",
+    "report_section": "07 图4、02 图3",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "五层水平切片从上向下看，右下图为主机横剖。",
+    "crop_pct": [
+      1.875,
+      6.803879,
+      58.125,
+      64.239224
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G07_top",
+    "source": "05B",
+    "rect": [
+      30,
+      737,
+      581,
+      1038
+    ],
+    "caption": "顶边燃油舱与舱口投影",
+    "ppt_page": "A03",
+    "report_section": "07 图4、02 图3",
+    "condition": "B3 主案",
+    "revision": "V007",
+    "note": "左右舷分别布置。FOT2 位于 CH5 顶边，FOT1 位于 CH4 顶边。",
+    "crop_pct": [
+      1.875,
+      65.122845,
+      36.3125,
+      91.719828
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G08_plan",
+    "source": "03D",
+    "rect": [
+      30,
+      73,
+      1503,
+      388
+    ],
+    "caption": "常开通风备选 · 五舱风筒布置",
+    "ppt_page": "A05",
+    "report_section": "08 表8～12、02 附表 A2",
+    "condition": "常开通风备选",
+    "revision": "V008",
+    "note": "每座风筒按开口下缘四角核查，备选合计 96 个开口点。",
+    "crop_pct": [
+      1.875,
+      6.450431,
+      93.9375,
+      34.284483
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G08_elevation",
+    "source": "03D",
+    "rect": [
+      30,
+      402,
+      520,
+      911
+    ],
+    "caption": "常开通风备选 · CH2 左舷风筒立面",
+    "ppt_page": "A05",
+    "report_section": "08 表8～12、02 附表 A2",
+    "condition": "常开通风备选",
+    "revision": "V008",
+    "note": "按开口下缘控制，支撑、振动与风量另核。",
+    "crop_pct": [
+      1.875,
+      35.521552,
+      32.5,
+      80.497845
+    ],
+    "page": 1
+  },
+  {
+    "asset_id": "G08_CH2",
+    "source": "03D",
+    "rect": [
+      536,
+      402,
+      1015,
+      911
+    ],
+    "caption": "常开通风备选 · CH2 左舷风筒平面",
+    "ppt_page": "A05",
+    "report_section": "08 表8～12、02 附表 A2",
+    "condition": "常开通风备选",
+    "revision": "V008",
+    "note": "红色虚线为原轴位，移位后仍需复核甲板通行与开盖动作。",
+    "crop_pct": [
+      33.5,
+      35.521552,
+      63.4375,
+      80.497845
+    ],
+    "page": 1
+  }
+]

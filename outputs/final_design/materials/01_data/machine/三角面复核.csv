@@ -1,0 +1,89 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+吃水,T=2.0 m,原表,2.0,2.000000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,T,三角面复核
+原表,T=2.0 m,原表,7111.0,"7,111.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=2.0 m,原表,7111.033492635782,"7,111.03349",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=2.0 m,原表,0.03349263578184036,0.033493,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=2.0 m,原表,94.096,94.09600,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=2.0 m,原表,94.09714570007722,94.09715,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=2.0 m,原表,1.037,1.03700,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=2.0 m,原表,1.036786804488651,1.03679,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第2行,T=2.0 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=4.0 m,原表,4.0,4.000000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,T,三角面复核
+原表,T=4.0 m,原表,15053.0,"15,053.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=4.0 m,原表,15053.079222818807,"15,053.07922",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=4.0 m,原表,0.07922281880746596,0.079223,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=4.0 m,原表,92.855,92.85500,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=4.0 m,原表,92.85528654440566,92.85529,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=4.0 m,原表,2.077,2.07700,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=4.0 m,原表,2.0774704550233847,2.07747,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第3行,T=4.0 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=5.25 m,原表,5.25,5.250000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,T,三角面复核
+原表,T=5.25 m,原表,20211.0,"20,211.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=5.25 m,原表,20210.220160848694,"20,210.22016",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=5.25 m,原表,-0.7798391513060778,-0.779839,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=5.25 m,原表,92.197,92.19700,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=5.25 m,原表,92.1971015461711,92.19710,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=5.25 m,原表,2.728,2.72800,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=5.25 m,原表,2.728223628252867,2.72822,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第4行,T=5.25 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=5.75 m,原表,5.75,5.750000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,T,三角面复核
+原表,T=5.75 m,原表,22311.0,"22,311.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=5.75 m,原表,22310.8237394739,"22,310.82374",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=5.75 m,原表,-0.17626052609921317,-0.176261,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=5.75 m,原表,91.926,91.92600,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=5.75 m,原表,91.92569971817841,91.92570,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=5.75 m,原表,2.989,2.98900,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=5.75 m,原表,2.98923302063777,2.98923,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第5行,T=5.75 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=8.0 m,原表,8.0,8.000000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,T,三角面复核
+原表,T=8.0 m,原表,32067.0,"32,067.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=8.0 m,原表,32066.26215349639,"32,066.26215",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=8.0 m,原表,-0.7378465036090347,-0.737847,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=8.0 m,原表,90.493,90.49300,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=8.0 m,原表,90.49282844667502,90.49283,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=8.0 m,原表,4.174,4.17400,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=8.0 m,原表,4.174399386184925,4.17440,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第6行,T=8.0 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=9.699753253068533 m,原表,9.699753253068533,9.699753,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,T,三角面复核
+原表,T=9.699753253068533 m,原表,39761.869899053876,"39,761.86990",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=9.699753253068533 m,原表,39760.84747341962,"39,760.84747",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=9.699753253068533 m,原表,-1.0224256342553417,-1.022426,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=9.699753253068533 m,原表,89.2167756838152,89.21678,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=9.699753253068533 m,原表,89.21636726863474,89.21637,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=9.699753253068533 m,原表,5.08026873063246,5.08027,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=9.699753253068533 m,原表,5.079993140373878,5.07999,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第7行,T=9.699753253068533 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=10.0 m,原表,10.0,10.000000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,T,三角面复核
+原表,T=10.0 m,原表,41140.0,"41,140.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=10.0 m,原表,41139.00214794268,"41,139.00215",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=10.0 m,原表,-0.997852057320415,-0.997852,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=10.0 m,原表,89.01,89.01000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=10.0 m,原表,89.00987630729749,89.00988,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=10.0 m,原表,5.24,5.24000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=10.0 m,原表,5.2397865513321795,5.23979,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第8行,T=10.0 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=10.15 m,原表,10.15,10.150000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,T,三角面复核
+原表,T=10.15 m,原表,41830.0,"41,830.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=10.15 m,原表,41829.0257524643,"41,829.02575",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=10.15 m,原表,-0.9742475356979412,-0.974248,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=10.15 m,原表,88.91,88.91000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=10.15 m,原表,88.9103193862278,88.91032,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=10.15 m,原表,5.32,5.32000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=10.15 m,原表,5.319549908681011,5.31955,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第9行,T=10.15 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=10.218080314062835 m,原表,10.218080314062835,10.218080,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,T,三角面复核
+原表,T=10.218080314062835 m,原表,42143.16944468904,"42,143.16944",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=10.218080314062835 m,原表,42142.52140252322,"42,142.52140",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=10.218080314062835 m,原表,-0.6480421658197884,-0.648042,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=10.218080314062835 m,原表,88.86615181156229,88.86615,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=10.218080314062835 m,原表,88.86594052247527,88.86594,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=10.218080314062835 m,原表,5.355848188437701,5.35585,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=10.218080314062835 m,原表,5.355736581442176,5.35574,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第10行,T=10.218080314062835 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=10.25 m,原表,10.25,10.250000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,T,三角面复核
+原表,T=10.25 m,原表,42290.0,"42,290.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=10.25 m,原表,42289.571244534636,"42,289.57124",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=10.25 m,原表,-0.4287554653637926,-0.428755,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=10.25 m,原表,88.845,88.84500,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=10.25 m,原表,88.84530768725085,88.84531,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=10.25 m,原表,5.373,5.37300,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=10.25 m,原表,5.372699484138493,5.37270,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第11行,T=10.25 m,原值,V007,同船对照,KB_i,三角面复核
+吃水,T=10.5 m,原表,10.5,10.500000,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,T,三角面复核
+原表,T=10.5 m,原表,43443.0,"43,443.00000",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,native_t,三角面复核
+三角面,T=10.5 m,原表,43442.7156816546,"43,442.71568",t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,int_t,三角面复核
+差值,T=10.5 m,原表,-0.2843183454024256,-0.284318,t,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,delta_t,三角面复核
+原表 LCB,T=10.5 m,原表,88.688,88.68800,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,LCB_n,三角面复核
+积分 LCB,T=10.5 m,原表,88.68755740389038,88.68756,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,LCB_i,三角面复核
+原表 KB,T=10.5 m,原表,5.505,5.50500,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,KB_n,三角面复核
+积分 KB,T=10.5 m,原表,5.5054818627132835,5.50548,m,outputs/stage3/03_V007四人原档/outputs/stage3/wang-hongyi/11_数据与核算依据/06_原生与三角面复核.csv,CSV 第12行,T=10.5 m,原值,V007,同船对照,KB_i,三角面复核

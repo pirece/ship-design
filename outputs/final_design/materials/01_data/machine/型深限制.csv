@@ -1,0 +1,121 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+方案,原配货CH1,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,plan,型深限制
+舱号,原配货CH1,08D 同法复核,CH1,CH1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,hold,型深限制
+货重,原配货CH1,08D 同法复核,4950.0,"4,950.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,mass,型深限制
+需求,原配货CH1,08D 同法复核,5890.5,"5,890.50",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,need,型深限制
+型深下余量,原配货CH1,08D 同法复核,-295.13162427781754,-295.13,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,D_margin,型深限制
+围板内余量,原配货CH1,08D 同法复核,97.12814065478779,97.13,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,原配货CH1,08D 同法复核,-354.03023875910384,-354.03,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,原配货CH1,08D 同法复核,-412.928853240389,-412.93,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第2行,原配货CH1,原值,V007,同船对照,Dmargin7,型深限制
+方案,原配货CH2,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,plan,型深限制
+舱号,原配货CH2,08D 同法复核,CH2,CH2,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,hold,型深限制
+货重,原配货CH2,08D 同法复核,7300.0,"7,300.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,mass,型深限制
+需求,原配货CH2,08D 同法复核,8687.0,"8,687.00",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,need,型深限制
+型深下余量,原配货CH2,08D 同法复核,-462.7156833784574,-462.72,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,D_margin,型深限制
+围板内余量,原配货CH2,08D 同法复核,226.35383545028526,226.35,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,原配货CH2,08D 同法复核,-549.2870972376312,-549.29,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,原配货CH2,08D 同法复核,-635.8585110968049,-635.86,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第3行,原配货CH2,原值,V007,同船对照,Dmargin7,型深限制
+方案,原配货CH3,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,plan,型深限制
+舱号,原配货CH3,08D 同法复核,CH3,CH3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,hold,型深限制
+货重,原配货CH3,08D 同法复核,7150.0,"7,150.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,mass,型深限制
+需求,原配货CH3,08D 同法复核,8508.5,"8,508.50",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,need,型深限制
+型深下余量,原配货CH3,08D 同法复核,-273.9957053208433,-274.00,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,D_margin,型深限制
+围板内余量,原配货CH3,08D 同法复核,415.8472520526029,415.85,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,原配货CH3,08D 同法复核,-360.67469789641257,-360.67,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,原配货CH3,08D 同法复核,-447.35369047198293,-447.35,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第4行,原配货CH3,原值,V007,同船对照,Dmargin7,型深限制
+方案,原配货CH4,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,plan,型深限制
+舱号,原配货CH4,08D 同法复核,CH4,CH4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,hold,型深限制
+货重,原配货CH4,08D 同法复核,6875.0,"6,875.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,mass,型深限制
+需求,原配货CH4,08D 同法复核,8181.25,"8,181.25",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,need,型深限制
+型深下余量,原配货CH4,08D 同法复核,52.949402838843504,52.95,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,D_margin,型深限制
+围板内余量,原配货CH4,08D 同法复核,742.7923602122901,742.79,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,原配货CH4,08D 同法复核,-33.726380348934455,-33.73,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,原配货CH4,08D 同法复核,-120.40216353671025,-120.40,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第5行,原配货CH4,原值,V007,同船对照,Dmargin7,型深限制
+方案,原配货CH5,08D 同法复核,原配货,原配货,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,plan,型深限制
+舱号,原配货CH5,08D 同法复核,CH5,CH5,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,hold,型深限制
+货重,原配货CH5,08D 同法复核,5190.17130025617,"5,190.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,mass,型深限制
+需求,原配货CH5,08D 同法复核,6176.303847304842,"6,176.30",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,need,型深限制
+型深下余量,原配货CH5,08D 同法复核,1168.4375497818576,"1,168.44",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,D_margin,型深限制
+围板内余量,原配货CH5,08D 同法复核,1852.736493905596,"1,852.74",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,原配货CH5,08D 同法复核,1091.1244824441021,"1,091.12",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,原配货CH5,08D 同法复核,1013.811415106348,"1,013.81",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第6行,原配货CH5,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水220CH1,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,plan,型深限制
+舱号,艏水220CH1,08D 同法复核,CH1,CH1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,hold,型深限制
+货重,艏水220CH1,08D 同法复核,4700.0,"4,700.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,mass,型深限制
+需求,艏水220CH1,08D 同法复核,5593.0,"5,593.00",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,need,型深限制
+型深下余量,艏水220CH1,08D 同法复核,2.368375722182436,2.37,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水220CH1,08D 同法复核,394.6281406547878,394.63,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水220CH1,08D 同法复核,-56.53023875910383,-56.53,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水220CH1,08D 同法复核,-115.42885324038902,-115.43,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第7行,艏水220CH1,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水220CH2,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,plan,型深限制
+舱号,艏水220CH2,08D 同法复核,CH2,CH2,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,hold,型深限制
+货重,艏水220CH2,08D 同法复核,7300.0,"7,300.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,mass,型深限制
+需求,艏水220CH2,08D 同法复核,8687.0,"8,687.00",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,need,型深限制
+型深下余量,艏水220CH2,08D 同法复核,-462.7156833784574,-462.72,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水220CH2,08D 同法复核,226.35383545028526,226.35,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水220CH2,08D 同法复核,-549.2870972376312,-549.29,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水220CH2,08D 同法复核,-635.8585110968049,-635.86,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第8行,艏水220CH2,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水220CH3,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,plan,型深限制
+舱号,艏水220CH3,08D 同法复核,CH3,CH3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,hold,型深限制
+货重,艏水220CH3,08D 同法复核,7150.0,"7,150.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,mass,型深限制
+需求,艏水220CH3,08D 同法复核,8508.5,"8,508.50",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,need,型深限制
+型深下余量,艏水220CH3,08D 同法复核,-273.9957053208433,-274.00,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水220CH3,08D 同法复核,415.8472520526029,415.85,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水220CH3,08D 同法复核,-360.67469789641257,-360.67,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水220CH3,08D 同法复核,-447.35369047198293,-447.35,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第9行,艏水220CH3,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水220CH4,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,plan,型深限制
+舱号,艏水220CH4,08D 同法复核,CH4,CH4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,hold,型深限制
+货重,艏水220CH4,08D 同法复核,6875.0,"6,875.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,mass,型深限制
+需求,艏水220CH4,08D 同法复核,8181.25,"8,181.25",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,need,型深限制
+型深下余量,艏水220CH4,08D 同法复核,52.949402838843504,52.95,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水220CH4,08D 同法复核,742.7923602122901,742.79,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水220CH4,08D 同法复核,-33.726380348934455,-33.73,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水220CH4,08D 同法复核,-120.40216353671025,-120.40,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第10行,艏水220CH4,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水220CH5,08D 同法复核,艏水220,艏水220,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,plan,型深限制
+舱号,艏水220CH5,08D 同法复核,CH5,CH5,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,hold,型深限制
+货重,艏水220CH5,08D 同法复核,5220.17130025617,"5,220.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,mass,型深限制
+需求,艏水220CH5,08D 同法复核,6212.003847304842,"6,212.00",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,need,型深限制
+型深下余量,艏水220CH5,08D 同法复核,1132.7375497818575,"1,132.74",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水220CH5,08D 同法复核,1817.0364939055962,"1,817.04",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水220CH5,08D 同法复核,1055.4244824441023,"1,055.42",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水220CH5,08D 同法复核,978.111415106348,978.11,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第11行,艏水220CH5,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水680CH1,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,plan,型深限制
+舱号,艏水680CH1,08D 同法复核,CH1,CH1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,hold,型深限制
+货重,艏水680CH1,08D 同法复核,4640.0,"4,640.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,mass,型深限制
+需求,艏水680CH1,08D 同法复核,5521.599999999999,"5,521.60",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,need,型深限制
+型深下余量,艏水680CH1,08D 同法复核,73.76837572218243,73.77,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水680CH1,08D 同法复核,466.02814065478833,466.03,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水680CH1,08D 同法复核,14.869761240896167,14.87,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水680CH1,08D 同法复核,-44.02885324038901,-44.03,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第12行,艏水680CH1,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水680CH2,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,plan,型深限制
+舱号,艏水680CH2,08D 同法复核,CH2,CH2,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,hold,型深限制
+货重,艏水680CH2,08D 同法复核,6830.0,"6,830.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,mass,型深限制
+需求,艏水680CH2,08D 同法复核,8127.7,"8,127.70",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,need,型深限制
+型深下余量,艏水680CH2,08D 同法复核,96.58431662154254,96.58,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水680CH2,08D 同法复核,785.6538354502854,785.65,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水680CH2,08D 同法复核,10.012902762368794,10.01,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水680CH2,08D 同法复核,-76.55851109680495,-76.56,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第13行,艏水680CH2,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水680CH3,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,plan,型深限制
+舱号,艏水680CH3,08D 同法复核,CH3,CH3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,hold,型深限制
+货重,艏水680CH3,08D 同法复核,6840.0,"6,840.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,mass,型深限制
+需求,艏水680CH3,08D 同法复核,8139.599999999999,"8,139.60",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,need,型深限制
+型深下余量,艏水680CH3,08D 同法复核,94.90429467915669,94.90,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水680CH3,08D 同法复核,784.7472520526035,784.75,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水680CH3,08D 同法复核,8.225302103587419,8.23,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水680CH3,08D 同法复核,-78.45369047198294,-78.45,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第14行,艏水680CH3,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水680CH4,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,plan,型深限制
+舱号,艏水680CH4,08D 同法复核,CH4,CH4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,hold,型深限制
+货重,艏水680CH4,08D 同法复核,6840.0,"6,840.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,mass,型深限制
+需求,艏水680CH4,08D 同法复核,8139.599999999999,"8,139.60",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,need,型深限制
+型深下余量,艏水680CH4,08D 同法复核,94.5994028388435,94.60,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水680CH4,08D 同法复核,784.4423602122906,784.44,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水680CH4,08D 同法复核,7.923619651065546,7.92,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水680CH4,08D 同法复核,-78.75216353671024,-78.75,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第15行,艏水680CH4,原值,V007,同船对照,Dmargin7,型深限制
+方案,艏水680CH5,08D 同法复核,艏水680,艏水680,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,plan,型深限制
+舱号,艏水680CH5,08D 同法复核,CH5,CH5,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,hold,型深限制
+货重,艏水680CH5,08D 同法复核,5635.17130025617,"5,635.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,mass,型深限制
+需求,艏水680CH5,08D 同法复核,6705.853847304842,"6,705.85",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,need,型深限制
+型深下余量,艏水680CH5,08D 同法复核,638.8875497818575,638.89,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,D_margin,型深限制
+围板内余量,艏水680CH5,08D 同法复核,1323.1864939055959,"1,323.19",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,top_spare,型深限制
+扣 6% 余量,艏水680CH5,08D 同法复核,561.5744824441023,561.57,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,Dmargin6,型深限制
+扣 7% 余量,艏水680CH5,08D 同法复核,484.26141510634807,484.26,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/02B_三种配载货舱可用空间.csv,CSV 第16行,艏水680CH5,原值,V007,同船对照,Dmargin7,型深限制

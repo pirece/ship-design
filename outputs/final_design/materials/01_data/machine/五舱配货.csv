@@ -1,0 +1,51 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+货量,CH1,原表,4950.0,"4,950.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,货量,五舱配货
+需求,CH1,原表,5890.5,"5,890.50",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,需求,五舱配货
+估计使用容积,CH1,原表,5987.628140654788,"5,987.63",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,估计使用容积,五舱配货
+余量,CH1,原表,97.12814065478779,97.13,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,余量,五舱配货
+装满高度,CH1,原表,15.625381325922113,15.6254,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,装满高度,五舱配货
+控制面毛容,CH1,原表,6302.766463847145,"6,302.77",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,控制面毛容,五舱配货
+顶距,CH1,原表,1.0013574649426964,1.001,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第2行,CH1,原值,V007,主案,顶距,五舱配货
+扣除率,CH1,预算条件,0.05,0.05,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 D8,CH1,原值,V007,主案,,五舱配货
+积载因数,CH1,预算条件,1.19,1.19,m³/t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 C17,CH1,原值,V007,主案,,五舱配货
+货量,CH2,原表,7300.0,"7,300.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,货量,五舱配货
+需求,CH2,原表,8687.0,"8,687.00",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,需求,五舱配货
+估计使用容积,CH2,原表,8913.353835450285,"8,913.35",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,估计使用容积,五舱配货
+余量,CH2,原表,226.35383545028526,226.35,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,余量,五舱配货
+装满高度,CH2,原表,15.51496634040638,15.5150,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,装满高度,五舱配货
+控制面毛容,CH2,原表,9382.477721526617,"9,382.48",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,控制面毛容,五舱配货
+顶距,CH2,原表,1.1117724504584299,1.112,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第3行,CH2,原值,V007,主案,顶距,五舱配货
+扣除率,CH2,预算条件,0.05,0.05,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 D9,CH2,原值,V007,主案,,五舱配货
+积载因数,CH2,预算条件,1.19,1.19,m³/t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 C17,CH2,原值,V007,主案,,五舱配货
+货量,CH3,原表,7150.0,"7,150.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,货量,五舱配货
+需求,CH3,原表,8508.5,"8,508.50",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,需求,五舱配货
+估计使用容积,CH3,原表,8924.347252052603,"8,924.35",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,估计使用容积,五舱配货
+余量,CH3,原表,415.8472520526029,415.85,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,余量,五舱配货
+装满高度,CH3,原表,15.002817521632688,15.0028,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,装满高度,五舱配货
+控制面毛容,CH3,原表,9394.04973900274,"9,394.05",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,控制面毛容,五舱配货
+顶距,CH3,原表,1.623921269232122,1.624,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第4行,CH3,原值,V007,主案,顶距,五舱配货
+扣除率,CH3,预算条件,0.05,0.05,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 D10,CH3,原值,V007,主案,,五舱配货
+积载因数,CH3,预算条件,1.19,1.19,m³/t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 C17,CH3,原值,V007,主案,,五舱配货
+货量,CH4,原表,6875.0,"6,875.00",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,货量,五舱配货
+需求,CH4,原表,8181.25,"8,181.25",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,需求,五舱配货
+估计使用容积,CH4,原表,8924.04236021229,"8,924.04",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,估计使用容积,五舱配货
+余量,CH4,原表,742.7923602122901,742.79,m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,余量,五舱配货
+装满高度,CH4,原表,14.304331314520011,14.3043,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,装满高度,五舱配货
+控制面毛容,CH4,原表,9393.728800223464,"9,393.73",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,控制面毛容,五舱配货
+顶距,CH4,原表,2.3224074763447984,2.322,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第5行,CH4,原值,V007,主案,顶距,五舱配货
+扣除率,CH4,预算条件,0.05,0.05,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 D11,CH4,原值,V007,主案,,五舱配货
+积载因数,CH4,预算条件,1.19,1.19,m³/t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 C17,CH4,原值,V007,主案,,五舱配货
+货量,CH5,原表,5190.17130025617,"5,190.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,货量,五舱配货
+需求,CH5,原表,6176.303847304842,"6,176.30",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,需求,五舱配货
+估计使用容积,CH5,原表,8029.040341210438,"8,029.04",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,估计使用容积,五舱配货
+余量,CH5,原表,1852.736493905596,"1,852.74",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,余量,五舱配货
+装满高度,CH5,原表,12.093725731067902,12.0937,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,装满高度,五舱配货
+控制面毛容,CH5,原表,8451.621411800461,"8,451.62",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,控制面毛容,五舱配货
+顶距,CH5,原表,4.533013059796907,4.533,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv,CSV 第6行,CH5,原值,V007,主案,顶距,五舱配货
+扣除率,CH5,预算条件,0.05,0.05,比例,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 D12,CH5,原值,V007,主案,,五舱配货
+积载因数,CH5,预算条件,1.19,1.19,m³/t,outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,五舱配货 C17,CH5,原值,V007,主案,,五舱配货
+货量,五舱合计,逐舱复算,31465.17130025617,"31,465.17",t,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,净容=毛容×(1−扣除率)，需求=货量×积载因数，余量=净容−需求,V007,主案,,五舱配货
+需求,五舱合计,逐舱复算,37443.553847304844,"37,443.55",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,净容=毛容×(1−扣除率)，需求=货量×积载因数，余量=净容−需求,V007,主案,,五舱配货
+预算净容,五舱合计,逐舱复算,40778.411929580405,"40,778.41",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,净容=毛容×(1−扣除率)，需求=货量×积载因数，余量=净容−需求,V007,主案,,五舱配货
+余量,五舱合计,逐舱复算,3334.858082275562,"3,334.86",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,净容=毛容×(1−扣除率)，需求=货量×积载因数，余量=净容−需求,V007,主案,,五舱配货
+控制面毛容,五舱合计,逐舱复算,42924.64413640043,"42,924.64",m³,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/07_五舱与结构余量.csv|outputs/stage3/03_V007四人原档/outputs/stage3/dong-yutong/11_综合核算与四工况逐舱表_V007.xlsx,CSV 第2至6行，五舱配货 C16:C17,CH1～CH5,净容=毛容×(1−扣除率)，需求=货量×积载因数，余量=净容−需求,V007,主案,,五舱配货

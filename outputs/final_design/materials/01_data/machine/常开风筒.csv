@@ -1,0 +1,97 @@
+﻿key,scenario,method,value_raw,value_display,unit,source_path,sheet_or_table,filter,formula,revision,category,source_field,sheet
+状态,高风筒满载出港 1,原表,高风筒满载出港,高风筒满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载出港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载出港 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载出港 1,原表,38.57677246243037,38.5768,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载出港 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载出港 1,原表,40.77900275695966,40.7790,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载出港 1,原表,3.47765577127738,3.4777,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载出港 1,原表,0.22138665545157674,0.22139,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第2行,高风筒满载出港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载出港 -1,原表,高风筒满载出港,高风筒满载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载出港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载出港 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载出港 -1,原表,38.576769172839015,38.5768,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载出港 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载出港 -1,原表,40.77900435137326,40.7790,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载出港 -1,原表,3.47765577127738,3.4777,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载出港 -1,原表,0.2211260721998972,0.22113,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第3行,高风筒满载出港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载抵港 1,原表,高风筒满载抵港,高风筒满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载抵港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载抵港 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载抵港 1,原表,38.99465343218148,38.9947,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载抵港 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载抵港 1,原表,40.70302195009375,40.7030,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载抵港 1,原表,3.8479618608613384,3.8480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载抵港 1,原表,0.2655290748052726,0.26553,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第4行,高风筒满载抵港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载抵港 -1,原表,高风筒满载抵港,高风筒满载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载抵港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载抵港 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载抵港 -1,原表,38.99464904697442,38.9946,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载抵港 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载抵港 -1,原表,40.70302381132473,40.7030,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载抵港 -1,原表,3.8479618608613384,3.8480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载抵港 -1,原表,0.2653411896325964,0.26534,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第5行,高风筒满载抵港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载出港 1,原表,高风筒压载出港,高风筒压载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载出港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载出港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载出港 1,原表,60.69236594289868,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载出港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载出港 1,原表,60.69236594289868,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载出港 1,原表,7.148038759783639,7.1480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载出港 1,原表,0.6948037925688816,0.69480,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第6行,高风筒压载出港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载出港 -1,原表,高风筒压载出港,高风筒压载出港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载出港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载出港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载出港 -1,原表,60.69237592605465,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载出港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载出港 -1,原表,60.69237592605465,60.6924,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载出港 -1,原表,7.148038759783639,7.1480,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载出港 -1,原表,0.6942290293166731,0.69423,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第7行,高风筒压载出港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载抵港 1,原表,高风筒压载抵港,高风筒压载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载抵港 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载抵港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载抵港 1,原表,63.44861358603047,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载抵港 1,原表,CH5-C-S-AS,CH5-C-S-AS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载抵港 1,原表,63.44861358603047,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载抵港 1,原表,8.081288810988484,8.0813,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载抵港 1,原表,0.7370279352791298,0.73703,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第8行,高风筒压载抵港 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒压载抵港 -1,原表,高风筒压载抵港,高风筒压载抵港,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒压载抵港 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒压载抵港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒压载抵港 -1,原表,63.44862017095887,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒压载抵港 -1,原表,CH5-C-P-AP,CH5-C-P-AP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒压载抵港 -1,原表,63.44862017095887,63.4486,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒压载抵港 -1,原表,8.081288810988484,8.0813,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒压载抵港 -1,原表,0.7365928006378547,0.73659,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第9行,高风筒压载抵港 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载初期 1,原表,高风筒满载初期,高风筒满载初期,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载初期 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载初期 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载初期 1,原表,38.60779238668781,38.6078,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载初期 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载初期 1,原表,40.77150661813886,40.7715,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载初期 1,原表,3.4383895797650883,3.4384,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载初期 1,原表,0.21888033551123845,0.21888,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第10行,高风筒满载初期 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载初期 -1,原表,高风筒满载初期,高风筒满载初期,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载初期 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载初期 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载初期 -1,原表,38.60778891294362,38.6078,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载初期 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载初期 -1,原表,40.771508273610394,40.7715,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载初期 -1,原表,3.4383895797650883,3.4384,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载初期 -1,原表,0.2186229151665672,0.21862,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第11行,高风筒满载初期 -1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载补水过渡 1,原表,高风筒满载补水过渡,高风筒满载补水过渡,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载补水过渡 1,原表,1,1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载补水过渡 1,原表,OWIT4,OWIT4,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载补水过渡 1,原表,38.84700208670475,38.8470,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载补水过渡 1,原表,CH2-C-S-FS,CH2-C-S-FS,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载补水过渡 1,原表,40.71789185474525,40.7179,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载补水过渡 1,原表,3.5502969920410132,3.5503,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载补水过渡 1,原表,0.23485880810562362,0.23486,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第12行,高风筒满载补水过渡 1,原值,V007,改型备选,area_30_limit,常开风筒
+状态,高风筒满载补水过渡 -1,原表,高风筒满载补水过渡,高风筒满载补水过渡,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,name,常开风筒
+方向,高风筒满载补水过渡 -1,原表,-1,-1,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,side,常开风筒
+控制开口,高风筒满载补水过渡 -1,原表,OWIT3,OWIT3,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,control,常开风筒
+全船首浸,高风筒满载补水过渡 -1,原表,38.84699756145439,38.8470,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,flood,常开风筒
+风口,高风筒满载补水过渡 -1,原表,CH2-C-P-FP,CH2-C-P-FP,—,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,vent_id,常开风筒
+风口接水,高风筒满载补水过渡 -1,原表,40.717893839611506,40.7179,°,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,vent_flood,常开风筒
+修正 GM,高风筒满载补水过渡 -1,原表,3.5502969920410132,3.5503,m,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,GM0,常开风筒
+30° 后,高风筒满载补水过渡 -1,原表,0.23463132496130212,0.23463,m·rad,outputs/stage3/03_V007四人原档/outputs/stage3/meng-yeran/11_数据与核算依据/08_常开风筒加高备选汇总.csv,CSV 第13行,高风筒满载补水过渡 -1,原值,V007,改型备选,area_30_limit,常开风筒
