@@ -1,0 +1,8 @@
+25.1s (LMS Tech)
+1156
+导出为WPS PDF
+A3
+('无', '导出为WPS PDF', 'OneNote (桌面) - 保护', 'Print to Evernote', 'OneNote (Desktop)', 'Microsoft Print to PDF', 'Foxit PDF Editor Printer', 'AutoCAD PDF (General Documentation).pc3', 'AutoCAD PDF (High Quality Print).pc3', 'AutoCAD PDF (Smallest File).pc3', 'AutoCAD PDF (Web and Mobile).pc3', 'Default Windows System Printer.pc3', 'DWF6 ePlot.pc3', 'DWFx ePlot (XPS Compatible).pc3', 'DWG To PDF.pc3', 'PublishToWeb JPG.pc3', 'PublishToWeb PNG (Transparent).pc3', 'PublishToWeb PNG.pc3')
+['Layout1', 'Model']
+['*Model_Space', '*Paper_Space']
+['0', 'Defpoints', '01_OUTLINE', '02_DETAIL', '03_GRID', '04_DIMENSION', '05_TEXT', '06_HIGHLIGHT', '07_STATION', '08_WATERLINE', '09_BUTTOCK', '10_WL_DESIGN', '11_HOLD', '12_WBT', '13_FUEL', '14_SERVICE', '15_MACHINERY', '16_DECK', '17_CARGO_GEAR', '18_STRUCTURE', '19_DATUM', '20_CABINS', '21_OPENING', '22_FRAME', '23_HATCH', '24_WBT_HATCH', '25_OIL_HATCH']

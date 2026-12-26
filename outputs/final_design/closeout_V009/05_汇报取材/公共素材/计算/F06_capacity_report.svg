@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="327.6pt" viewBox="0 0 576 327.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 327.6 
+L 576 327.6 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 8.064 89.76371 
+L 567.36 89.76371 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 8.064 128.22395 
+L 567.36 128.22395 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 8.064 166.68419 
+L 567.36 166.68419 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 8.064 205.14443 
+L 567.36 205.14443 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 8.064 243.60467 
+L 567.36 243.60467 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="fill: #123551; font: 700 15.39px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="8.64" y="27.825462" transform="rotate(-0 8.64 27.825462)">五舱配货与净容余量</text>
+  </g>
+  <g id="text_2">
+   <text style="fill: #47647b; font: 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.36" y="26.933196" transform="rotate(-0 567.36 26.933196)">围板内有效  ·  暂扣 5%</text>
+  </g>
+  <g id="text_3">
+   <text style="fill: #47647b; font: 11.664px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="75.284156" transform="rotate(-0 10.368 75.284156)">货舱</text>
+  </g>
+  <g id="text_4">
+   <text style="fill: #47647b; font: 11.664px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="75.284156" transform="rotate(-0 168.192 75.284156)">货重 t</text>
+  </g>
+  <g id="text_5">
+   <text style="fill: #47647b; font: 11.664px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="75.284156" transform="rotate(-0 293.76 75.284156)">货面高 m</text>
+  </g>
+  <g id="text_6">
+   <text style="fill: #47647b; font: 11.664px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="75.284156" transform="rotate(-0 455.04 75.284156)">货面减 D m</text>
+  </g>
+  <g id="text_7">
+   <text style="fill: #47647b; font: 11.664px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="75.284156" transform="rotate(-0 564.48 75.284156)">余量 m³</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="113.967463" transform="rotate(-0 10.368 113.967463)">CH1</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="113.967463" transform="rotate(-0 168.192 113.967463)">4,950.00</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="113.967463" transform="rotate(-0 293.76 113.967463)">15.6254</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="113.967463" transform="rotate(-0 455.04 113.967463)">+1.219</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #007b80; font: 700 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="113.967463" transform="rotate(-0 564.48 113.967463)">97.13</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="152.427703" transform="rotate(-0 10.368 152.427703)">CH2</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="152.427703" transform="rotate(-0 168.192 152.427703)">7,300.00</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="152.427703" transform="rotate(-0 293.76 152.427703)">15.5150</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="152.427703" transform="rotate(-0 455.04 152.427703)">+1.108</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #007b80; font: 700 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="152.427703" transform="rotate(-0 564.48 152.427703)">226.35</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="190.887943" transform="rotate(-0 10.368 190.887943)">CH3</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="190.887943" transform="rotate(-0 168.192 190.887943)">7,150.00</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="190.887943" transform="rotate(-0 293.76 190.887943)">15.0028</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="190.887943" transform="rotate(-0 455.04 190.887943)">+0.596</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #007b80; font: 700 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="190.887943" transform="rotate(-0 564.48 190.887943)">415.85</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="229.348183" transform="rotate(-0 10.368 229.348183)">CH4</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="229.348183" transform="rotate(-0 168.192 229.348183)">6,875.00</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="229.348183" transform="rotate(-0 293.76 229.348183)">14.3043</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="229.348183" transform="rotate(-0 455.04 229.348183)">−0.102</text>
+  </g>
+  <g id="text_27">
+   <text style="fill: #007b80; font: 700 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="229.348183" transform="rotate(-0 564.48 229.348183)">742.79</text>
+  </g>
+  <g id="text_28">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="267.808423" transform="rotate(-0 10.368 267.808423)">CH5</text>
+  </g>
+  <g id="text_29">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="168.192" y="267.808423" transform="rotate(-0 168.192 267.808423)">5,190.17</text>
+  </g>
+  <g id="text_30">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="293.76" y="267.808423" transform="rotate(-0 293.76 267.808423)">12.0937</text>
+  </g>
+  <g id="text_31">
+   <text style="fill: #123551; font: 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="455.04" y="267.808423" transform="rotate(-0 455.04 267.808423)">−2.313</text>
+  </g>
+  <g id="text_32">
+   <text style="fill: #007b80; font: 700 12.474px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="267.808423" transform="rotate(-0 564.48 267.808423)">1,852.74</text>
+  </g>
+  <g id="text_33">
+   <text style="fill: #47647b; font: 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.216" y="311.289996" transform="rotate(-0 9.216 311.289996)">CH1 横剖在 AP 前 149.000 m，货面高度自 BL 量起。</text>
+  </g>
+ </g>
+</svg>

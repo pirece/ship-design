@@ -1,0 +1,205 @@
+{
+  "sources": [
+    "56617ca2df683f86692bdd0415a25407c21e849e76fed8ebf53f0285cf468613",
+    "00ac30ecf0c66f9b5e42a7cc8fa57bafe5bb4a0c60f70c3f9a8fff972a5a2756"
+  ],
+  "models": [
+    {
+      "scale": 22,
+      "file": "09E_B3_1比22_试验几何参考.3dm",
+      "objects": 67,
+      "nurbs": 14,
+      "meshes": 14,
+      "openings": 0,
+      "lines": 39,
+      "max_mm": 2.7284841053187847e-12,
+      "max_hull_mm": 2.7284841053187847e-12,
+      "layers": {
+        "01_Hull": 14,
+        "03_P1_Main": 6,
+        "02_Rudder": 2,
+        "04_P2_Alternative": 6,
+        "10_References": 4,
+        "11_WL_eq": 7,
+        "12_WL_dep": 7,
+        "13_WL_arr": 7,
+        "14_WL_bdep": 7,
+        "15_WL_barr": 7
+      },
+      "sha256": "638b4cca922bbc34607a98c7bc824c1279e9a40ac1ab8684d620373beb407273"
+    },
+    {
+      "scale": 40,
+      "file": "08F_B3_1比40_试验几何参考.3dm",
+      "objects": 227,
+      "nurbs": 14,
+      "meshes": 115,
+      "openings": 66,
+      "lines": 32,
+      "max_mm": 9.094947017729282e-12,
+      "max_hull_mm": 1.8189894035458565e-12,
+      "layers": {
+        "01_Hull": 14,
+        "03_Upper_Deck": 24,
+        "04_Superstructures": 10,
+        "05_Bridge": 35,
+        "06_Hatches": 40,
+        "08_Windows": 4,
+        "02_Rudder": 2,
+        "07_Openings": 66,
+        "10_References": 4,
+        "11_WL_dep": 7,
+        "12_WL_arr": 7,
+        "13_WL_bdep": 7,
+        "14_WL_barr": 7
+      },
+      "sha256": "698cc9d5cd8c18e3d993d24898bdd6b4152833e87d3e3668b8e41af1fc40c9da"
+    }
+  ],
+  "polylines": [
+    {
+      "scale": 22,
+      "condition": "eq",
+      "curve": 0,
+      "count": 270,
+      "x0": 7714.591286399149,
+      "x1": -143.52728020061147
+    },
+    {
+      "scale": 22,
+      "condition": "eq",
+      "curve": 1,
+      "count": 2,
+      "x0": 7714.6611821141505,
+      "x1": 7714.591286399147
+    },
+    {
+      "scale": 22,
+      "condition": "dep",
+      "curve": 0,
+      "count": 269,
+      "x0": 7714.591286399147,
+      "x1": -143.52728020061144
+    },
+    {
+      "scale": 22,
+      "condition": "dep",
+      "curve": 1,
+      "count": 3,
+      "x0": 7714.591286399147,
+      "x1": 7714.725302632489
+    },
+    {
+      "scale": 22,
+      "condition": "arr",
+      "curve": 0,
+      "count": 272,
+      "x0": 7714.591286399147,
+      "x1": -143.52728020061144
+    },
+    {
+      "scale": 22,
+      "condition": "arr",
+      "curve": 1,
+      "count": 2,
+      "x0": 7714.623470442293,
+      "x1": 7714.591545071367
+    },
+    {
+      "scale": 22,
+      "condition": "bdep",
+      "curve": 0,
+      "count": 367,
+      "x0": 200.40522722677827,
+      "x1": 7714.591286399149
+    },
+    {
+      "scale": 22,
+      "condition": "bdep",
+      "curve": 1,
+      "count": 33,
+      "x0": 7914.627325654431,
+      "x1": 7714.591286399147
+    },
+    {
+      "scale": 22,
+      "condition": "barr",
+      "curve": 0,
+      "count": 353,
+      "x0": 222.67251873568674,
+      "x1": 7714.591286399147
+    },
+    {
+      "scale": 22,
+      "condition": "barr",
+      "curve": 1,
+      "count": 36,
+      "x0": 7914.397819580606,
+      "x1": 7714.591286399147
+    },
+    {
+      "scale": 40,
+      "condition": "dep",
+      "curve": 0,
+      "count": 269,
+      "x0": 4243.025207519531,
+      "x1": -78.9400041103363
+    },
+    {
+      "scale": 40,
+      "condition": "dep",
+      "curve": 1,
+      "count": 3,
+      "x0": 4243.025207519531,
+      "x1": 4243.098916447869
+    },
+    {
+      "scale": 40,
+      "condition": "arr",
+      "curve": 0,
+      "count": 272,
+      "x0": 4243.025207519531,
+      "x1": -78.9400041103363
+    },
+    {
+      "scale": 40,
+      "condition": "arr",
+      "curve": 1,
+      "count": 2,
+      "x0": 4243.042908743261,
+      "x1": 4243.025349789252
+    },
+    {
+      "scale": 40,
+      "condition": "bdep",
+      "curve": 0,
+      "count": 367,
+      "x0": 110.22287497472804,
+      "x1": 4243.025207519532
+    },
+    {
+      "scale": 40,
+      "condition": "bdep",
+      "curve": 1,
+      "count": 33,
+      "x0": 4353.045029109937,
+      "x1": 4243.025207519531
+    },
+    {
+      "scale": 40,
+      "condition": "barr",
+      "curve": 0,
+      "count": 353,
+      "x0": 122.4698853046277,
+      "x1": 4243.025207519531
+    },
+    {
+      "scale": 40,
+      "condition": "barr",
+      "curve": 1,
+      "count": 36,
+      "x0": 4352.918800769334,
+      "x1": 4243.025207519531
+    }
+  ]
+}

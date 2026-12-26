@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="237.6pt" viewBox="0 0 576 237.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 237.6 
+L 576 237.6 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 11.52 164.6568 
+L 564.48 164.6568 
+" style="fill: none; stroke: #dfeaf0; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="fill: #123551; font: 700 15.39px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="8.64" y="21.345462" transform="rotate(-0 8.64 21.345462)">满载出港重量平衡</text>
+  </g>
+  <g id="text_2">
+   <text style="fill: #47647b; font: 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.36" y="20.453196" transform="rotate(-0 567.36 20.453196)">单位  t</text>
+  </g>
+  <g id="text_3">
+   <text style="fill: #47647b; font: 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="65.088" y="90.055463" transform="rotate(-0 65.088 90.055463)">空船</text>
+  </g>
+  <g id="text_4">
+   <text style="fill: #175993; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="65.088" y="131.131195" transform="rotate(-0 65.088 131.131195)">8,643.17</text>
+  </g>
+  <g id="text_5">
+   <text style="fill: #47647b; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="138.24" y="130.908129" transform="rotate(-0 138.24 130.908129)">+</text>
+  </g>
+  <g id="text_6">
+   <text style="fill: #47647b; font: 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="211.968" y="90.055463" transform="rotate(-0 211.968 90.055463)">货物</text>
+  </g>
+  <g id="text_7">
+   <text style="fill: #175993; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="211.968" y="131.131195" transform="rotate(-0 211.968 131.131195)">31,465.17</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #47647b; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="285.12" y="130.908129" transform="rotate(-0 285.12 130.908129)">+</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #47647b; font: 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="358.848" y="90.055463" transform="rotate(-0 358.848 90.055463)">其他载荷</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #175993; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="358.848" y="131.131195" transform="rotate(-0 358.848 131.131195)">2,034.83</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #47647b; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="432" y="130.908129" transform="rotate(-0 432 130.908129)">=</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #47647b; font: 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="505.728" y="90.055463" transform="rotate(-0 505.728 90.055463)">排水量</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #007b80; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="505.728" y="131.131195" transform="rotate(-0 505.728 131.131195)">42,143.17</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #123551; font: 700 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="288" y="207.192262" transform="rotate(-0 288 207.192262)">货物与其他载荷合计 33,500 t，计入载重量。</text>
+  </g>
+ </g>
+</svg>

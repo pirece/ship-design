@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="291.6pt" viewBox="0 0 576 291.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 291.6 
+L 576 291.6 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 51.84 215.784 
+L 567.936 215.784 
+L 567.936 61.236 
+L 51.84 61.236 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="104.108096" y="233.574" transform="rotate(-0 104.108096 233.574)">CH1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="206.998048" y="233.574" transform="rotate(-0 206.998048 233.574)">CH2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="309.888" y="233.574" transform="rotate(-0 309.888 233.574)">CH3</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="412.777952" y="233.574" transform="rotate(-0 412.777952 233.574)">CH4</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="515.667904" y="233.574" transform="rotate(-0 515.667904 233.574)">CH5</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 75.298909 136.203313 
+L 132.917282 136.203313 
+L 132.917282 171.956955 
+L 75.298909 171.956955 
+z
+" clip-path="url(#pc5504585cc)" style="fill: #b34222"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 178.188861 136.203313 
+L 235.807234 136.203313 
+L 235.807234 190.410448 
+L 178.188861 190.410448 
+z
+" clip-path="url(#pc5504585cc)" style="fill: #b34222"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 281.078813 136.203313 
+L 338.697187 136.203313 
+L 338.697187 171.956955 
+L 281.078813 171.956955 
+z
+" clip-path="url(#pc5504585cc)" style="fill: #b34222"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 383.968766 136.203313 
+L 441.587139 136.203313 
+L 441.587139 140.240015 
+L 383.968766 140.240015 
+z
+" clip-path="url(#pc5504585cc)" style="fill: #b34222"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 486.858718 136.203313 
+L 544.477091 136.203313 
+L 544.477091 84.879537 
+L 486.858718 84.879537 
+z
+" clip-path="url(#pc5504585cc)" style="fill: #007b80"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 51.84 136.203313 
+L 567.936 136.203313 
+" clip-path="url(#pc5504585cc)" style="fill: none; stroke: #47647b; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="fill: #b34222; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="104.108096" y="190.203325" transform="rotate(-0 104.108096 190.203325)">−310 t</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #b34222; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="206.998048" y="208.656817" transform="rotate(-0 206.998048 208.656817)">−470 t</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #b34222; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="309.888" y="190.203325" transform="rotate(-0 309.888 190.203325)">−310 t</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #b34222; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="412.777952" y="158.486384" transform="rotate(-0 412.777952 158.486384)">−35 t</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #007b80; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="515.667904" y="75.445668" transform="rotate(-0 515.667904 75.445668)">+445 t</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="fill: #123551; font: 700 19px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="8.64" y="26.227622" transform="rotate(-0 8.64 26.227622)">型深内重配  ·  逐舱货重变化</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #47647b; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.36" y="25.126059" transform="rotate(-0 567.36 25.126059)">合计 −680 t</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #123551; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.368" y="277.943259" transform="rotate(-0 10.368 277.943259)">暂扣 5%  ·  CH1 余 73.77 m³</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #123551; font: 700 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="565.632" y="277.943259" transform="rotate(-0 565.632 277.943259)">暂扣 6%  ·  CH4 余 7.92 m³</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc5504585cc">
+   <rect x="51.84" y="61.236" width="516.096" height="154.548"/>
+  </clipPath>
+ </defs>
+</svg>

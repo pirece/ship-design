@@ -1,0 +1,121 @@
+﻿页码,原ID,定稿ID,成品路径,处理
+P01,B01,B01,主讲/P01/B01.png,用于本页
+P01,R01_1,P01_屏显数表,主讲/P01/P01_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P01,T01_1,P01_屏显数表,主讲/P01/P01_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P02,G04_body,G04_body,主讲/P02/G04_body.png,用于本页
+P02,B02,B02,公共素材/工程/B02.png,用于本页
+P02,F01_seams,F01_seams,主讲/P02/F01_seams.csv,保留为数表
+P02,T01_2,P02_屏显数表,主讲/P02/P02_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P02,T06_2,P02_屏显数表,主讲/P02/P02_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P03,F03_displacement,F03_displacement,主讲/P03/F03_displacement.png,用于本页
+P03,F02_balance,F02_balance,公共素材/计算/F02_balance.png,用于本页
+P03,B03,B03,答疑/A01/B03.png,转入 A01
+P03,T01_3,P03_屏显数表,主讲/P03/P03_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P03,T06_3,P03_屏显数表,主讲/P03/P03_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P04,G01_deck,G01_deck,主讲/P04/G01_deck.png,用于本页
+P04,G01_CR3,G01_CR3,公共素材/工程/G01_CR3.png,用于本页
+P04,F04_radius,G01_CR3,公共素材/工程/G01_CR3.png,用于本页
+P04,B04,B04,主讲/P04/B04.png,用于本页
+P04,B05b,B05b,公共素材/工程/B05b.png,转入 A02
+P04,G01_profile,B10,公共素材/工程/B10.png,转入 P14
+P04,T02_A1,P04_屏显数表,主讲/P04/P04_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P05,G02_engine,G02_engine,公共素材/工程/G02_engine.png,用于本页
+P05,F05_load,F05_load,公共素材/计算/F05_load.png,用于本页
+P05,B06,B06,公共素材/工程/B06.png,用于本页
+P05,G07_section,G02_engine,公共素材/工程/G02_engine.png,用于本页
+P05,T02_8,P05_屏显数表,主讲/P05/P05_屏显数表.csv,更正为 02 表 5、6，表 8 仅对应层高
+P06,G05_profile,G05_profile,公共素材/工程/G05_profile.png,用于本页
+P06,F06_capacity,F06_capacity,公共素材/计算/F06_capacity.png,用于本页
+P06,B07,B07,主讲/P06/B07.png,用于本页
+P06,G05_CH1,CH1_section,公共素材/工程/CH1_section.png,用于本页
+P06,T07_3,P06_屏显数表,主讲/P06/P06_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P06,新增或移入,CH1_section,公共素材/工程/CH1_section.png,本页 备查
+P07,F07_trim,F07_trim,公共素材/计算/F07_trim.png,用于本页
+P07,B08a,B08a,主讲/P07/B08a.png,用于本页
+P07,B08b,B08b,主讲/P07/B08b.png,用于本页
+P07,G06_plan,G06_plan,公共素材/工程/G06_plan.png,用于本页
+P07,T08_5,P07_屏显数表,主讲/P07/P07_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P07,新增或移入,F08_liquid,公共素材/计算/F08_liquid.png,本页 备查
+P08,F09_gz,F09_gz,公共素材/计算/F09_gz.png,用于本页
+P08,F08_states,F08_states,公共素材/计算/F08_states.png,用于本页
+P08,F09_ch2,F09_ch2,主讲/P08/F09_ch2.png,用于本页
+P08,T08_8,P08_屏显数表,主讲/P08/P08_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P08,T08_12,P08_屏显数表,主讲/P08/P08_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P08,R08_1,P08_屏显数表,主讲/P08/P08_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P08,新增或移入,F08_liquid,公共素材/计算/F08_liquid.png,本页 备查
+P09,F10_plan,F10_plan,公共素材/计算/F10_plan.png,用于本页
+P09,F10_limits,F10_delta,公共素材/计算/F10_delta.png,用于本页
+P09,G05_profile,G05_profile,公共素材/工程/G05_profile.png,转入 P06
+P09,G06_plan,G06_plan,公共素材/工程/G06_plan.png,用于本页
+P09,T07_7,P09_屏显数表,主讲/P09/P09_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P09,新增或移入,F10_delta,公共素材/计算/F10_delta.png,本页 备查
+P10,F11_power,F11_power,公共素材/计算/F11_power.png,用于本页
+P10,B09,B09,主讲/P10/B09.png,用于本页
+P10,G03_stern,G03_stern,公共素材/工程/G03_stern.png,转入 A07
+P10,T09_3,P10_屏显数表,主讲/P10/P10_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P10,T09_6,P10_屏显数表,主讲/P10/P10_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P11,F12_range,F12_range,公共素材/计算/F12_range.png,用于本页
+P11,F12_budget,F12_budget,主讲/P11/F12_budget.csv,保留为数表
+P11,F12_integration,F12_integration,公共素材/计算/F12_integration.csv,保留为数表
+P11,T09_10,P11_屏显数表,主讲/P11/P11_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P11,T09_12,P11_屏显数表,主讲/P11/P11_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P11,T09_13,P11_屏显数表,主讲/P11/P11_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P12,F13_eedi,F13_eedi,公共素材/计算/F13_eedi.png,用于本页
+P12,T01_10,P12_屏显数表,主讲/P12/P12_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P12,T01_11,P12_屏显数表,主讲/P12/P12_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P13,F14_cost,F14_cost,公共素材/计算/F14_cost.png,用于本页
+P13,T01_13,P13_屏显数表,主讲/P13/P13_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P13,T01_14,P13_屏显数表,主讲/P13/P13_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P14,B10,B10,公共素材/工程/B10.png,用于本页
+P14,G01_profile,B10,公共素材/工程/B10.png,用于本页
+P14,T01_1,P14_屏显数表,主讲/P14/P14_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P14,T08_1,P14_屏显数表,主讲/P14/P14_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+P14,T09_11,P14_屏显数表,主讲/P14/P14_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A01,F03_displacement,F03_displacement,主讲/P03/F03_displacement.png,转入 P03
+A01,F03_interp,F03_interp,答疑/A01/F03_interp.png,用于本页
+A01,F03_validation,F03_validation,答疑/A01/F03_validation.png,用于本页
+A01,T06_4,A01_屏显数表,答疑/A01/A01_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A01,T06_5,A01_屏显数表,答疑/A01/A01_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A01,T06_7,A01_屏显数表,答疑/A01/A01_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A01,新增或移入,B03,答疑/A01/B03.png,本页 备查
+A02,B05a,B05a,公共素材/工程/B05a.png,用于本页
+A02,B05b,B05b,公共素材/工程/B05b.png,用于本页
+A02,F04_hatches,F04_hatches,答疑/A02/F04_hatches.png,用于本页
+A02,T02_A1,A02_屏显数表,答疑/A02/A02_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A02,G01_CR3,G01_CR3,公共素材/工程/G01_CR3.png,用于本页
+A03,G02_A,G02_A,答疑/A03/G02_A.png,用于本页
+A03,G03_sight,G03_sight,答疑/A03/G03_sight.png,用于本页
+A03,G02_bridge,G03_sight,答疑/A03/G03_sight.png,用于本页
+A03,G07_section,G02_engine,公共素材/工程/G02_engine.png,用于本页
+A03,T02_9,A03_屏显数表,答疑/A03/A03_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A03,新增或移入,G02_engine,公共素材/工程/G02_engine.png,本页 备查
+A03,新增或移入,B06,公共素材/工程/B06.png,本页 备查
+A04,F15_season,F15_season,答疑/A04/F15_season.png,用于本页
+A04,F15_density,F15_density,答疑/A04/F15_density.png,用于本页
+A04,F15_winter,F15_winter,答疑/A04/F15_winter.png,用于本页
+A04,T01_6,A04_屏显数表,答疑/A04/A04_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A04,T01_7,A04_屏显数表,答疑/A04/A04_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A04,T01_8,A04_屏显数表,答疑/A04/A04_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A04,T07_7,A04_屏显数表,答疑/A04/A04_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A05,F16_grain,F16_grain,答疑/A05/F16_grain.png,用于本页
+A05,F09_ch2,F09_ch2,主讲/P08/F09_ch2.png,用于本页
+A05,G08_plan,G08_plan,公共素材/工程/G08_plan.png,用于本页
+A05,F16_vents,G08_elevation,公共素材/工程/G08_elevation.png,用于本页
+A05,F09_openings,G08_plan,公共素材/工程/G08_plan.png,用于本页
+A05,T08_8,A05_屏显数表,答疑/A05/A05_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A05,T08_26,A05_屏显数表,答疑/A05/A05_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A05,R08_3,A05_屏显数表,答疑/A05/A05_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A05,新增或移入,G08_CH2,公共素材/工程/G08_CH2.png,本页 默认
+A05,新增或移入,G08_elevation,公共素材/工程/G08_elevation.png,本页 备查
+A06,F10_fr220,F10_fr220,答疑/A06/F10_fr220.png,用于本页
+A06,F10_plan,F10_plan,公共素材/计算/F10_plan.png,转入 P09
+A06,F09_shear,F09_shear,答疑/A06/F09_shear.png,用于本页
+A06,R08_4,A06_屏显数表,答疑/A06/A06_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A06,T08_17,A06_屏显数表,答疑/A06/A06_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A06,新增或移入,F10_delta,公共素材/计算/F10_delta.png,本页 备查
+A07,G03_stern,G03_stern,公共素材/工程/G03_stern.png,用于本页
+A07,F11_props,F11_props,答疑/A07/F11_props.png,用于本页
+A07,B09,B09,主讲/P10/B09.png,用于本页
+A07,T09_7,A07_屏显数表,答疑/A07/A07_屏显数表.csv,摘入本页，原表或原图以成稿编号定位
+A08,F13_tank,F13_tank,答疑/A08/F13_tank.png,用于本页
+A08,T01_12,A08_屏显数表,答疑/A08/A08_屏显数表.csv,摘入本页，原表或原图以成稿编号定位

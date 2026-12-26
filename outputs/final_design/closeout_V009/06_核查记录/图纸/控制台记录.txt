@@ -1,0 +1,30 @@
+Redirect stdout (file: C:\Users\董昱彤\AppData\Local\Temp\accc165882).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2025 Autodesk, Inc.  All rights reserved. (W.122.0.0)
+
+Execution Path:
+D:\Programs\AutoCAD 2026\accoreconsole.exe
+Current Directory: C:\Users\董昱彤\Desktop\船舶设计\tmp\v9cad
+
+Version Number: W.122.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+CoreHeartBeat
+LogFilePath has been restored to ''.
+
+ERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1711).
+Redirect stdout (file: C:\Users\董昱彤\AppData\Local\Temp\accc442042).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2025 Autodesk, Inc.  All rights reserved. (W.122.0.0)
+
+Execution Path:
+D:\Programs\AutoCAD 2026\accoreconsole.exe
+Current Directory: C:\Users\董昱彤\Desktop\船舶设计\tmp\v9cad
+
+Version Number: W.122.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+CoreHeartBeat
+LogFilePath has been restored to ''.
+
+ERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1711).

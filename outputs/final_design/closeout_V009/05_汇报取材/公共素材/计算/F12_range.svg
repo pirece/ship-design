@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="669.6pt" height="329.76pt" viewBox="0 0 669.6 329.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 329.76 
+L 669.6 329.76 
+L 669.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 9.3744 106.18272 
+L 660.2256 106.18272 
+" style="fill: none; stroke: #dfeaf0; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 9.3744 177.41088 
+L 660.2256 177.41088 
+" style="fill: none; stroke: #dfeaf0; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 9.3744 248.63904 
+L 660.2256 248.63904 
+" style="fill: none; stroke: #dfeaf0; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="fill: #123551; font: 700 18px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="8.0352" y="32.656871" transform="rotate(-0 8.0352 32.656871)">原桨  ·  目标 16,000 海里</text>
+  </g>
+  <g id="text_2">
+   <text style="fill: #47647b; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="661.5648" y="32.10609" transform="rotate(-0 661.5648 32.10609)">服务功率 6,255 kW</text>
+  </g>
+  <g id="text_3">
+   <text style="fill: #47647b; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.7136" y="88.16529" transform="rotate(-0 10.7136 88.16529)">条件与方法</text>
+  </g>
+  <g id="text_4">
+   <text style="fill: #47647b; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="345.5136" y="88.16529" transform="rotate(-0 345.5136 88.16529)">备料 kn</text>
+  </g>
+  <g id="text_5">
+   <text style="fill: #47647b; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="526.9752" y="88.16529" transform="rotate(-0 526.9752 88.16529)">工作航速 kn</text>
+  </g>
+  <g id="text_6">
+   <text style="fill: #47647b; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="658.8864" y="88.16529" transform="rotate(-0 658.8864 88.16529)">航程 海里</text>
+  </g>
+  <g id="text_7">
+   <text style="fill: #123551; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="140.92689" transform="rotate(-0 10.044 140.92689)">静水 · 原装重油</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #47647b; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="168.681099" transform="rotate(-0 10.044 168.681099)">出港点折算</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="345.5136" y="140.92689" transform="rotate(-0 345.5136 140.92689)">13.90</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="526.9752" y="140.92689" transform="rotate(-0 526.9752 140.92689)">13.968</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #007b80; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="660.2256" y="142.028453" transform="rotate(-0 660.2256 142.028453)">16,078</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #123551; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="212.15505" transform="rotate(-0 10.044 212.15505)">持续增阻 10% · 原装重油</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #47647b; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="239.909259" transform="rotate(-0 10.044 239.909259)">出港点折算</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="345.5136" y="212.15505" transform="rotate(-0 345.5136 212.15505)">13.90</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="526.9752" y="212.15505" transform="rotate(-0 526.9752 212.15505)">13.501</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #b34222; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="660.2256" y="213.256613" transform="rotate(-0 660.2256 213.256613)">15,541</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #123551; font: 700 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="283.38321" transform="rotate(-0 10.044 283.38321)">持续增阻 10%</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #47647b; font: 15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.044" y="311.137419" transform="rotate(-0 10.044 311.137419)">减货 59.18 t 后等重增供 · 沿程积分</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="345.5136" y="283.38321" transform="rotate(-0 345.5136 283.38321)">13.45</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #123551; font: 16px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="526.9752" y="283.38321" transform="rotate(-0 526.9752 283.38321)">13.492～13.539</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #007b80; font: 700 20px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="660.2256" y="284.484773" transform="rotate(-0 660.2256 284.484773)">16,082</text>
+  </g>
+ </g>
+</svg>

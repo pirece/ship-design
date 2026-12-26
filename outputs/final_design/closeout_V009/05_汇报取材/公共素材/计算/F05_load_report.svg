@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="248.4pt" viewBox="0 0 576 248.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 248.4 
+L 576 248.4 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 149.76 189.08208 
+L 455.075337 189.08208 
+L 455.075337 162.81792 
+L 149.76 162.81792 
+z
+" clip-path="url(#pb6e1be6daa)" style="fill: #007b80"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 149.76 138.57408 
+L 425.815951 138.57408 
+L 425.815951 112.30992 
+L 149.76 112.30992 
+z
+" clip-path="url(#pb6e1be6daa)" style="fill: #175993"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 149.76 88.06608 
+L 371.11362 88.06608 
+L 371.11362 61.80192 
+L 149.76 61.80192 
+z
+" clip-path="url(#pb6e1be6daa)" style="fill: #175993"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #123551; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="139.582822" y="179.742129" transform="rotate(-0 139.582822 179.742129)">两台可用</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #007b80; font: 700 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="463.980368" y="179.519062" transform="rotate(-0 463.980368 179.519062)">1,200 kW</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #123551; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="139.582822" y="129.234129" transform="rotate(-0 139.582822 129.234129)">再开单泵</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #175993; font: 700 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="434.720982" y="129.011062" transform="rotate(-0 434.720982 129.011062)">1,085 kW</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #123551; font: 13.77px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="139.582822" y="78.726129" transform="rotate(-0 139.582822 78.726129)">四吊含基载</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #175993; font: 700 12.96px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="380.01865" y="78.503062" transform="rotate(-0 380.01865 78.503062)">870 kW</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="fill: #123551; font: 700 15.39px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="8.64" y="22.123062" transform="rotate(-0 8.64 22.123062)">四吊兼单泵</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #47647b; font: 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.36" y="21.230796" transform="rotate(-0 567.36 21.230796)">失一台后可用 2 × 600 kW</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #b34222; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="564.48" y="229.065595" transform="rotate(-0 564.48 229.065595)">静态余量  115 kW</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb6e1be6daa">
+   <rect x="149.76" y="49.68" width="414.72" height="151.524"/>
+  </clipPath>
+ </defs>
+</svg>

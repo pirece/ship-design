@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="353.52pt" viewBox="0 0 820.8 353.52" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 353.52 
+L 820.8 353.52 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.3408 19.4436 
+L 799.4592 19.4436 
+L 799.4592 89.2638 
+L 21.3408 89.2638 
+z
+" clip-path="url(#pdd8a8d7443)" style="fill: #123d63; stroke: #123d63; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.3408 89.2638 
+L 799.4592 89.2638 
+L 799.4592 159.084 
+L 21.3408 159.084 
+z
+" clip-path="url(#pdd8a8d7443)" style="fill: #e9f2f7; stroke: #e9f2f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 21.3408 159.084 
+L 799.4592 159.084 
+L 799.4592 228.9042 
+L 21.3408 228.9042 
+z
+" clip-path="url(#pdd8a8d7443)" style="fill: #f5f8fb; stroke: #f5f8fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.3408 228.9042 
+L 799.4592 228.9042 
+L 799.4592 298.7244 
+L 21.3408 298.7244 
+z
+" clip-path="url(#pdd8a8d7443)" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 21.3408 298.7244 
+L 799.4592 298.7244 
+" clip-path="url(#pdd8a8d7443)" style="fill: none; stroke: #123d63; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="87.480864" y="58.154091" transform="rotate(-0 87.480864 58.154091)">方案</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="272.283984" y="58.154091" transform="rotate(-0 272.283984 58.154091)">输入条件</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="445.415328" y="58.154091" transform="rotate(-0 445.415328 58.154091)">桨径（m）</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="560.96591" y="58.154091" transform="rotate(-0 560.96591 58.154091)">航速（kn）</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="710.753702" y="58.154091" transform="rotate(-0 710.753702 58.154091)">14 kn 功率（kW）</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ae1732; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="87.480864" y="127.974291" transform="rotate(-0 87.480864 127.974291)">原桨主案</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ae1732; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="272.283984" y="127.974291" transform="rotate(-0 272.283984 127.974291)">原配货、原供给</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ae1732; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="445.415328" y="127.974291" transform="rotate(-0 445.415328 127.974291)">5.2298</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ae1732; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="560.96591" y="127.974291" transform="rotate(-0 560.96591 127.974291)">13.968</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ae1732; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="710.753702" y="127.974291" transform="rotate(-0 710.753702 127.974291)">6,309.31</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #142f48; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="87.480864" y="197.794491" transform="rotate(-0 87.480864 197.794491)">09B 新桨</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="272.283984" y="197.794491" transform="rotate(-0 272.283984 197.794491)">常规装货、新桨</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="445.415328" y="197.794491" transform="rotate(-0 445.415328 197.794491)">5.3400</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="560.96591" y="197.794491" transform="rotate(-0 560.96591 197.794491)">14.047</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="710.753702" y="197.794491" transform="rotate(-0 710.753702 197.794491)">6,176.90</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #142f48; font: 700 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="87.480864" y="267.614691" transform="rotate(-0 87.480864 267.614691)">09C 联合 B</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="272.283984" y="267.614691" transform="rotate(-0 272.283984 267.614691)">重配货、增供给、新桨</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="445.415328" y="267.614691" transform="rotate(-0 445.415328 267.614691)">5.3400</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="560.96591" y="267.614691" transform="rotate(-0 560.96591 267.614691)">14.034</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #142f48; font: 13.8px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="710.753702" y="267.614691" transform="rotate(-0 710.753702 267.614691)">6,198.48</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="fill: #4d6579; font: 12.2px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: middle" x="410.4" y="340.588596" transform="rotate(-0 410.4 340.588596)">服务航速按 6,255 kW 求解，右列为 14 kn 需求功率。联合 B 同时调整了配载和供给。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdd8a8d7443">
+   <rect x="21.3408" y="19.4436" width="778.1184" height="279.2808"/>
+  </clipPath>
+ </defs>
+</svg>

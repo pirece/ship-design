@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="676.8pt" height="350.64pt" viewBox="0 0 676.8 350.64" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 350.64 
+L 676.8 350.64 
+L 676.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 9.4752 95.5494 
+L 666.648 95.5494 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 9.4752 139.3794 
+L 666.648 139.3794 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 9.4752 183.2094 
+L 666.648 183.2094 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 9.4752 227.0394 
+L 666.648 227.0394 
+" style="fill: none; stroke: #dfeaf0; stroke-width: 1.2; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="fill: #123551; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="29.927244" transform="rotate(-0 9.4752 29.927244)">EEDI  /  g CO₂/(t·n mile)</text>
+  </g>
+  <g id="text_2">
+   <text style="fill: #b34222; font: 700 14.58px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="29.962555" transform="rotate(-0 667.3248 29.962555)">课程比较值  4.6745</text>
+  </g>
+  <g id="text_3">
+   <text style="fill: #47647b; font: 11.826px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="78.64437" transform="rotate(-0 9.4752 78.64437)">方案</text>
+  </g>
+  <g id="text_4">
+   <text style="fill: #47647b; font: 11.826px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="360.0576" y="78.64437" transform="rotate(-0 360.0576 78.64437)">额定 kW</text>
+  </g>
+  <g id="text_5">
+   <text style="fill: #47647b; font: 11.826px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="469.6992" y="78.64437" transform="rotate(-0 469.6992 78.64437)">参考 kn</text>
+  </g>
+  <g id="text_6">
+   <text style="fill: #47647b; font: 11.826px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.1584" y="78.64437" transform="rotate(-0 567.1584 78.64437)">服务 kn</text>
+  </g>
+  <g id="text_7">
+   <text style="fill: #47647b; font: 11.826px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="78.64437" transform="rotate(-0 667.3248 78.64437)">EEDI</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="122.697436" transform="rotate(-0 9.4752 122.697436)">常规燃油</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="360.0576" y="122.697436" transform="rotate(-0 360.0576 122.697436)">6,950.0</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="469.6992" y="122.697436" transform="rotate(-0 469.6992 122.697436)">13.3249</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.1584" y="122.697436" transform="rotate(-0 567.1584 122.697436)">13.968</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #007b80; font: 700 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="122.697436" transform="rotate(-0 667.3248 122.697436)">6.4726</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="166.527436" transform="rotate(-0 9.4752 166.527436)">仅降功率</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="360.0576" y="166.527436" transform="rotate(-0 360.0576 166.527436)">4,355.9</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="469.6992" y="166.527436" transform="rotate(-0 469.6992 166.527436)">11.5638</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.1584" y="166.527436" transform="rotate(-0 567.1584 166.527436)">12.194</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #007b80; font: 700 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="166.527436" transform="rotate(-0 667.3248 166.527436)">4.6745</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="210.357436" transform="rotate(-0 9.4752 210.357436)">减阻 10% 并降功率</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="360.0576" y="210.357436" transform="rotate(-0 360.0576 210.357436)">6,119.6</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="469.6992" y="210.357436" transform="rotate(-0 469.6992 210.357436)">13.3556</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.1584" y="210.357436" transform="rotate(-0 567.1584 210.357436)">14.000</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #007b80; font: 700 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="210.357436" transform="rotate(-0 667.3248 210.357436)">5.6861</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="9.4752" y="254.187436" transform="rotate(-0 9.4752 254.187436)">减阻 10%＋主机减排 25%</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="360.0576" y="254.187436" transform="rotate(-0 360.0576 254.187436)">6,119.6</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="469.6992" y="254.187436" transform="rotate(-0 469.6992 254.187436)">13.3556</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #123551; font: 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="567.1584" y="254.187436" transform="rotate(-0 567.1584 254.187436)">14.000</text>
+  </g>
+  <g id="text_27">
+   <text style="fill: #007b80; font: 700 12.636px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: end" x="667.3248" y="254.187436" transform="rotate(-0 667.3248 254.187436)">4.3851</text>
+  </g>
+  <g id="text_28">
+   <text style="fill: #47647b; font: 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.152" y="300.688716" transform="rotate(-0 10.152 300.688716)">参考取 75%，服务取 90%。末行主机减排按单位功计。</text>
+  </g>
+  <g id="text_29">
+   <text style="fill: #b34222; font: 700 12.15px 'Microsoft YaHei', 'DejaVu Sans'; text-anchor: start" x="10.152" y="335.752716" transform="rotate(-0 10.152 335.752716)">原案同吨位同航速需总减排 27.78%，若辅机固定则主机需减排 30.36%。</text>
+  </g>
+ </g>
+</svg>
